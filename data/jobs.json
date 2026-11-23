@@ -1,22 +1,65 @@
 {
-  "generatedAt": "2026-11-22T11:58:24.406Z",
-  "totalScraped": 268,
-  "totalMatched": 7,
+  "generatedAt": "2026-11-23T13:36:47.925Z",
+  "totalScraped": 389,
+  "totalMatched": 19,
   "jobs": [
     {
-      "title": "Senior Software Engineer (Full Stack) – Clinical Intelligence",
-      "company": "Truveta",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-full-stack-%E2%80%93-clinical-intelligence-at-truveta-4457285386",
-      "postedAt": "2026-11-21",
-      "jobId": "4457285386",
-      "description": "Senior Software Engineer (Full Stack) – Clinical Intelligence Truveta Hyderabad, Telangana, India 22 hours ago Over 200 applicants See who Truveta has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Software Engineer (Full Stack) – Clinical Intelligence role at Truveta Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Truveta is the world’s first health provider led data platform with a vision of Saving Lives with Data. Our mission is to enable researchers to find cures faster, empower every clinician to be an expert, and help families make the most informed decisions about their care. Achieving Truveta’ s ambitious vision requires an incredible team of talented and inspired people with a special combination of health, software and big data experience who share our company values. Truveta was born in the Pacific Northwest in the USA and has employees who live across the country. As we expand our global footprint with a new presence in Hyderabad, India, we’re building a world-class team to help us scale this mission and Clinical Intelligence and AI Evaluation is at the heart of everything we do. This job requires daily onsite work at our headquarters in Hyderabad, India. This Opportunity Join the founding team of the Truveta India Development Center (IDC) and play a pivotal role in shaping its future. As one of the initial members, you'll help build and scale a high-impact organization while contributing to products and platforms that advance healthcare through data and AI. This is a unique opportunity to influence both the technical direction and the culture of a growing global engineering hub. This highly visible position will report to our Director of Clinical Intelligence and AI Evaluation team directly and will collaborate closely with engineers, product managers, designers, and ML teams across geographies. Who We Need Truveta is rapidly building a talented and diverse team to tackle complex healthcare domain data and technical challenges. Beyond core capabilities, we are seeking problem solvers, passionate and collaborative teammates, and those willing to roll up their sleeves while making a difference. If you are interested in the opportunity to pursue purposeful work, join a mission-driven team, and build a rewarding career while having fun, Truveta may be the perfect fit for you. This role is ideal for an experienced Senior Full Stack Engineer who can design and deliver our critical internal annotation and administrative platforms to enable high-quality data modelling, clinical note annotation and normalization, LLM-based labelling, concept mapping, operational workflows and model evaluation frameworks across the company. We are looking for engineers who enjoy solving complex full stack, i.e., UX, front end, backend and data problems and want to build tools used daily by internal clinical domain and technical experts. You will work closely with product managers, architects, security teams, and other engineers to build services that power Truveta’s healthcare data platform. As a senior engineer, you will also help shape technical direction, drive engineering best practices, mentor other engineers, and contribute to the long-term reliability, scalability, and maintainability of Truveta’s services. Responsibilities Lead the design, build, and maintain full-stack features for clinical data annotation and internal tooling platforms. Partner with product managers, architects, security teams, and other engineers to define and deliver reliable platform capabilities. Make sound technical decisions that balance scalability, performance, security, reliability, and delivery speed. Participate in and lead design reviews, architecture discussions, code reviews, debugging, on-call rotation and production issue resolution. Implement advanced UI interactions such as text highlighting, tagging, categorization, and review workflows. Build backend services that support high-quality data modelling, clinical note annotation and normalization, LLM-based labelling, concept mapping, operational workflows and model evaluation frameworks. Collaborate with ML engineers to translate annotation requirements into scalable solutions for LLM based model development and improve model performance. Optimize UX performance for high-volume data and concurrent users. Mentor engineers, provide technical guidance, and help improve team practices. Communicate on the status of various projects and collaborate with multidisciplinary stakeholders to ensure that clinical data projects are successfully executed and delivered. Required Skills Graduate or Masters level educational degree in computer science, data science, clinical informatics, health information management, clinical research, data analysis or related fields. 5+ years of demonstrated professional software development experience, including, Hands-on programming experience with C# and .Net/.Net Core, Front end development experience with React and TypeScript, State management frameworks such as Redux, Backend experience using NestJS (Node.js) and/or C#/.NET Familiarity with RESTful API design and modern service architectures. Strong proficiency in SQL, data structures, at least one statistical programming language (R or Python), familiar with Spark bigdata analytics environments, GenAI tools, for data wrangling, analysis, and reproducible research workflows. Strong understanding of software engineering practices including unit testing, code reviews, debugging, source control, CI/CD, and production service ownership. Solid understanding of security concepts such as authentication, authorization, secrets management, secure API design, and data protection. working with customers or research teams to translate their asks into executable analytical code, rigorous quality analytical datasets, deliver high quality research analyses. Strong hands-on problem-solving skills, troubleshoot and identify data or methodological issues early and communicate them effectively. Have ownership, accountability and reliability mindset. Excellent written and verbal communication skills, including the ability to clearly explain analytical approaches and findings to technical and non-technical stakeholders. Ability to learn and adapt quickly in a dynamic start-up environment and a good team-player. Willingness to learn new analytical tools, programming languages, and proprietary platforms used to analyze real-world data. Preferred Qualifications These qualifications are preferred but not required, please do not let them stop you from applying for this role. You will likely get the opportunity to learn how to do these more advanced analyses if you don’t already have experience with them. Hands-on experience with Azure services. Experience building scalable services using ASP.NET Core, Web API, or similar frameworks. Experience with distributed systems, event-driven architectures, queues, messaging, or data pipelines. Experience with large-scale data processing frameworks such as Apache Spark. Familiarity with Docker, Kubernetes, or containerized application deployment. Experience with observability tools and practices, including logging, metrics, tracing, alerting, and service health monitoring. Experience improving service reliability, performance, scalability, and operational excellence. Experience working with healthcare, data platforms, analytics platforms, or regulated environments. Interest in building reliable software that improves healthcare outcomes and helps save lives with data. Experience working with unstructured clinical data or natural language processing outputs conducting analyses using large healthcare datasets (e.g., electronic health records, clinical notes or other real-world data sources consisting of millions of patients' data.) optimized to handle large volumes of text, structured and unstructured data and complex review workflows. Why Truveta? Be a part of building something special. Now is the perfect time to join Truveta. We have strong, established leadership with decades of success. We are well-funded. We are building a culture that prioritizes people and their passions across personal, professional and everything in between. We are expanding our global footprint. Join us as we build an amazing company together. Truveta is committed to creating a diverse, inclusive, and empowering workplace. We believe that having employees, interns, and contractors with diverse backgrounds enables Truveta to better meet our mission and serve patients and health communities around the world. We recognize that opportunities in technology historically excluded and continue to disproportionately exclude people from some sections, people of color, people from working class backgrounds, people with disabilities, and LGBTQIA+ people. We strongly encourage individuals with these identities to apply even if you don’t meet all of the requirements. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Software Development, Technology, Information and Internet, and IT Services and IT Consulting Referrals increase your chances of interviewing at Truveta by 2x See who you know",
-      "score": 41,
+      "title": "Developer",
+      "company": "TransUnion",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/developer-at-transunion-4493747975",
+      "postedAt": "2026-11-23",
+      "jobId": "4493747975",
+      "description": "Developer TransUnion Bengaluru, Karnataka, India 2 hours ago 84 applicants See who TransUnion has hired for this role Apply Join or sign in to find your next job Join to apply for the Developer role at TransUnion Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job TransUnion's Job Applicant Privacy Notice Team Overview TruAudience Marketing Solutions This is a hybrid position and involves regular performance of job responsibilities virtually as well as in-person at an assigned TU office location for a minimum of two days a week. Role Overview And Core Responsibilities Role Overview And Core Responsibilities We are looking for a strong Full Stack Engineer with 3-6 years of experience to build and scale modern web applications, backend services, and data-driven platforms. The ideal candidate is comfortable owning features end-to-end, contributing across the frontend, backend, and data stack, and leveraging AI technologies to accelerate product innovation and engineering productivity. This role requires a hands-on engineer who can independently drive technical solutions, collaborate across teams, and contribute to the architecture and evolution of scalable, reliable systems. Key Responsibilities Design, develop, test, and deploy full-stack solutions that meet business and customer needs. Own medium-to-large features from requirements through production deployment. Develop responsive and accessible frontend experiences using modern web technologies. Build scalable backend services, APIs, and microservices using JVM-based technologies. Develop and optimize large-scale data processing pipelines using Apache Spark. Integrate AI-powered capabilities such as copilots, intelligent search, recommendation systems, and workflow automation into products. Participate in system design discussions and contribute to architecture decisions. Improve application performance, reliability, observability, and security. Mentor junior engineers through code reviews, design discussions, and technical guidance. Collaborate with Product Management, Design, Data Science, and Platform teams to deliver customer value. Drive engineering excellence through automated testing, CI/CD, and operational best practices. Required Qualifications Required Knowledge And Experiences Bachelor's or Master's degree in Computer Science, Engineering, or related field. 3-5 years of professional software development experience. Strong proficiency in Java and JVM-based application development. Experience building and operating distributed systems and microservices. Hands-on experience with modern frontend frameworks such as React or Angular. Experience developing and consuming RESTful APIs. Experience with SQL and data modeling. Strong understanding of data structures, algorithms, object-oriented design, and software engineering principles. Experience with cloud platforms such as Azure, AWS, or GCP. Strong debugging, troubleshooting, and problem-solving skills. Preferred Qualifications Full Stack Development React, Angular, TypeScript Frontend performance optimization State management patterns Responsive and accessible UI development Backend &amp; JVM Ecosystem Java 21 Spring Boot Distributed systems Event-driven architectures Messaging systems (Kafka, Event Hubs, RabbitMQ) Performance tuning and JVM optimization Data Engineering Apache Spark Databricks or equivalent analytics platforms Batch and streaming data pipelines Data warehousing concepts Large-scale data processing and optimization AI &amp; Generative AI Experience building AI-powered product features. Familiarity with LLMs and Generative AI application development. Experience with prompt engineering and AI orchestration frameworks. Knowledge of RAG architectures, vector stores, semantic search, and embeddings. Experience integrating AI services such as Azure OpenAI, OpenAI APIs, or equivalent platforms. Understanding of AI evaluation, grounding, and responsible AI practices. Cloud &amp; DevOps GCP Docker and Kubernetes CI/CD pipelines Infrastructure as Code Monitoring and observability tools Technical Skills Frontend React / Angular TypeScript HTML5, CSS3 Modern JavaScript frameworks Backend Java Spring Boot REST APIs Microservices JVM Performance &amp; Diagnostics Data Apache Spark SQL Distributed Data Processing Data Pipelines AI &amp; Machine Learning Generative AI LLM Application Development RAG Prompt Engineering Vector Search AI Agent Frameworks Cloud &amp; Engineering GCP Docker Kubernetes Git CI/CD Observability and Monitoring TransUnion Overview At TransUnion, we encourage and are committed to creating a real, positive impact and shared sense of purpose within our Workforce for Good , which empowers our people to grow, innovate and contribute to a better future for our communities and customers. We strive to build an environment where our associates are in the driver’s seat of their professional development— while having access to help along the way. We recognize that success comes when our associates thrive both professionally and personally; that’s why we prioritize work/life flexibility and offer resources for our teams across the globe to collaborate and drive excellence. Be a part of our Workforce for Good – you’ll work with great people, pioneering products and cutting-edge technology. TransUnion Job Title Developer, Software Development Show more Show less Seniority level Not Applicable Employment type Full-time Industries Financial Services, Information Services, and IT Services and IT Consulting Referrals increase your chances of interviewing at TransUnion by 2x See who you know",
+      "score": 37,
       "matchedSkills": [
         "React",
-        "Redux",
+        "JavaScript",
         "TypeScript",
-        "Node",
+        "HTML",
+        "REST",
+        "Docker",
+        "Kubernetes",
+        "GCP",
+        "CI/CD",
+        "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Associate Software Developer",
+      "company": "Delta Technology Hub",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/associate-software-developer-at-delta-technology-hub-4493537404",
+      "postedAt": "2026-11-22",
+      "jobId": "4493537404",
+      "description": "Associate Software Developer Delta Technology Hub Bengaluru, Karnataka, India 15 hours ago Over 200 applicants See who Delta Technology Hub has hired for this role Apply Join or sign in to find your next job Join to apply for the Associate Software Developer role at Delta Technology Hub Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job How You'll Help Us Keep Climbing (Overview &amp; Key Responsibilities) About The Role As a Associate Software Development Engineer in Delta's Enterprise Payments team, you will be part of a team building secure, scalable, and reliable payment solutions that power Delta's digital commerce ecosystem. You will work alongside experienced engineers to develop backend services, APIs, and cloud-based applications while learning best practices in software engineering, security, and cloud technologies. This role is ideal for early-career engineers who are passionate about software development, eager to learn modern technologies, and excited to solve real-world business problems at scale. Key Responsibilities Develop and maintain backend applications using Java and Spring Boot. Build and consume REST APIs and support microservices-based applications. Assist in developing and deploying applications on AWS Cloud. Collaborate with product owners, architects, and senior engineers to deliver business solutions. Participate in code reviews and incorporate feedback to improve code quality. Troubleshoot application issues and support production environments. Contribute to CI/CD pipelines and Agile development practices. Write unit tests and ensure code meets quality and security standards. Continuously learn and apply new technologies and engineering best practices. What You Need To Succeed (Minimum Qualifications) Bachelor's or Master's degree in Computer Science, Information Technology, or a related field. 0-2 years of software development experience (including internships, academic projects, or full-time experience). Knowledge of Java programming fundamentals and object-oriented design. Understanding of Spring Boot, REST APIs, and basic microservices concepts. Familiarity with relational databases such as Oracle, MySQL, or PostgreSQL. Exposure to source control systems such as Git. Basic understanding of cloud concepts; exposure to AWS is a plus. Understanding of data structures, algorithms, and software engineering fundamentals. Strong analytical, problem-solving, and communication skills. Demonstrated ability to learn new technologies quickly and work effectively in a collaborative environment. Demonstrated experience using AWS AI/ML services such as Amazon SageMaker, Amazon Bedrock, and AgentCore through academic projects, internships, hackathons, or professional experience. Demonstrated experience using AI-assisted development tools such as GitHub Copilot, Claude, Kiro, or similar platforms to generate code, review code, create test cases, develop documentation, and troubleshoot issues, while exercising sound judgment and validating AI-generated outputs. Understanding of prompt engineering techniques, AI-assisted software development workflows, Retrieval-Augmented Generation (RAG) concepts, and model integration patterns for building intelligent applications. Behavioral Competencies Ability to work in collaborative environments and embrace diverse perspectives. Communicate clearly and concisely, express thoughts and ideas effectively, and embrace cultural differences with respect when engaging with others. Ability to engage effectively with peers and stakeholders to build strong partnerships. Prioritize, maintain focus, and consistently deliver commitment. Proactively understand customer expectations and willingness to create customer-based solutions What Will Give You a Competitive Edge (Preferred Qualifications) Internship or project experience in Java-based application development. Exposure to AWS services such as EC2, Lambda, API Gateway, or S3. Knowledge of React, Angular, JavaScript, HTML, or CSS. Familiarity with CI/CD tools such as GitHub Actions, Jenkins, or Azure DevOps. Understanding of Agile methodologies and DevOps practices. Exposure to payment systems, e-commerce platforms, or financial applications is a plus. About The Company What started as a humble, little aerial crop-dusting operation called Huff Daland Dusters in 1924 has now grown into the U.S. global airline leader in safety, innovation, reliability, and customer experience. Headquartered in Atlanta, Georgia, Delta Air Lines is known for its operational excellence and award-winning customer service. Powered by our employees worldwide, Delta has led the airline industry in operational excellence for a decade while maintaining our reputation for award-winning customer service. With our mission of connecting the people and cultures of the globe, Delta strives to foster understanding across a diverse world and serve as a force for social good. In 2026, Delta Air Lines continued to earn global recognition for its performance, culture and operational excellence. Delta was named to Glassdoor’s 2026 Top 100 Best Places to Work list for the ninth time, standing as the only airline recognized. Delta also secured the 11th spot on Fortune’s World’s Most Admired Companies list, marking its 13th consecutive year earning this distinction. Delta was also recognized by Cirium as the top on-time airline in North America for the fifth consecutive year, underscoring its unwavering commitment to reliability and customer experience. About The Delta Technology Hub (DTH), Bangalore The DTH is one of Delta Air Lines' investments in world-class business capabilities and technology aimed at transforming how Delta Air Lines operates and provides world-class travel experiences to its customers through innovation and cutting-edge methodologies. By continuously reimagining processes and driving technology-led transformation, the Delta Technology Hub plays a pivotal role in Scripting The Future of Aviation. The organization is certified by the Great Place to Work Institute (India). The Delta Technology Hub was a finalist for the iVolunteer Awards 2024/2025 in the \"Leader in Employee Volunteering\" category. This nomination highlights our remarkable volunteering initiatives and the outstanding practices we implement to encourage and support our employee volunteering program. For more information, please visit www.deltatechhub.com Why join? Technology is a key enabler of the differentiated services that Delta provides. At the DTH, you get the opportunity to work on projects with a significant impact on business outcomes and customer experience. Deepen your knowledge by taking part in multifaceted learning and development programs –exposure to extensive internal and partner repositories, institutional affiliations, and industry SIG (Special Interest Groups) partnerships. Immerse yourself in an employee-centric culture. Develop deep and broad business acumen on airline operations while retaining focus on cutting-edge technology driven solutions. Avail a full range of benefits that support you and your family: Medical Insurance, Transportation to and from the DTH office, Complementary Cafeteria Meals, Special Travel opportunities and Travel Privileges, Car Lease Program, Paid time off, Parental Benefits and National Pension Scheme. Show more Show less Seniority level Not Applicable Employment type Volunteer Industries Airlines and Aviation Referrals increase your chances of interviewing at Delta Technology Hub by 2x See who you know",
+      "score": 31,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "Express",
+        "REST",
+        "Jenkins",
+        "CI/CD",
+        "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Enterprise Application Developer(.Net/AI/Azure)",
+      "company": "GBIT (Global Bridge InfoTech Inc)",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/enterprise-application-developer-net-ai-azure-at-gbit-global-bridge-infotech-inc-4493710049",
+      "postedAt": "2026-11-23",
+      "jobId": "4493710049",
+      "description": "Enterprise Application Developer(.Net/AI/Azure) GBIT (Global Bridge InfoTech Inc) Hyderabad, Telangana, India 7 hours ago Over 200 applicants See who GBIT (Global Bridge InfoTech Inc) has hired for this role Apply Save Report this job Direct message the job poster from GBIT (Global Bridge InfoTech Inc) Reetha Lokhande Reetha Lokhande We are looking for a Senior .NET Full Stack Developer with strong Azure expertise and an AI-first mindset to build a scalable, enterprise-grade plug-and-play platform . The platform will provide reusable, modular, and configurable capabilities that can be leveraged across multiple applications, clients, and business units reducing repetitive development, cost, and implementation time. Key Responsibilities Design and develop reusable enterprise capabilities using .NET, C#, Azure, APIs, and modern full-stack technologies . Build modular services and components that can be configured, integrated, and reused across different applications. Apply an AI-first approach to development, automation, integration, testing, and platform operations. Leverage GenAI, LLMs, AI agents, Azure OpenAI , and AI-assisted engineering to minimize manual development effort. Develop scalable REST APIs, microservices, workflows, and reusable UI components . Build cloud-native solutions using Azure services , with focus on security, scalability, monitoring, and governance. Required Skills Strong C# / .NET / .NET Core / ASP.NET Core Strong Azure development experience React or Angular with JavaScript/TypeScript REST APIs, Microservices, API Management SQL Server / Azure SQL; exposure to NoSQL is a plus CI/CD, Docker/Kubernetes exposure Practical experience with GenAI / LLMs / Azure OpenAI / AI Agents Strong understanding of enterprise architecture, reusable components, automation, and integration Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Technology, Information and Media Referrals increase your chances of interviewing at GBIT (Global Bridge InfoTech Inc) by 2x See who you know",
+      "score": 31,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "TypeScript",
         "REST",
         "Docker",
         "Kubernetes",
@@ -26,12 +69,139 @@
       "excluded": false
     },
     {
-      "title": "Lead Full Stack (React is must)",
-      "company": "TalentQuell",
+      "title": "Walk in Frontend Developer- (React.JS + Node.JS)",
+      "company": "Smc Global Securties Limited.",
+      "location": "Delhi, India",
+      "url": "https://in.linkedin.com/jobs/view/walk-in-frontend-developer-react-js-%2B-node-js-at-smc-global-securties-limited-4493615748",
+      "postedAt": "2026-11-23",
+      "jobId": "4493615748",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "Node"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React & Node.js",
+      "company": "Teamware Solutions",
+      "location": "Greater Hyderabad Area",
+      "url": "https://in.linkedin.com/jobs/view/react-node-js-at-teamware-solutions-4493603900",
+      "postedAt": "2026-11-23",
+      "jobId": "4493603900",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "Node"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Full Stack Engineer (React, Node.js)",
+      "company": "Accelon Consulting",
+      "location": "Pune District, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-react-node-js-at-accelon-consulting-4493622856",
+      "postedAt": "2026-11-23",
+      "jobId": "4493622856",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "Node"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Node.js Developer",
+      "company": "Accelon Consulting",
+      "location": "Pune District, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/react-node-js-developer-at-accelon-consulting-4493639131",
+      "postedAt": "2026-11-23",
+      "jobId": "4493639131",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "Node"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Web UI Developer (React.js / TypeScript)",
+      "company": "Syntel by Arvind",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/web-ui-developer-react-js-typescript-at-syntel-by-arvind-4492602736",
+      "postedAt": "2026-11-23",
+      "jobId": "4492602736",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Full Stack Engineer (React + Node)",
+      "company": "Fractal",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-react-%2B-node-at-fractal-4450349266",
+      "postedAt": "2026-11-23",
+      "jobId": "4450349266",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "Node"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Full Stack Engineer",
+      "company": "Indigrators",
       "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-full-stack-react-is-must-at-talentquell-4493174266",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-indigrators-4492371920",
+      "postedAt": "2026-11-23",
+      "jobId": "4492371920",
+      "description": "Full Stack Engineer Indigrators Hyderabad, Telangana, India 6 hours ago Over 200 applicants See who Indigrators has hired for this role Apply Join or sign in to find your next job Join to apply for the Full Stack Engineer role at Indigrators Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Direct message the job poster from Indigrators VIJAYA BHARGAV VIJAYA BHARGAV Role Overview You will build end-to-end features across mobile and web for a home healthcare care provider platform. Work spans patient scheduling, care delivery workflows, real-time updates, multilingual UI, and deep operational processes. Key Responsibilities End-to-End Ownership Design, build, deploy, and maintain complete full-stack applications Take architectural decisions independently with long-term scalability in mind Own system performance, reliability, security, and data integrity Backend &amp; Systems Build robust backend services, APIs, and integrations Design scalable databases, data models, and workflows Handle complex business logic, concurrency, and edge cases Integrate with third-party systems (payments, logistics, CRMs, ERPs, etc.) Frontend Build intuitive, high-performance user interfaces Translate business requirements into clean UX flows Ensure responsiveness, accessibility, and cross-browser compatibility DevOps &amp; Deployment Set up CI/CD pipelines and cloud infrastructure Manage environments (dev, staging, production) Ensure monitoring, logging, and quick issue resolution Manage cloud budgets and optimisations Problem Solving &amp; Ownership Debug and resolve complex, production-level issues Refactor legacy systems and improve existing architectures Proactively identify risks and propose technical improvements Required Skills Core Technical Skills Strong expertise in backend development (Node.js / Python / Java / NestJS / similar) Solid frontend experience (React / Vue / NextJS / Angular or equivalent). Strong understanding of REST APIs, microservices, and system design. Hands-on experience with SQL &amp; NoSQL databases. Cloud experience (AWS / GCP / Azure). AI &amp; Modern Tech Practical experience integrating AI/ML models into applications. Familiarity with LLM APIs, embeddings, vector databases, or AI pipelines. Understanding of AI limitations, failure modes, and cost controls. Must demonstrate the ability to build and ship production-grade systems using AI-assisted development workflows. This includes translating ambiguous product requirements into architecture, generating and reviewing code with AI tools, implementing tests, and deploying features independently. Expected to define and scale AI-assisted development practices within the team, improving engineering velocity and code quality. Engineering Mindset Excellent problem-solving and debugging skills Ability to deliver fully independently Strong documentation and communication skills Bias for clean, maintainable, production-grade code Bring in AI enabled development across the stack Stay current on AI enhancements, new models and have 100% working knowledge on agentic build. Managerial Skills Manage pod Handle technical challenges raised by the junior/senior full stack eng Nice to Have Experience building products in healthcare, fintech, logistics, or enterprise SaaS Experience scaling systems from early-stage to growth stage Prior startup or zero-to-one product experience Exposure to security, compliance, or regulated environments Exposure to scaling enterprise systems and solving hard complex business problems Experience in building mobile applications across android and iOS ecosystems Managed big data technologies (Hadoop, Kafka) and large DB Have had past experience on security systems such as OWASP, and tools such as DAST/SAST What Success Looks Like You can take a vague idea and convert it into a working system You solve problems others get stuck on You reduce complexity instead of adding it You build systems that don’t break at scale Must have Qualifications BE/BTech from Tier 1 Engineering Colleges only – CSE /IT (Mandatory) Master’s in computer science is a plus At least 5+ years of overall experience with a must have experience in a Product based company. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Indigrators by 2x See who you know",
+      "score": 25,
+      "matchedSkills": [
+        "React",
+        "Node",
+        "REST",
+        "GCP",
+        "CI/CD",
+        "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Sr. Software Engineer",
+      "company": "Park Place Technologies",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/sr-software-engineer-at-park-place-technologies-4441166229",
       "postedAt": "2026-11-22",
-      "jobId": "4493174266",
+      "jobId": "4441166229",
+      "description": "Sr. Software Engineer Park Place Technologies Hyderabad, Telangana, India 22 hours ago Over 200 applicants See who Park Place Technologies has hired for this role Apply Join or sign in to find your next job Join to apply for the Sr. Software Engineer role at Park Place Technologies Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Overview The Engineering Team at Park Place Technologies is hiring talented engineers to help us build and ship innovative products and solutions with the latest technology stack to revolutionize our industry. We seek self-motivated and results-driven individuals with a strong passion for customer obsession, continuous learning, and a commitment to product and engineering excellence. Our work culture prioritizes openness, trust, diversity and respect fostering a healthy and supportive workplace atmosphere. If you are passionate about being part of a transformative engineering team, we invite you to join us on this exciting journey. What You’ll Do Collaborate with a team of talented engineers, product managers, quality analysts to design technical solutions and build new features and enhancements to Park Place products. Craft high-performing, reusable code, implement unit tests, and engage in code reviews to uphold best practices and industry standards. Design and implement CI/CD pipelines for automated build, test, and deployment of .NET applications in Azure. Strong Experience in using AI tools (GitHub Copilot/Cursor. Conduct thorough code reviews and provide mentorship to team members. Participate in Sprint planning and provide accurate estimates on projects/tasks. Monitor and troubleshoot application performance, scalability, and security issues in Azure environments. Be an advocate of modern engineering practices &amp; DevOps practices and be available as needed to support production deployments. Identify opportunities to modernize legacy systems and automate business processes. Foster collaboration, knowledge-sharing, and continuous learning within the team while adhering to established team processes. Assist in supporting, troubleshooting, and resolving production issues, including direct interactions with internal and/or external customers as needed. Undertake additional responsibilities as assigned. What We’re Looking For 7+ years of proven experience in software development with a strong understanding of Software architecture and design principles. 3+ years of hands-on development experience with front end frameworks like Angular/React etc. In-depth knowledge of the.NET framework, C#, ASP.NET and related technologies. Experience designing and building cloud-native solutions using Azure services such as Azure App Service, Azure Functions, Azure SQL Database, Azure Storage, Azure Event Hubs, etc. Strong Experience in using AI Tools GitHub copilot or Cursor or Claude. Proficiency in designing and implementing RESTful APIs and integrating with external systems. Good understanding of Test-Driven Development/Unit Testing frameworks, design patterns, security principles and best practices in cloud environments. Experience with DevOps practices, including infrastructure as code, configuration management, and continuous integration and deployment. Experience with code analysis and review tools, such as SonarQube, CodeClimate, etc. Strong knowledge of Git concepts such as branching, merging, pull requests, and conflict resolution. Strong problem-solving and analytical skills, with the ability to debug complex issues and propose effective solutions. Excellent communication and interpersonal skills, with the ability to collaborate with diverse teams and stakeholders. Bonus Points Relevant certifications such as Azure Developer/Architect/Administrator etc. Prior experience with Event driven architectures, distributed systems and Microservices is a big plus. Experience working with Microsoft Power Platform, Low Code/No Code solutions. Contributions to projects on GitHub, developer communities like Stack Overflow, Microsoft Q&amp;A, published blog posts etc. Experience working in a global environment involving multiple development teams across various time zones. Prior development experience with Java technologies Education Bachelor’s degree or higher in Computer Science or related degree is preferred. Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Park Place Technologies by 2x See who you know",
+      "score": 22,
+      "matchedSkills": [
+        "React",
+        "REST",
+        "CI/CD",
+        "SQL",
+        "SonarQube"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "SDE-2 (React Native + Full stack)",
+      "company": "Urban Company",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/sde-2-react-native-%2B-full-stack-at-urban-company-4492355651",
+      "postedAt": "2026-11-22",
+      "jobId": "4492355651",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -40,12 +210,54 @@
       "excluded": false
     },
     {
-      "title": "Mobile Engineer E2 - (React Native)",
-      "company": "BitGo",
+      "title": "Lead React Native",
+      "company": "YesMadam",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-react-native-at-yesmadam-4492382366",
+      "postedAt": "2026-11-23",
+      "jobId": "4492382366",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Developer",
+      "company": "Recro",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/mobile-engineer-e2-react-native-at-bitgo-4476295152",
-      "postedAt": "2026-11-21",
-      "jobId": "4476295152",
+      "url": "https://in.linkedin.com/jobs/view/react-developer-at-recro-4493596453",
+      "postedAt": "2026-11-23",
+      "jobId": "4493596453",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React JS Developer",
+      "company": "Allime Tech Solutions",
+      "location": "Bangalore Urban, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/react-js-developer-at-allime-tech-solutions-4493618081",
+      "postedAt": "2026-11-23",
+      "jobId": "4493618081",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "ReactJS Developer",
+      "company": "Letitbex AI",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/reactjs-developer-at-letitbex-ai-4493772920",
+      "postedAt": "2026-11-23",
+      "jobId": "4493772920",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -57,9 +269,9 @@
       "title": "Senior React Developer",
       "company": "Persistent Systems",
       "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-react-developer-at-persistent-systems-4493192327",
-      "postedAt": "2026-11-22",
-      "jobId": "4493192327",
+      "url": "https://in.linkedin.com/jobs/view/senior-react-developer-at-persistent-systems-4493701179",
+      "postedAt": "2026-11-23",
+      "jobId": "4493701179",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -68,46 +280,35 @@
       "excluded": false
     },
     {
-      "title": "Tech S and T-Full Stack-React and .Net-Manager-RT-GD02",
-      "company": "EY",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/tech-s-and-t-full-stack-react-and-net-manager-rt-gd02-at-ey-4483955252",
-      "postedAt": "2026-11-21",
-      "jobId": "4483955252",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Tech S and T-Net-React -Fullstack Developer-Manager -RT-GD02",
-      "company": "EY",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/tech-s-and-t-net-react-fullstack-developer-manager-rt-gd02-at-ey-4483947161",
-      "postedAt": "2026-11-21",
-      "jobId": "4483947161",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": ".Net Full Stack Gen AI Developer",
-      "company": "Infosys",
-      "location": "Bengaluru East, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/net-full-stack-gen-ai-developer-at-infosys-4461392105",
-      "postedAt": "2026-11-21",
-      "jobId": "4461392105",
-      "description": ".Net Full Stack Gen AI Developer Infosys Bengaluru East, Karnataka, India 21 hours ago Over 200 applicants See who Infosys has hired for this role Apply Join or sign in to find your next job Join to apply for the .Net Full Stack Gen AI Developer role at Infosys Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Primary skills:.Net,.Net-&gt;.Net Core,.Net-&gt;.Net Full Stack,.Net-&gt;ASP.Net,.Net-&gt;C#,.Net-&gt;MVC,Technology-&gt;Geographical Information System-&gt;Spatial Databases-&gt;SQL Server,Technology-&gt;OpenSystem-&gt;Python - OpenSystem,UI &amp; Markup Language-&gt;Angular,UI &amp; Markup Language-&gt;ReactJS,UI &amp; Markup Languages-&gt;Angular JS (HTML/ CSS/ Javascript/ Bootstrap/ Jquery/ HTML5/ CSS3/ AngularJS/ Angular 2/ Angular 4/ Angular 5/ Angular 6/ Angular7/ Angular 8/ Angular.JS) Hands on Python and Gen AI is good to have A day in the life of an Infoscion As part of the Infosys delivery team, your primary role would be to ensure effective Design, Development, Validation and Support activities, to assure that our clients are satisfied with the high levels of service in the technology domain. You will gather the requirements and specifications to understand the client requirements in a detailed manner and translate the same into system requirements. You will play a key role in the overall estimation of work requirements to provide the right information on project estimations to Technology Leads and Project Managers. You would be a key contributor to building efficient programs/ systems and if you think you fit right in to help our clients navigate their next in their digital transformation journey, this is the place for you! If you think you fit right in to help our clients navigate their next in their digital transformation journey, this is the place for you! K n o w l e d g e o f d e s i g n p r i n c i p l e s a n d f u n d a m e n t a l s o f a r c h i t e c t u r e U n d e r s t a n d i n g o f p e r f o r m a n c e e n g i n e e r i n g K n o w l e d g e o f q u a l i t y p r o c e s s e s a n d e s t i m a t i o n t e c h n i q u e s B a s i c u n d e r s t a n d i n g o f p r o j e c t d o m a i n A b i l i t y t o t r a n s l a t e f u n c t i o n a l / n o n f u n c t i o n a l r e q u i r e m e n t s t o s y s t e m s r e q u i r e m e n t s A b i l i t y t o d e s i g n a n d c o d e c o m p l e x p r o g r a m s A b i l i t y t o w r i t e t e s t c a s e s a n d s c e n a r i o s b a s e d o n t h e s p e c i f i c a t i o n s G o o d u n d e r s t a n d i n g o f S D L C a n d a g i l e m e t h o d o l o g i e s A w a r e n e s s o f l a t e s t t e c h n o l o g i e s a n d t r e n d s L o g i c a l t h i n k i n g a n d p r o b l e m s o l v i n g s k i l l s a l o n g w i t h a n a b i l i t y t o c o l l a b o r a t e Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Infosys by 2x See who you know",
+      "title": "Application Developer-Cloud FullStack",
+      "company": "IBM",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/application-developer-cloud-fullstack-at-ibm-4492608105",
+      "postedAt": "2026-11-23",
+      "jobId": "4492608105",
+      "description": "Application Developer-Cloud FullStack IBM Pune Division, Maharashtra, India 2 hours ago Be among the first 25 applicants See who IBM has hired for this role Apply Join or sign in to find your next job Join to apply for the Application Developer-Cloud FullStack role at IBM Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. Your Role And Responsibilities As an Application Developer: Cloud FullStack, you will develop and deploy cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components. You will utilize expertise in multiple layers of application development to deliver efficient and secure cloud-based solutions. Your Primary Responsibilities Will Include Design and Develop Applications: Develop and deploy cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components, and persisting data in NoSQL or RDBMS databases. Apply DevOps Methodologies: Utilize DevOps methodologies and tools to ensure efficient development, testing, and deployment of cloud-based applications. Collaborate on Cloud Environments: Work with senior level practitioners to design, build, and maintain cloud environments, focusing on uptime, access, control, and network security using automation and configuration management tools. Integrate Multiple Technologies: Integrate multiple technologies, including Angular, React, CSS3, HTML5, Java, JEE, Spring, Hibernate, Groovy, REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases, to deliver comprehensive cloud-based solutions. Preferred Education Master's Degree Required Technical And Professional Expertise Cloud Application Development: Exposure to developing and deploying cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components, and persisting data in NoSQL or RDBMS databases. Multi-Layered Application Development: Experience working with multiple layers of application development, including front-end technologies such as Angular, React, CSS3, and HTML5, and back-end technologies such as Java, JEE, Spring, Hibernate, and Groovy. DevOps Methodologies: Exposure to utilizing DevOps methodologies and tools to ensure efficient development, testing, and deployment of cloud-based applications. Cloud Environment Maintenance: Experience working with cloud environments, focusing on uptime, access, control, and network security using automation and configuration management tools. Technology Integration: Exposure to integrating multiple technologies, including REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases, to deliver comprehensive cloud-based solutions. Preferred Technical And Professional Experience Cloud Security Knowledge: Exposure to implementing cloud security measures, including network security and access control, to ensure the integrity of cloud-based applications. Advanced DevOps Tools: Experience working with advanced DevOps tools and methodologies to optimize the development, testing, and deployment of cloud-based applications. Multi-Cloud Environments: Exposure to designing, building, and maintaining multi-cloud environments, focusing on uptime, scalability, and automation. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at IBM by 2x See who you know",
       "score": 19,
       "matchedSkills": [
         "React",
-        "JavaScript",
         "HTML",
+        "REST",
+        "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Application Developer-Cloud FullStack",
+      "company": "IBM",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/application-developer-cloud-fullstack-at-ibm-4492601373",
+      "postedAt": "2026-11-23",
+      "jobId": "4492601373",
+      "description": "Application Developer-Cloud FullStack IBM Bengaluru, Karnataka, India 2 hours ago Be among the first 25 applicants See who IBM has hired for this role Apply Join or sign in to find your next job Join to apply for the Application Developer-Cloud FullStack role at IBM Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. Your Role And Responsibilities As an Application Developer: Cloud FullStack, you will develop and deploy cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components. You will utilize expertise in multiple layers of application development to deliver efficient and secure cloud-based solutions. Your Primary Responsibilities Will Include Design and Develop Applications: Develop and deploy cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components, and persisting data in NoSQL or RDBMS databases. Apply DevOps Methodologies: Utilize DevOps methodologies and tools to ensure efficient development, testing, and deployment of cloud-based applications. Collaborate on Cloud Environments: Work with senior level practitioners to design, build, and maintain cloud environments, focusing on uptime, access, control, and network security using automation and configuration management tools. Integrate Multiple Technologies: Integrate multiple technologies, including Angular, React, CSS3, HTML5, Java, JEE, Spring, Hibernate, Groovy, REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases, to deliver comprehensive cloud-based solutions. Preferred Education Master's Degree Required Technical And Professional Expertise Cloud Application Development: Exposure to developing and deploying cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components, and persisting data in NoSQL or RDBMS databases. Multi-Layered Application Development: Experience working with multiple layers of application development, including front-end technologies such as Angular, React, CSS3, and HTML5, and back-end technologies such as Java, JEE, Spring, Hibernate, and Groovy. DevOps Methodologies: Exposure to utilizing DevOps methodologies and tools to ensure efficient development, testing, and deployment of cloud-based applications. Cloud Environment Maintenance: Experience working with cloud environments, focusing on uptime, access, control, and network security using automation and configuration management tools. Technology Integration: Exposure to integrating multiple technologies, including REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases, to deliver comprehensive cloud-based solutions. Preferred Technical And Professional Experience Cloud Security Knowledge: Exposure to implementing cloud security measures, including network security and access control, to ensure the integrity of cloud-based applications. Advanced DevOps Tools: Experience working with advanced DevOps tools and methodologies to optimize the development, testing, and deployment of cloud-based applications. Multi-Cloud Environments: Exposure to designing, building, and maintaining multi-cloud environments, focusing on uptime, scalability, and automation. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at IBM by 2x See who you know",
+      "score": 19,
+      "matchedSkills": [
+        "React",
+        "HTML",
+        "REST",
         "SQL"
       ],
       "excluded": false
