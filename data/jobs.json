@@ -1,216 +1,132 @@
 {
-  "generatedAt": "2026-11-27T13:06:43.888Z",
-  "totalScraped": 397,
-  "totalMatched": 19,
+  "generatedAt": "2026-11-28T12:17:22.063Z",
+  "totalScraped": 330,
+  "totalMatched": 10,
   "jobs": [
     {
-      "title": "Senior Software Engineer (React / Next.JS)",
-      "company": "Quest Global",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-react-next-js-at-quest-global-4495310004",
+      "title": "Software Development Engineer 3",
+      "company": "Adobe",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-3-at-adobe-4495085925",
       "postedAt": "2026-11-27",
-      "jobId": "4495310004",
-      "description": "",
-      "score": 40,
+      "jobId": "4495085925",
+      "description": "Software Development Engineer 3 Adobe Noida, Uttar Pradesh, India 1 day ago 137 applicants See who Adobe has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Development Engineer 3 role at Adobe Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Development Engineer 3 at Adobe Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Key Responsibilities Build responsive, accessible, high-performance web interfaces using React, JavaScript/TypeScript, HTML5, and CSS3. Develop reusable components, manage application state, and integrate with REST/GraphQL APIs. Write unit and integration tests (Jest, React Testing Library) and optimize for performance and cross-browser compatibility. Design, develop, and maintain RESTful APIs and microservices using Python and FastAPI. Model and query relational and NoSQL databases (PostgreSQL, MongoDB, Redis) and design efficient schemas. Implement authentication, authorization, logging, and error handling following secure coding practices. Write clean, tested, well-documented code (pytest, OpenAPI/Swagger). Build and maintain CI/CD pipelines using Jenkins (Jenkinsfile, shared libraries) and related tooling. Containerize applications with Docker and deploy and manage them on Kubernetes or equivalent platforms. Provision and manage cloud infrastructure on AWS/Azure/GCP using Infrastructure as Code (Terraform, CloudFormation, or Ansible). Set up monitoring, logging, and alerting (Prometheus, Grafana, ELK, CloudWatch, or similar) and participate in incident response. Automate build, test, release, and rollback processes; improve deployment reliability and speed. Required Qualifications 4–5 years of professional software development experience across frontend and backend. Strong proficiency in React, JavaScript (ES6+), HTML, and CSS; TypeScript is preferred. Strong proficiency in Python and hands-on experience building APIs with FastAPI (Flask/Django experience is a plus). Solid experience with SQL and NoSQL databases. Hands-on experience with Jenkins CI/CD pipelines and Git-based workflows. Experience with Docker and at least one major cloud platform (AWS, Azure, or GCP). Working knowledge of Infrastructure as Code (Terraform, CloudFormation, or Ansible). Understanding of REST API design, microservices architecture, and web security fundamentals (OWASP, OAuth2/JWT). Strong debugging, problem-solving, and communication skills. Preferred Qualifications Experience with Kubernetes and Helm. Familiarity with GitHub Actions, GitLab CI, or ArgoCD (GitOps). Experience with state management libraries (Redux, Zustand) and frameworks such as Next.js. Knowledge of message queues and async processing (Kafka, RabbitMQ, Celery, SQS). Experience with observability and performance tuning of production systems. Cloud or DevOps certifications (AWS Certified Developer/DevOps Engineer, CKA, etc.). Experience working in Agile/Scrum teams. Education Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience). About Adobe Adobe empowers everyone to create through innovative platforms and tools that unleash creativity, productivity and personalized customer experiences. Adobe’s industry-leading offerings including Adobe Acrobat Studio, Adobe Express, Adobe Firefly, Creative Cloud, Adobe Experience Platform, Adobe Experience Manager, and GenStudio enable people and businesses to turn ideas into impact, powered by AI and driven by human ingenuity. Our 30,000+ employees worldwide are creating the future and raising the bar as we drive the next decade of growth. We’re on a mission to hire the very best and believe in creating a company culture where all employees are empowered to make an impact. At Adobe, we believe that great ideas can come from anywhere in the organization. The next big idea could be yours. Let’s Adobe together At Adobe, we believe in creating a company culture where all employees are empowered to make an impact. Learn more about Adobe life, including our values and culture, focus on people, purpose and community, Adobe for All, comprehensive benefits programs, the stories we tell, the customers we serve, and how you can help us advance our mission of empowering everyone to create. Adobe is proud to be an Equal Employment Opportunity employer. We do not discriminate based on gender, race or color, ethnicity or national origin, age, disability, religion, sexual orientation, gender identity or expression, veteran status, or any other protected characteristic. Learn more. Adobe aims to make our Careers website and recruiting process accessible to any and all users. If you have a disability or special need that requires accommodation to navigate our website or complete the application process, email accommodations@adobe.com. AI Use Guidelines for Interviews: Our interviews are designed to reflect your own skills and thinking. The use of AI or recording tools during live interviews is not permitted unless explicitly invited by the interviewer or approved in advance as part of a reasonable accommodation. If these tools are used inappropriately or in a way that misrepresents your work, your application may not move forward in the process. At Adobe, we empower employees to innovate with AI — and we look for candidates eager to do the same. As part of the hiring experience, we provide clear guidance on where AI is encouraged during the process and where it’s restricted during live interviews. See how we think about AI in the hiring experience. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at Adobe by 2x See who you know",
+      "score": 75,
       "matchedSkills": [
         "React",
-        "Next.js"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Lead Engineer (React/Next.JS)",
-      "company": "Quest Global",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-engineer-react-next-js-at-quest-global-4495095659",
-      "postedAt": "2026-11-27",
-      "jobId": "4495095659",
-      "description": "",
-      "score": 40,
-      "matchedSkills": [
-        "React",
-        "Next.js"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Product Engineer (TypeScript, Node.js, React)",
-      "company": "DataLunix",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-product-engineer-typescript-node-js-react-at-datalunix-4490585667",
-      "postedAt": "2026-11-27",
-      "jobId": "4490585667",
-      "description": "",
-      "score": 32,
-      "matchedSkills": [
-        "React",
+        "Next.js",
+        "Redux",
+        "JavaScript",
         "TypeScript",
+        "HTML",
+        "Express",
+        "REST",
+        "GraphQL",
+        "Docker",
+        "Kubernetes",
+        "GCP",
+        "Jenkins",
+        "CI/CD",
+        "SQL",
+        "MongoDB",
+        "Jest",
+        "Testing Library"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Lead Software Engineer - Fullstack(ReactJS, AWS, Javascript, Typescript, CI/CD)",
+      "company": "Ellucian",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-software-engineer-fullstack-reactjs-aws-javascript-typescript-ci-cd-at-ellucian-4443112534",
+      "postedAt": "2026-11-28",
+      "jobId": "4443112534",
+      "description": "",
+      "score": 38,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "CI/CD"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Delivery AI Software Engineer",
+      "company": "Foundrings LLP",
+      "location": "Gurgaon, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/delivery-ai-software-engineer-at-foundrings-llp-4496012899",
+      "postedAt": "2026-11-28",
+      "jobId": "4496012899",
+      "description": "Delivery AI Software Engineer Foundrings LLP Gurgaon, Haryana, India 2 hours ago Be among the first 25 applicants See who Foundrings LLP has hired for this role Apply Join or sign in to find your next job Join to apply for the Delivery AI Software Engineer role at Foundrings LLP Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Delivery AI Software Engineer at Foundrings LLP Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Who We Are Boston Consulting Group partners with leaders in business and society to tackle their most important challenges and capture their greatest opportunities. BCG was the pioneer in business strategy when it was founded in 1963. Today, we help clients with total transformation-inspiring complex change, enabling organizations to grow, building competitive advantage, and driving bottom-line impact. To succeed, organizations must blend digital and human capabilities. Our diverse, global teams bring deep industry and functional expertise and a range of perspectives to spark change. BCG delivers solutions through leading-edge management consulting along with technology and design, corporate and digital ventures—and business purpose. We work in a uniquely collaborative model across the firm and throughout all levels of the client organization, generating results that allow our clients to thrive. We Are BCG X We’re a diverse team of more than 3,000 tech experts united by a drive to make a difference. Working across industries and disciplines, we combine our experience and expertise to tackle the biggest challenges faced by society today. We go beyond what was once thought possible, creating new and innovative solutions to the world’s most complex problems. Leveraging BCG’s global network and partnerships with leading organizations, BCG X provides a stable ecosystem for talent to build game-changing businesses, products, and services from the ground up, all while growing their career. Together, we strive to create solutions that will positively impact the lives of millions. What You'll Do As a part of BCG’s X team, you will work closely with consulting teams on a diverse range of advanced topics. You will have the opportunity to leverage software development methodologies to deliver value to BCG's Consulting &amp; X (case) teams, X Product teams and Practice Areas (domain) through providing software developer subject matter expertise and accelerated execution support. You will collaborate with teams to gather requirements, specify, design, develop, deliver, and support software solutions serving client needs. You will provide technical support through deeper understanding of relevant software solutions and processes to build high quality and efficient technology solutions. Assignments will range from short term Proof of concepts/Minimum viable product to long term cases with enterprise grade software development as a critical enabler through the project level description of the role responsibilities and impact within the organization. YOU’RE GOOD AT Expert in .net core, .net framework, C#, MVC, WebAPI, REST &amp; GraphQL Experience on Python, LangGraph, LangChain, or similar AI tools/frameworks (cursor, claude, devin etc). Strong knowledge of ORM frameworks, APIs, databases, application development, and debugging. Experience with advanced JavaScript frameworks such as Angular / React Understanding of fundamental design principles behind a scalable application Strong understanding of Object-oriented programing Ability to understand business requirements and translate them into technical requirements Support the development of AI agents, bots, automation workflows, and LLM-based features. Familiarity with code versioning tools, Docker &amp; Kubernetes End to end ownership with excellent analytical and communication skills. What You'll Bring Bachelor’s or master’s degree in computer science, Information Technology, or a related field 2-4 years of relevant experience in software engineering Experience creating and using web APIs &amp; developing in multiple tech Work across backend, frontend, APIs, integrations, and AI-led product capabilities. Experience with developing one or more of AWS, Azure and GCP cloud environments. Full stack application development Understanding the nature of asynchronous programming and its quirks and workarounds Boston Consulting Group is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, age, religion, sex, sexual orientation, gender identity / expression, national origin, disability, protected veteran status, or any other characteristic protected under national, provincial, or local law, where applicable, and those with criminal histories will be considered in a manner consistent with applicable state and local laws. BCG is an E - Verify Employer. Click here for more information on E-Verify. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at Foundrings LLP by 2x See who you know",
+      "score": 31,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "Express",
+        "REST",
+        "GraphQL",
+        "Docker",
+        "Kubernetes",
+        "GCP"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Full Stack Developer (Next.js & Node.js)",
+      "company": "TechVraksh | IT Solutions & Consulting",
+      "location": "Connaught Place, Delhi, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-next-js-node-js-at-techvraksh-it-solutions-consulting-4494218198",
+      "postedAt": "2026-11-27",
+      "jobId": "4494218198",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "Next.js",
         "Node"
       ],
       "excluded": false
     },
     {
-      "title": "Full Stack Lead Engineer",
-      "company": "Modulr",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-lead-engineer-at-modulr-4452436359",
-      "postedAt": "2026-11-26",
-      "jobId": "4452436359",
-      "description": "Full Stack Lead Engineer Modulr Pune Division, Maharashtra, India 23 hours ago 145 applicants See who Modulr has hired for this role Apply Join or sign in to find your next job Join to apply for the Full Stack Lead Engineer role at Modulr Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Full Stack Lead Engineer at Modulr Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Are you curious, excited by experimentation and always looking to innovate? Do you want to work in embedded payments where you can keep learning and developing whilst getting hands-on experience? Do you want to have the opportunity to play an important role in a rapidly growing and exciting Fintech business? If so, we would love to connect and collaborate! We want to hire ambitious, and value-adding talent into Modulr, one of the fastest growing payments businesses in the UK and Europe. Modulr is experiencing significant growth, and in this role you will work in a cross-functional team who are asked to solve a problem, rather than be handed a task to do. This is an excellent opportunity to work in a high-growth environment with a fast-paced and collaborative culture where you will have great opportunities to work on challenging problems across the entire technology stack. About Us At Modulr our mission is to move money efficiently to power business productivity. We are building a new digital payments service to make money flow more efficiently through businesses and the economy. This is a new type of payments account that is built for businesses that need faster, easier and more reliable ways to move money. Our flexible platform and innovative approach allows our customers to utilise our payments account instead of a traditional bank account. Our accounts come with a sort code and account number, access to payment systems (eg Faster Payments and Visa) and everything our customers need from a payments account. They can instantly open as many accounts as they need, automate how they make and receive payments as well as the reconciliation processes these create. All in real time, 24/7 through their own systems utilising our API that integrates into any platform. Our founding team has a wealth of experience in the payments industry and growing successful businesses. Modulr is backed by payments giants PayPal Ventures and FIS Ventures, as well as startup and scale up specialists Blenheim Chalcot, General Atlantic, Frog and Highland Europe which enables us to leverage their resources and expertise to drive our growth initiatives. These partnerships provide us with the necessary provisions to propel our business to new heights. Modulr values Building the extraordinary; going that extra mile. Owning the opportunity; be passionate and proud of the time you invest. Move at pace; reach goals faster whilst supported on your career journey. Achieve it together, working collaboratively and being a Modulite. The Role The Full Stack Lead Engineer is a vital role within Modulr, where you will be responsible for building an autonomous, high performing engineering squad to foster an environment where decisions are delegated, made and communicated effectively. You will drive technical strategy with a strong emphasis on Python and FastAPI backend development while remaining deeply hands-on with core development. The role is a blend of hands-on Python development, technical leadership, mentoring, and operational excellence. You will lead the architecture and implementation of robust, scalable backend systems using FastAPI, cloud infrastructure on AWS, and coordinate full-stack solutions with frontend teams. Specific duties Lead a squad of software engineers, driving technical excellence through code reviews, architectural guidance, pair programming, and mentoring with strong emphasis on Python and FastAPI best practices. Technically efficient to write production-quality Python code, designing high-performance REST APIs, managing databases, async operations, and establishing coding standards. Own backend architecture decisions and lead the design of scalable, robust systems using Python, relational databases (PostgreSQL/MySQL), caching layers, and message queues. Lead technical strategy for AWS cloud deployments, ensuring security, reliability, scalability, and operational excellence. Mentor team members to develop deep full stack expertise for both backend &amp; frontend through 1-2-1s, code reviews, and pair programming, fostering their technical growth and career progression. Plan squad deliverables and delegate responsibilities clearly, ensuring the team has well-defined goals, unblocked paths to success, and regular progress tracking. Collaborate with Frontend, DevOps, and Product teams to deliver integrated solutions, ensuring seamless API integration between backend and frontend. Drive agile practices and conduct productive ceremonies (stand-ups, sprint planning, reviews, retros), promoting continuous improvement and team autonomy. Drive hiring and recruitment, conducting technical interviews, assessments, and candidate evaluations while representing Modulr's engineering culture and values. Report on squad progress, outcomes, and technical achievements to leadership; share knowledge and best practices across the broader Engineering organisation. About You Must Have : Expert-level proficiency in Python (9+ years), with deep knowledge of Python frameworks, async programming, and backend development best practices. Strong, hands-on experience with FastAPI, including building high-performance REST APIs, dependency injection, validation, and async operations. Solid experience with React and modern JavaScript/TypeScript, with understanding of full-stack integration and frontend-backend communication patterns. Hands-on experience designing, building and deploying systems on AWS (EC2, S3, Lambda, RDS, API Gateway, etc). Proven software development and technical team leadership experience, with a strong understanding of backend engineering practices and processes. Strong understanding of system design, microservices architecture, database design, and cloud-native application patterns. Experience with relational databases (PostgreSQL, MySQL) and understanding of data modeling, optimization, and migrations. Strong testing discipline (unit, integration, and end-to-end testing) with TDD mindset for backend systems. Demonstrated ability to mentor engineers and lead technical decision-making in a collaborative environment. Experience with Docker, Kubernetes, and container orchestration. Knowledge of DevOps practices, CI/CD pipelines, and Infrastructure as Code. Good to have: Experience with caching solutions (Redis), message queues (RabbitMQ, Kafka), and async task processing. Experience in the fintech or payments domain. Key Attributes: Strong problem-solver with deep analytical and critical thinking skills; ability to balance pragmatism with technical excellence. Excellent communication skills; ability to articulate complex technical concepts to both technical and non-technical stakeholders. Self-directed and proactive, with a drive to continuously learn and innovate in Python and backend technologies. Passionate about code quality, performance optimization, and building scalable, maintainable systems. Team player with strong collaborative and leadership presence, comfortable guiding the team through technical decisions. ModInclusion At Modulr, we are working hard to build a more positive diverse and inclusive culture that helps everyone to feel they belong and can truly bring their whole self to work. Not only is it the right thing to do for everyone in the Modulr team, it's also the right thing to do for our business, the community we operate in and attracting future talent. As part of our approach, we actively welcome applications from candidates with diverse backgrounds. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Financial Services Referrals increase your chances of interviewing at Modulr by 2x See who you know",
-      "score": 31,
+      "title": "Associate Software Engineer",
+      "company": "TalentRabbit",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4493887987",
+      "postedAt": "2026-11-27",
+      "jobId": "4493887987",
+      "description": "Associate Software Engineer TalentRabbit Gurugram, Haryana, India 21 hours ago Over 200 applicants See who TalentRabbit has hired for this role Apply Save Join or sign in to save this job Join to save Associate Software Engineer at TalentRabbit Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job About the Role We are looking for a motivated and enthusiastic Associate Software Engineer to join our engineering team. The ideal candidate should have a strong foundation in programming, problem-solving, and software development fundamentals, along with a willingness to learn new technologies and contribute to real-world engineering projects. You will work closely with experienced engineers to design, develop, test, debug, and maintain scalable software applications. Key Responsibilities Design, develop, test, and maintain software applications based on business requirements. Write clean, efficient, maintainable, and reusable code. Collaborate with senior engineers, product managers, and QA teams to deliver high-quality software. Participate in code reviews and follow established coding standards and best practices. Identify, troubleshoot, and resolve software defects and technical issues. Develop and integrate APIs and work with databases. Participate in Agile development processes, including sprint planning and daily stand-ups. Write unit tests and support application testing and debugging. Stay updated with emerging technologies, development tools, and software engineering practices. Contribute to technical documentation and continuous improvement initiatives. Required Skills &amp; Qualifications Strong understanding of programming fundamentals, data structures, and algorithms. Proficiency in at least one programming language, such as Java, Python, JavaScript, C++, or C# . Basic knowledge of object-oriented programming (OOP) concepts. Familiarity with SQL and relational databases. Understanding of software development lifecycle (SDLC) and software testing fundamentals. Basic knowledge of REST APIs and web development concepts. Familiarity with Git or other version control systems. Strong analytical, problem-solving, and debugging skills. Good communication skills and the ability to work effectively in a team. Willingness to learn, adapt, and work with new technologies. Preferred Qualifications Internship experience or academic project experience in software development. Familiarity with frameworks such as Spring Boot, React, Angular, Django, or similar technologies. Exposure to cloud platforms such as AWS, Microsoft Azure, or Google Cloud. Knowledge of CI/CD pipelines, Docker, or automated testing tools. Contributions to GitHub projects or participation in coding competitions. What We Offer Opportunities to work on real-world software engineering projects. Mentorship and technical guidance from experienced engineers. Exposure to modern technologies and development practices. A collaborative environment that encourages innovation and continuous learning. Opportunities for professional growth and career advancement. Ideal Candidate Profile We are looking for candidates who demonstrate: A strong foundation in computer science and programming. A passion for building software and solving technical challenges. A proactive attitude toward learning and problem-solving. The ability to take ownership of assigned tasks and deliver results. A commitment to writing quality code and continuously improving technical skills. Show more Show less Seniority level Entry level Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at TalentRabbit by 2x See who you know",
+      "score": 25,
       "matchedSkills": [
         "React",
         "JavaScript",
-        "TypeScript",
         "REST",
         "Docker",
-        "Kubernetes",
         "CI/CD",
         "SQL"
       ],
       "excluded": false
     },
     {
-      "title": "AVP Solution Architect (L11)",
-      "company": "Synchrony",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/avp-solution-architect-l11-at-synchrony-4495804153",
-      "postedAt": "2026-11-27",
-      "jobId": "4495804153",
-      "description": "AVP Solution Architect (L11) Synchrony Hyderabad, Telangana, India 2 hours ago Be among the first 25 applicants See who Synchrony has hired for this role Apply Join or sign in to find your next job Join to apply for the AVP Solution Architect (L11) role at Synchrony Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save AVP Solution Architect (L11) at Synchrony Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Role Title: AVP, Solution Architect (L11) Company Overview: Synchrony (NYSE: SYF) is a leading consumer financing company that has been at the heart of American commerce and opportunity for nearly a century. Synchrony delivers credit and banking products that empower tens of millions of consumers to improve their financial lives and access what matters most. Leveraging innovative solutions that are shaping the future of retail commerce, Synchrony supports the growth and success of some of the nation’s most respected brands, alongside hundreds of thousands of small and midsize businesses, including health and wellness providers. Committed to excellence in service and culture, Synchrony is proud to be named as #3 as a Great Place to Work® in India and is honored to be ranked the #1 Best Company to Work For® in the U.S. by Fortune magazine and Great Place to Work®. For more information, visit www.synchrony.com. Organization Overview Synchrony's Engineering Team is a dynamic and innovative team dedicated to driving technological excellence. As a member of this Team, you'll play a pivotal role in designing and developing cutting-edge tech stack and solutions that redefine industry standards. The Credit Card that we use every day to purchase our essentials and later settle the bills - A simple process that we all are used to on a day-to-day basis. Now, consider the vast complexity hidden behind this seemingly simple process, operating tirelessly for millions of cardholders. The sheer volume of data processed is mind-boggling. Fortunately, advanced technology stands ready to automate and manage this constant torrent of information, ensuring smooth transactions around the clock, 365 days a year. Our collaborative environment encourages creative problem-solving and fosters career growth. Join us to work on diverse projects, from fintech to data analytics, and contribute to shaping the future of technology. If you're passionate about engineering and innovation, Synchrony's Engineering Team is the place to be. Role Summary/Purpose AVP, Solution Architect will be responsible for development and support of Web based digital applications and delivering high-quality solutions. The ideal candidate would be part of a major technology transformation team responsible for moving towards cloud platform in micro services architecture using Spring Frameworks, in memory data grid, micro-front ends, React JS, responsive design etc leveraging latest AI tools and capabilities. Key Responsibilities Own end-to-end architecture and technical direction for full stack web applications (UI, APIs, services, and data), aligning solutions to business goals and enterprise standards. Translate business and non-functional requirements into target architecture, detailed solution designs (HLD/LLD), and delivery roadmaps. Define front-end and back-end architecture patterns: React application structure, state management, Micro-Frontend strategy (where applicable), and Java/Spring Boot service design (layering, APIs, integrations). Design secure and scalable integrations (REST/event-driven), including authentication/authorization patterns (SSO/OAuth2/OIDC, JWT), API gateways, and data flows. Establish architecture guardrails and engineering standards (coding practices, API standards, error handling, logging, observability, performance, accessibility) and ensure adoption through reviews and governance. Guide teams on performance, resiliency, availability, and operational readiness (SLOs/SLAs, monitoring/alerting, capacity planning, DR). Drive technical risk management: identify dependencies, highlight gaps early, and propose mitigation/migration strategies (modernization, refactoring, tech debt reduction). Collaborate with product and delivery leadership on estimation inputs, sequencing, and release planning; support teams through complex technical decisions and trade-offs. Mentor engineers across the stack (Synchrony and vendor), promoting reusable components, reference implementations, and consistent patterns. Communicate architecture decisions and trade-offs to stakeholders; document decisions using ADRs and maintain architecture artifacts. Evaluate emerging technologies (including AI-assisted development and AI-enabled features) and recommend practical adoption with security/compliance guardrails. Required Skills/Knowledge Bachelor’s degree in Computer Science or related field (or equivalent experience) with 8+ years in software engineering, including 3+ years in architecture/technical leadership roles on full stack solutions or in lieu of a degree 10+ years in software engineering Deep hands-on expertise in Java, Spring/Spring Boot, and building scalable APIs/microservices (REST, asynchronous messaging/eventing). Strong hands-on experience with React JS and modern front-end engineering (TypeScript preferred, component architecture, performance optimization, accessibility basics). Experience designing and governing end-to-end full stack architectures, including API contracts, versioning, backward compatibility, and integration patterns. Strong knowledge of security-by-design across UI and services: OWASP, secure coding, secrets management, SSO/OAuth2/OIDC, CSRF/XSS protections, and secure API design. Experience with AWS and cloud-native architecture (preferred): containerization, autoscaling, networking, observability, and cost/performance trade-offs. Strong understanding of CI/CD and DevSecOps practices (build automation, quality gates, security scans, release strategies) and ability to define engineering guardrails. Proficiency in SQL and NoSQL technologies, data modeling, query optimization, caching strategies, and transactional vs eventual consistency trade-offs. Familiarity with Micro-Frontends and front-end platform governance is a plus. Strong understanding of SDLC (Agile), release/change management, incident management, and production readiness expectations. AI-assisted development proficiency (e.g., GitHub Copilot/enterprise LLM tools) to accelerate design, coding, testing, and documentation—used responsibly with security, privacy, and IP considerations. Desired Skills/Knowledge Excellent communication, stakeholder management, and problem-solving skills; ability to lead cross-team design discussions and drive alignment. Flexibility to support critical releases/incidents as needed. Eligibility Criteria Bachelor’s degree in Computer Science or related field (or equivalent experience) with 8+ years in software engineering, including 3+ years in architecture/technical leadership roles on full stack solutions or in lieu of a degree 10+ years in software engineering Work Timings: 2:00 PM - 11:00 PM IST This role qualifies for Enhanced Flexibility offered in Synchrony India and will require the incumbent to be available between 06:00 AM Eastern Time – 11:30 AM Eastern Time (timings are anchored to US Eastern hours and will adjust twice a year locally). This window is for meetings with India and US teams. The remaining hours will be flexible for the employee to choose. Exceptions may apply periodically due to business needs) We are proud to offer flexibility at Synchrony. Our way of working allows you the option to work from home or workspaces in our Regional Engagement Hubs—Hyderabad, Bengaluru, Pune, Kolkata, or Delhi/NCR. Occasionally you may be required to commute or travel to Hyderabad or one of the Regional Engagement Hubs for in person engagement activities such as business or team meetings, trainings, and culture events. For Internal Applicants Understand the criteria or mandatory skills required for the role, before applying Inform your manager and HRM before applying for any role on Workday Ensure that your professional profile is updated (fields such as education, prior experience, other skills) and it is mandatory to upload your updated resume (Word or PDF format) Must not be any corrective action plan (Formal/Final Formal) L9+ Employees who have completed 18 months in the organization and 12 months in their current role and level are only eligible. L9+ Employees can only apply for this opportunity. Grade/Level: 11 Job Family Group Information Technology Show more Show less Seniority level Not Applicable Employment type Full-time Industries Financial Services Referrals increase your chances of interviewing at Synchrony by 2x See who you know",
-      "score": 22,
+      "title": "Frontend Engineer — React Native",
+      "company": "Scalio",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/frontend-engineer-%E2%80%94-react-native-at-scalio-4495370347",
+      "postedAt": "2026-11-28",
+      "jobId": "4495370347",
+      "description": "",
+      "score": 20,
       "matchedSkills": [
-        "React",
-        "TypeScript",
-        "REST",
-        "CI/CD",
-        "SQL"
+        "React"
       ],
       "excluded": false
     },
     {
-      "title": "Lead Software Engineer",
-      "company": "Mastercard",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-software-engineer-at-mastercard-4493828933",
-      "postedAt": "2026-11-26",
-      "jobId": "4493828933",
-      "description": "Lead Software Engineer Mastercard Pune Division, Maharashtra, India 19 hours ago 45 applicants See who Mastercard has hired for this role Apply Join or sign in to find your next job Join to apply for the Lead Software Engineer role at Mastercard Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Lead Software Engineer at Mastercard Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Our Purpose Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential. Title And Summary Lead Software Engineer Overview Mastercard is seeking a Technical Lead to join the Cardholder Services, Global Benefits team in Pune, India. The team develops next-generation products and services that enable cardholders to securely and efficiently access and use benefits across digital channels. Role As a Technical Lead, you will provide hands-on technical leadership across the design, development, integration, testing, and delivery of CHS applications. You will lead technical design and architecture decisions across Java/Spring Boot services, React/Angular applications, APIs, databases, event-driven integrations, and cloud platforms. You will drive engineering best practices, technical evaluations and PoCs, resolve complex technical issues, and ensure solutions are scalable, secure, resilient, and production-ready. You will collaborate with Product, Engineering, Architecture, and QE teams and provide technical guidance and mentoring to engineers. Skills / Requirements Strong hands-on experience in Java, J2EE, Spring, and Spring Boot Strong hands-on experience with React and/or Angular Deep experience with REST APIs, Web Services, and microservices architecture Strong experience with Oracle/SQL, including query optimization and data validation Experience With Kafka Or Other Event-driven/messaging Platforms Strong understanding of distributed systems, design patterns, scalability, and resiliency Experience with CI/CD, Git, code reviews, and automated deployment pipelines Experience with Kubernetes, Cloud Foundry, containers, or equivalent cloud platforms Knowledge of API gateways, authentication/authorization, and secure service-to-service integrations Strong debugging, root-cause analysis, and production-support experience Ability to lead technical design, architecture reviews, PoCs, and complex technical initiatives Strong technical leadership, communication, collaboration, and mentoring skills Good to Have Playwright and/or Selenium automation experience API and UI test automation experience TDD, performance testing, and service virtualization Batch/file-processing and data platforms such as Hadoop/Ozone Data replication and active-active resiliency concepts Payments, Benefits, Or FinTech Domain Experience Education Bachelor's degree in Computer Science, Information Technology, Engineering, or equivalent relevant education and experience. Corporate Security Responsibility All activities involving access to Mastercard assets, information, and networks comes with an inherent risk to the organization and, therefore, it is expected that every person working for, or on behalf of, Mastercard is responsible for information security and must: Abide by Mastercard’s security policies and practices; Ensure the confidentiality and integrity of the information being accessed; Report any suspected information security violation or breach, and Complete all periodic mandatory security trainings in accordance with Mastercard’s guidelines. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Financial Services, IT Services and IT Consulting, and Technology, Information and Internet Referrals increase your chances of interviewing at Mastercard by 2x See who you know",
-      "score": 22,
-      "matchedSkills": [
-        "React",
-        "REST",
-        "Kubernetes",
-        "CI/CD",
-        "SQL"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Tech S and T-Dot Net-React -Fullstack Developer-Senior -RT-GD02",
+      "title": "Tech S and T-Fullstack-React-Developer-Senior-RT-GD02",
       "company": "EY",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/tech-s-and-t-dot-net-react-fullstack-developer-senior-rt-gd02-at-ey-4485808592",
-      "postedAt": "2026-11-26",
-      "jobId": "4485808592",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Full Stack Developer (.Net + React/Angular)",
-      "company": "ICE",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-developer-net-%2B-react-angular-at-ice-4479816733",
-      "postedAt": "2026-11-26",
-      "jobId": "4479816733",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Associate/Senior Associate, Application Developer(Fullstack with Angular/ReactJS), Consumer Banking Group Technology",
-      "company": "DBS Bank",
-      "location": "Greater Hyderabad Area",
-      "url": "https://in.linkedin.com/jobs/view/associate-senior-associate-application-developer-fullstack-with-angular-reactjs-consumer-banking-group-technology-at-dbs-bank-4480359002",
+      "url": "https://in.linkedin.com/jobs/view/tech-s-and-t-fullstack-react-developer-senior-rt-gd02-at-ey-4494218555",
       "postedAt": "2026-11-27",
-      "jobId": "4480359002",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Full Stack Engineer (.NET/ReactJS) (f/m/d)",
-      "company": "Thinkproject",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-net-reactjs-f-m-d-at-thinkproject-4475949571",
-      "postedAt": "2026-11-26",
-      "jobId": "4475949571",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Engineer- ReactJS Developer",
-      "company": "Vontier",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-engineer-reactjs-developer-at-vontier-4495571694",
-      "postedAt": "2026-11-27",
-      "jobId": "4495571694",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Engineer- ReactJS Developer",
-      "company": "Driivz",
-      "location": "Greater Bengaluru Area",
-      "url": "https://in.linkedin.com/jobs/view/senior-engineer-reactjs-developer-at-driivz-4495026603",
-      "postedAt": "2026-11-26",
-      "jobId": "4495026603",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "UI Developer – React & Test Automation, AS",
-      "company": "Deutsche Bank",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/ui-developer-%E2%80%93-react-test-automation-as-at-deutsche-bank-4495539507",
-      "postedAt": "2026-11-26",
-      "jobId": "4495539507",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Hiring Senior Fullstack React with Github copilot - Pune (8-14 yrs)- Hybrid",
-      "company": "Luxoft India",
-      "location": "Pune City, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/hiring-senior-fullstack-react-with-github-copilot-pune-8-14-yrs-hybrid-at-luxoft-india-4495545342",
-      "postedAt": "2026-11-26",
-      "jobId": "4495545342",
+      "jobId": "4494218555",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -222,9 +138,9 @@
       "title": "Senior Technical Consultant - Full Stack (.NET , React) , D&M",
       "company": "Autodesk",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-technical-consultant-full-stack-net-react-d-m-at-autodesk-4469670921",
-      "postedAt": "2026-11-27",
-      "jobId": "4469670921",
+      "url": "https://in.linkedin.com/jobs/view/senior-technical-consultant-full-stack-net-react-d-m-at-autodesk-4469673753",
+      "postedAt": "2026-11-28",
+      "jobId": "4469673753",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -233,26 +149,12 @@
       "excluded": false
     },
     {
-      "title": "Senior Technical Consultant – Full Stack (.NET, React), AEC / D&M",
+      "title": "Senior Technical Consultant - Full Stack (.NET , React) , D&M",
       "company": "Autodesk",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-technical-consultant-%E2%80%93-full-stack-net-react-aec-d-m-at-autodesk-4469668973",
-      "postedAt": "2026-11-27",
-      "jobId": "4469668973",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Junior Full Stack and Mobile Developer (React Native) Intern",
-      "company": "RevLabs",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/junior-full-stack-and-mobile-developer-react-native-intern-at-revlabs-4493844089",
-      "postedAt": "2026-11-26",
-      "jobId": "4493844089",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-technical-consultant-full-stack-net-react-d-m-at-autodesk-4479355054",
+      "postedAt": "2026-11-28",
+      "jobId": "4479355054",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -263,32 +165,16 @@
     {
       "title": "Guidewire Digital-Senior",
       "company": "EY",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/guidewire-digital-senior-at-ey-4477037022",
-      "postedAt": "2026-11-26",
-      "jobId": "4477037022",
-      "description": "Guidewire Digital-Senior EY Hyderabad, Telangana, India 17 hours ago Be among the first 25 applicants See who EY has hired for this role Apply Join or sign in to find your next job Join to apply for the Guidewire Digital-Senior role at EY Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Guidewire Digital-Senior at EY Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. Job purpose: Technical Lead in the IT Consulting Services team to work on various Guidewire implementation projects with Portal and EDGE implementation for our customers across the globe. Your client responsibilities: Need to work as a team leader (technical leader) to contribute in various technical streams of Guidewire implementation project. Interface and communicate with the onsite coordinators Planning and monitoring of the project deliverables from the team. Mentor the project team in executing the identified projects Regular status reporting to the Manager and onsite coordinators Interface with the customer representatives as and when needed Willing to travel to the customers locations on need basis Should be able to handle demanding clients and handle the deliveries Your people responsibilities :- as a team leader you will: Building a quality culture Manage the performance management for the direct reporters, as per the organization policies Foster teamwork and lead by example Training and mentoring of project resources Participating in the organization-wide people initiatives We are looking for the candidates with the following: BE/BTech/MCA with a sound industry experience of 7 to 10 Yrs You will need to have:(GW Portal and EDGE Competencies, AngularJS, ReactJS) Mandatory skills: Java 8+, JSON, REST API, ReactJS/AngularJS, Javascript, HTML. Should have strong knowledge and experience on Tomcat and or Websphere/Weblogic Real time knowledge and experience on enterprise system integration, Preferably from Insurance domain background. Should have understanding and experience of software development best practices. Excellent business communication skills. Excellent leadership skills. Experience in Guidewire Portals. Experience in Insurance domain, preferably in Property &amp; Casualty. Experience preferred: REST API, ReactJS/AngularJS, Core java, Gosu &amp; Insurance sector domain experience. Good to Have: Git repository, Guidewire Certified is an added advantage, Template Design Pattern. Preferred Skills: Experience in GuideWire, Policy Center Configuration/ Integration/Conversion Experience in Insurance domain, preferably in Property &amp; Casualty. Prior Client facing experience EY | Building a better working world EY is building a better working world by creating new value for clients, people, society and the planet, while building trust in capital markets. Enabled by data, AI and advanced technology, EY teams help clients shape the future with confidence and develop answers for the most pressing issues of today and tomorrow. EY teams work across a full spectrum of services in assurance, consulting, tax, strategy and transactions. Fueled by sector insights, a globally connected, multi-disciplinary network and diverse ecosystem partners, EY teams can provide services in more than 150 countries and territories. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Professional Services Referrals increase your chances of interviewing at EY by 2x See who you know",
-      "score": 19,
-      "matchedSkills": [
-        "React",
-        "JavaScript",
-        "HTML",
-        "REST"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Full Stack Developer",
-      "company": "Cyient",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-at-cyient-4493868593",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/guidewire-digital-senior-at-ey-4477701637",
       "postedAt": "2026-11-27",
-      "jobId": "4493868593",
-      "description": "Full Stack Developer Cyient Bengaluru, Karnataka, India 7 hours ago 98 applicants See who Cyient has hired for this role Apply Join or sign in to find your next job Join to apply for the Full Stack Developer role at Cyient Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Full Stack Developer at Cyient Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Experience:5 yrs to 6 yrs&nbsp; Description: Location: Bengaluru Job Responsibilities Full Stack Developer who could design, develop, and maintain scalable web applications and cloud-native solutions. The ideal candidate should have strong experience across both frontend and backend technologies, cloud platforms (Azure and AWS), and modern CI/CD practices. This role requires close collaboration with product owners, architects, DevOps engineers, and cross-functional teams to deliver high-quality software solutions. Implement Apps and models to forecast failures, detect anomalies, and improve fleet maintenance planning Develop centralized software and configuration intelligence services supporting SDV diagnostics, version tracking, and software integrity validation Deliver integrated diagnostic workflows aligned with OTA processes, including automated pre-checks and post-update validation Enable continuous lifecycle monitoring of vehicle health, diagnostics, and software updates Develop cloud-hosted remote diagnostic client capabilities using standardized APIs (e.g., SOVD) for real-time data, fault, and log retrieval Deliver capabilities to initiate remote diagnostic sequences, trigger tests, and access ECU functions without physical vehicle interaction Enable automation across engineering, aftersales, and service workflows and develop scalable session management, authentication, and vehicle-state awareness for secure remote diagnostics operations Enable OEM service operations and fleet-wide remote diagnostics through secure, scalable, and high-performance cloud solutions Collaborate with cross-functional teams and drive AI strategy for diagnostics Skills Required Technical Skills: 5 to 6 Years of Software Development experience using Java, Springboot Microservices, C#, .net, REACT, RUST, TAURI &amp; Python Knowledge on Source code versioning (Github) Experience in Software change &amp; Release Management Preferred Skills: Good communication skills and ability to work in &amp; contribute as a good team player Experience in the automotive field and exposure to a multi-cultural environment is an added advantage. Good to have experience in Automotive Domain with experience on Diagnostic Protocols Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Cyient by 2x See who you know",
-      "score": 13,
+      "jobId": "4477701637",
+      "description": "Guidewire Digital-Senior EY Gurugram, Haryana, India 17 hours ago 54 applicants See who EY has hired for this role Apply Join or sign in to find your next job Join to apply for the Guidewire Digital-Senior role at EY Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Guidewire Digital-Senior at EY Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. Job purpose: (part of description) Technical Lead in the Technology Consulting team to work on various Guidewire implementation projects for our customers across the globe. Your client responsibilities: (part of description) GW Experience: Minimum 3 years Experience in JUTRO framework (Mandatory) Experience in backend Edge framework Domain : Insurance (good to have) Unit Testing: GUnit, JEST Familiarity with architecture styles/APIs (REST, RPC) JSON and Rest API integration Non Guidewire Exp: Frontend technologies : ReactJs (Mandatory) Backend technologies: .NET/Java (Mandatory) Domain : Insurance (good to have) Unit Testing: GUnit, JEST Familiarity with architecture styles/APIs (REST, RPC) JSON and Rest API integration EY | Building a better working world EY is building a better working world by creating new value for clients, people, society and the planet, while building trust in capital markets. Enabled by data, AI and advanced technology, EY teams help clients shape the future with confidence and develop answers for the most pressing issues of today and tomorrow. EY teams work across a full spectrum of services in assurance, consulting, tax, strategy and transactions. Fueled by sector insights, a globally connected, multi-disciplinary network and diverse ecosystem partners, EY teams can provide services in more than 150 countries and territories. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Professional Services Referrals increase your chances of interviewing at EY by 2x See who you know",
+      "score": 16,
       "matchedSkills": [
         "React",
-        "CI/CD"
+        "REST",
+        "Jest"
       ],
       "excluded": false
     }
