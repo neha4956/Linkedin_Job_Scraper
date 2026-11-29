@@ -1,180 +1,189 @@
 {
-  "generatedAt": "2026-11-28T12:17:22.063Z",
-  "totalScraped": 330,
-  "totalMatched": 10,
+  "generatedAt": "2026-11-29T12:30:44.837Z",
+  "totalScraped": 264,
+  "totalMatched": 12,
   "jobs": [
     {
-      "title": "Software Development Engineer 3",
-      "company": "Adobe",
-      "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-3-at-adobe-4495085925",
-      "postedAt": "2026-11-27",
-      "jobId": "4495085925",
-      "description": "Software Development Engineer 3 Adobe Noida, Uttar Pradesh, India 1 day ago 137 applicants See who Adobe has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Development Engineer 3 role at Adobe Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Development Engineer 3 at Adobe Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Key Responsibilities Build responsive, accessible, high-performance web interfaces using React, JavaScript/TypeScript, HTML5, and CSS3. Develop reusable components, manage application state, and integrate with REST/GraphQL APIs. Write unit and integration tests (Jest, React Testing Library) and optimize for performance and cross-browser compatibility. Design, develop, and maintain RESTful APIs and microservices using Python and FastAPI. Model and query relational and NoSQL databases (PostgreSQL, MongoDB, Redis) and design efficient schemas. Implement authentication, authorization, logging, and error handling following secure coding practices. Write clean, tested, well-documented code (pytest, OpenAPI/Swagger). Build and maintain CI/CD pipelines using Jenkins (Jenkinsfile, shared libraries) and related tooling. Containerize applications with Docker and deploy and manage them on Kubernetes or equivalent platforms. Provision and manage cloud infrastructure on AWS/Azure/GCP using Infrastructure as Code (Terraform, CloudFormation, or Ansible). Set up monitoring, logging, and alerting (Prometheus, Grafana, ELK, CloudWatch, or similar) and participate in incident response. Automate build, test, release, and rollback processes; improve deployment reliability and speed. Required Qualifications 4–5 years of professional software development experience across frontend and backend. Strong proficiency in React, JavaScript (ES6+), HTML, and CSS; TypeScript is preferred. Strong proficiency in Python and hands-on experience building APIs with FastAPI (Flask/Django experience is a plus). Solid experience with SQL and NoSQL databases. Hands-on experience with Jenkins CI/CD pipelines and Git-based workflows. Experience with Docker and at least one major cloud platform (AWS, Azure, or GCP). Working knowledge of Infrastructure as Code (Terraform, CloudFormation, or Ansible). Understanding of REST API design, microservices architecture, and web security fundamentals (OWASP, OAuth2/JWT). Strong debugging, problem-solving, and communication skills. Preferred Qualifications Experience with Kubernetes and Helm. Familiarity with GitHub Actions, GitLab CI, or ArgoCD (GitOps). Experience with state management libraries (Redux, Zustand) and frameworks such as Next.js. Knowledge of message queues and async processing (Kafka, RabbitMQ, Celery, SQS). Experience with observability and performance tuning of production systems. Cloud or DevOps certifications (AWS Certified Developer/DevOps Engineer, CKA, etc.). Experience working in Agile/Scrum teams. Education Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience). About Adobe Adobe empowers everyone to create through innovative platforms and tools that unleash creativity, productivity and personalized customer experiences. Adobe’s industry-leading offerings including Adobe Acrobat Studio, Adobe Express, Adobe Firefly, Creative Cloud, Adobe Experience Platform, Adobe Experience Manager, and GenStudio enable people and businesses to turn ideas into impact, powered by AI and driven by human ingenuity. Our 30,000+ employees worldwide are creating the future and raising the bar as we drive the next decade of growth. We’re on a mission to hire the very best and believe in creating a company culture where all employees are empowered to make an impact. At Adobe, we believe that great ideas can come from anywhere in the organization. The next big idea could be yours. Let’s Adobe together At Adobe, we believe in creating a company culture where all employees are empowered to make an impact. Learn more about Adobe life, including our values and culture, focus on people, purpose and community, Adobe for All, comprehensive benefits programs, the stories we tell, the customers we serve, and how you can help us advance our mission of empowering everyone to create. Adobe is proud to be an Equal Employment Opportunity employer. We do not discriminate based on gender, race or color, ethnicity or national origin, age, disability, religion, sexual orientation, gender identity or expression, veteran status, or any other protected characteristic. Learn more. Adobe aims to make our Careers website and recruiting process accessible to any and all users. If you have a disability or special need that requires accommodation to navigate our website or complete the application process, email accommodations@adobe.com. AI Use Guidelines for Interviews: Our interviews are designed to reflect your own skills and thinking. The use of AI or recording tools during live interviews is not permitted unless explicitly invited by the interviewer or approved in advance as part of a reasonable accommodation. If these tools are used inappropriately or in a way that misrepresents your work, your application may not move forward in the process. At Adobe, we empower employees to innovate with AI — and we look for candidates eager to do the same. As part of the hiring experience, we provide clear guidance on where AI is encouraged during the process and where it’s restricted during live interviews. See how we think about AI in the hiring experience. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at Adobe by 2x See who you know",
-      "score": 75,
+      "title": "Senior Full-Stack Engineer – React, Next.js, Node.js (TypeScript), PostgreSQL & Azure",
+      "company": "Techdome",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-%E2%80%93-react-next-js-node-js-typescript-postgresql-azure-at-techdome-4495390607",
+      "postedAt": "2026-11-29",
+      "jobId": "4495390607",
+      "description": "",
+      "score": 58,
       "matchedSkills": [
         "React",
         "Next.js",
-        "Redux",
-        "JavaScript",
         "TypeScript",
-        "HTML",
-        "Express",
-        "REST",
-        "GraphQL",
-        "Docker",
-        "Kubernetes",
-        "GCP",
-        "Jenkins",
-        "CI/CD",
-        "SQL",
-        "MongoDB",
-        "Jest",
-        "Testing Library"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Lead Software Engineer - Fullstack(ReactJS, AWS, Javascript, Typescript, CI/CD)",
-      "company": "Ellucian",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-software-engineer-fullstack-reactjs-aws-javascript-typescript-ci-cd-at-ellucian-4443112534",
-      "postedAt": "2026-11-28",
-      "jobId": "4443112534",
-      "description": "",
-      "score": 38,
-      "matchedSkills": [
-        "React",
-        "JavaScript",
-        "TypeScript",
-        "CI/CD"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Delivery AI Software Engineer",
-      "company": "Foundrings LLP",
-      "location": "Gurgaon, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/delivery-ai-software-engineer-at-foundrings-llp-4496012899",
-      "postedAt": "2026-11-28",
-      "jobId": "4496012899",
-      "description": "Delivery AI Software Engineer Foundrings LLP Gurgaon, Haryana, India 2 hours ago Be among the first 25 applicants See who Foundrings LLP has hired for this role Apply Join or sign in to find your next job Join to apply for the Delivery AI Software Engineer role at Foundrings LLP Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Delivery AI Software Engineer at Foundrings LLP Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Who We Are Boston Consulting Group partners with leaders in business and society to tackle their most important challenges and capture their greatest opportunities. BCG was the pioneer in business strategy when it was founded in 1963. Today, we help clients with total transformation-inspiring complex change, enabling organizations to grow, building competitive advantage, and driving bottom-line impact. To succeed, organizations must blend digital and human capabilities. Our diverse, global teams bring deep industry and functional expertise and a range of perspectives to spark change. BCG delivers solutions through leading-edge management consulting along with technology and design, corporate and digital ventures—and business purpose. We work in a uniquely collaborative model across the firm and throughout all levels of the client organization, generating results that allow our clients to thrive. We Are BCG X We’re a diverse team of more than 3,000 tech experts united by a drive to make a difference. Working across industries and disciplines, we combine our experience and expertise to tackle the biggest challenges faced by society today. We go beyond what was once thought possible, creating new and innovative solutions to the world’s most complex problems. Leveraging BCG’s global network and partnerships with leading organizations, BCG X provides a stable ecosystem for talent to build game-changing businesses, products, and services from the ground up, all while growing their career. Together, we strive to create solutions that will positively impact the lives of millions. What You'll Do As a part of BCG’s X team, you will work closely with consulting teams on a diverse range of advanced topics. You will have the opportunity to leverage software development methodologies to deliver value to BCG's Consulting &amp; X (case) teams, X Product teams and Practice Areas (domain) through providing software developer subject matter expertise and accelerated execution support. You will collaborate with teams to gather requirements, specify, design, develop, deliver, and support software solutions serving client needs. You will provide technical support through deeper understanding of relevant software solutions and processes to build high quality and efficient technology solutions. Assignments will range from short term Proof of concepts/Minimum viable product to long term cases with enterprise grade software development as a critical enabler through the project level description of the role responsibilities and impact within the organization. YOU’RE GOOD AT Expert in .net core, .net framework, C#, MVC, WebAPI, REST &amp; GraphQL Experience on Python, LangGraph, LangChain, or similar AI tools/frameworks (cursor, claude, devin etc). Strong knowledge of ORM frameworks, APIs, databases, application development, and debugging. Experience with advanced JavaScript frameworks such as Angular / React Understanding of fundamental design principles behind a scalable application Strong understanding of Object-oriented programing Ability to understand business requirements and translate them into technical requirements Support the development of AI agents, bots, automation workflows, and LLM-based features. Familiarity with code versioning tools, Docker &amp; Kubernetes End to end ownership with excellent analytical and communication skills. What You'll Bring Bachelor’s or master’s degree in computer science, Information Technology, or a related field 2-4 years of relevant experience in software engineering Experience creating and using web APIs &amp; developing in multiple tech Work across backend, frontend, APIs, integrations, and AI-led product capabilities. Experience with developing one or more of AWS, Azure and GCP cloud environments. Full stack application development Understanding the nature of asynchronous programming and its quirks and workarounds Boston Consulting Group is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, age, religion, sex, sexual orientation, gender identity / expression, national origin, disability, protected veteran status, or any other characteristic protected under national, provincial, or local law, where applicable, and those with criminal histories will be considered in a manner consistent with applicable state and local laws. BCG is an E - Verify Employer. Click here for more information on E-Verify. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at Foundrings LLP by 2x See who you know",
-      "score": 31,
-      "matchedSkills": [
-        "React",
-        "JavaScript",
-        "Express",
-        "REST",
-        "GraphQL",
-        "Docker",
-        "Kubernetes",
-        "GCP"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Full Stack Developer (Next.js & Node.js)",
-      "company": "TechVraksh | IT Solutions & Consulting",
-      "location": "Connaught Place, Delhi, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-next-js-node-js-at-techvraksh-it-solutions-consulting-4494218198",
-      "postedAt": "2026-11-27",
-      "jobId": "4494218198",
-      "description": "",
-      "score": 26,
-      "matchedSkills": [
-        "Next.js",
-        "Node"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Associate Software Engineer",
-      "company": "TalentRabbit",
-      "location": "Gurugram, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4493887987",
-      "postedAt": "2026-11-27",
-      "jobId": "4493887987",
-      "description": "Associate Software Engineer TalentRabbit Gurugram, Haryana, India 21 hours ago Over 200 applicants See who TalentRabbit has hired for this role Apply Save Join or sign in to save this job Join to save Associate Software Engineer at TalentRabbit Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job About the Role We are looking for a motivated and enthusiastic Associate Software Engineer to join our engineering team. The ideal candidate should have a strong foundation in programming, problem-solving, and software development fundamentals, along with a willingness to learn new technologies and contribute to real-world engineering projects. You will work closely with experienced engineers to design, develop, test, debug, and maintain scalable software applications. Key Responsibilities Design, develop, test, and maintain software applications based on business requirements. Write clean, efficient, maintainable, and reusable code. Collaborate with senior engineers, product managers, and QA teams to deliver high-quality software. Participate in code reviews and follow established coding standards and best practices. Identify, troubleshoot, and resolve software defects and technical issues. Develop and integrate APIs and work with databases. Participate in Agile development processes, including sprint planning and daily stand-ups. Write unit tests and support application testing and debugging. Stay updated with emerging technologies, development tools, and software engineering practices. Contribute to technical documentation and continuous improvement initiatives. Required Skills &amp; Qualifications Strong understanding of programming fundamentals, data structures, and algorithms. Proficiency in at least one programming language, such as Java, Python, JavaScript, C++, or C# . Basic knowledge of object-oriented programming (OOP) concepts. Familiarity with SQL and relational databases. Understanding of software development lifecycle (SDLC) and software testing fundamentals. Basic knowledge of REST APIs and web development concepts. Familiarity with Git or other version control systems. Strong analytical, problem-solving, and debugging skills. Good communication skills and the ability to work effectively in a team. Willingness to learn, adapt, and work with new technologies. Preferred Qualifications Internship experience or academic project experience in software development. Familiarity with frameworks such as Spring Boot, React, Angular, Django, or similar technologies. Exposure to cloud platforms such as AWS, Microsoft Azure, or Google Cloud. Knowledge of CI/CD pipelines, Docker, or automated testing tools. Contributions to GitHub projects or participation in coding competitions. What We Offer Opportunities to work on real-world software engineering projects. Mentorship and technical guidance from experienced engineers. Exposure to modern technologies and development practices. A collaborative environment that encourages innovation and continuous learning. Opportunities for professional growth and career advancement. Ideal Candidate Profile We are looking for candidates who demonstrate: A strong foundation in computer science and programming. A passion for building software and solving technical challenges. A proactive attitude toward learning and problem-solving. The ability to take ownership of assigned tasks and deliver results. A commitment to writing quality code and continuously improving technical skills. Show more Show less Seniority level Entry level Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at TalentRabbit by 2x See who you know",
-      "score": 25,
-      "matchedSkills": [
-        "React",
-        "JavaScript",
-        "REST",
-        "Docker",
-        "CI/CD",
+        "Node",
         "SQL"
       ],
       "excluded": false
     },
     {
-      "title": "Frontend Engineer — React Native",
-      "company": "Scalio",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/frontend-engineer-%E2%80%94-react-native-at-scalio-4495370347",
+      "title": "Frontend Developer (React / Next.js | AI-Enabled & Team Lead)",
+      "company": "LoansJagat",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/frontend-developer-react-next-js-ai-enabled-team-lead-at-loansjagat-4495391308",
       "postedAt": "2026-11-28",
-      "jobId": "4495370347",
+      "jobId": "4495391308",
       "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Tech S and T-Fullstack-React-Developer-Senior-RT-GD02",
-      "company": "EY",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/tech-s-and-t-fullstack-react-developer-senior-rt-gd02-at-ey-4494218555",
-      "postedAt": "2026-11-27",
-      "jobId": "4494218555",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Technical Consultant - Full Stack (.NET , React) , D&M",
-      "company": "Autodesk",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-technical-consultant-full-stack-net-react-d-m-at-autodesk-4469673753",
-      "postedAt": "2026-11-28",
-      "jobId": "4469673753",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Technical Consultant - Full Stack (.NET , React) , D&M",
-      "company": "Autodesk",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-technical-consultant-full-stack-net-react-d-m-at-autodesk-4479355054",
-      "postedAt": "2026-11-28",
-      "jobId": "4479355054",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Guidewire Digital-Senior",
-      "company": "EY",
-      "location": "Gurugram, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/guidewire-digital-senior-at-ey-4477701637",
-      "postedAt": "2026-11-27",
-      "jobId": "4477701637",
-      "description": "Guidewire Digital-Senior EY Gurugram, Haryana, India 17 hours ago 54 applicants See who EY has hired for this role Apply Join or sign in to find your next job Join to apply for the Guidewire Digital-Senior role at EY Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Guidewire Digital-Senior at EY Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. Job purpose: (part of description) Technical Lead in the Technology Consulting team to work on various Guidewire implementation projects for our customers across the globe. Your client responsibilities: (part of description) GW Experience: Minimum 3 years Experience in JUTRO framework (Mandatory) Experience in backend Edge framework Domain : Insurance (good to have) Unit Testing: GUnit, JEST Familiarity with architecture styles/APIs (REST, RPC) JSON and Rest API integration Non Guidewire Exp: Frontend technologies : ReactJs (Mandatory) Backend technologies: .NET/Java (Mandatory) Domain : Insurance (good to have) Unit Testing: GUnit, JEST Familiarity with architecture styles/APIs (REST, RPC) JSON and Rest API integration EY | Building a better working world EY is building a better working world by creating new value for clients, people, society and the planet, while building trust in capital markets. Enabled by data, AI and advanced technology, EY teams help clients shape the future with confidence and develop answers for the most pressing issues of today and tomorrow. EY teams work across a full spectrum of services in assurance, consulting, tax, strategy and transactions. Fueled by sector insights, a globally connected, multi-disciplinary network and diverse ecosystem partners, EY teams can provide services in more than 150 countries and territories. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Professional Services Referrals increase your chances of interviewing at EY by 2x See who you know",
-      "score": 16,
+      "score": 40,
       "matchedSkills": [
         "React",
+        "Next.js"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Software Engineer - ReactJS FullStack",
+      "company": "Brevo",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-reactjs-fullstack-at-brevo-4494270558",
+      "postedAt": "2026-11-29",
+      "jobId": "4494270558",
+      "description": "Software Engineer - ReactJS FullStack Brevo Noida, Uttar Pradesh, India 8 hours ago Over 200 applicants See who Brevo has hired for this role Apply Save Report this job Brevo, formerly known as Sendinblue, is the leading customer relationship management (CRM) suite designed to fully cultivate long-term customer relationships to empower businesses and expand in a fast-changing digital world. Brevo makes it simple and accessible for businesses to grow their customer relationships with intuitive and scalable marketing and CRM tools such as Email, SMS, WhatsApp, Chat, Marketing Automation, Meetings, and much more. As a proud B Corp certified company, we are committed not only to performance but also to purpose—meeting high standards of social and environmental impact. We are a rapidly growing team of more than 800+ employees, representing over 67 nationalities spread across eight offices in Paris, Berlin, Sofia, Noida, Bengaluru, Seattle, Vienna, and Toronto. At Brevo, all Brevonauts evolve in a multicultural, caring, and flexible environment. We are an international team composed of tech &amp; non-tech profiles looking for talents that share our values: empower the customer, build up together, impact first, humbly open, and people company. We are looking for a Full Stack Software Engineer to help us build engaging, scalable, and reliable digital experiences for Brevo’s customers. You will work primarily on React-based applications while also contributing to APIs, backend services, integrations, and end-to-end product features. You will collaborate closely with product managers, designers, backend engineers, and other development teams to translate customer and business needs into high-quality software. We are looking for someone who enjoys solving meaningful customer problems, takes ownership of their work, and is comfortable working across the technology stack. As a Reactjs Developer, you will: Build and maintain scalable React applications using TypeScript and JavaScript Develop reusable components and contribute to frontend architecture Work with React Hooks, state management, and modern frontend patterns Improve application performance, responsiveness, and reliability Design, build, and maintain backend APIs and services that support product features Develop server-side logic, data flows, validations, and business rules Integrate frontend applications with backend services and external systems Work with authentication, authorisation, error handling, logging, and API security Investigate and resolve issues across the frontend and backend layers Contribute to database interactions, data modelling, and query performance Write unit, integration, and end-to-end tests across the stack Contribute to monorepos, shared libraries, build systems, and CI/CD workflows Participate in code reviews and collaborate with product, design, and engineering teams What will contribute to your success? 3+ years of experience in full-stack software development Strong experience with ReactJS, TypeScript, and JavaScript Hands-on experience building production-grade frontend applications Practical experience designing and developing backend APIs and services Good understanding of server-side development, business logic, authentication, and data validation Familiarity with databases, data modelling, and backend performance Experience integrating frontend applications with APIs and external services Familiarity with backend technologies such as Node.js or an equivalent technology stack Experience with testing frameworks and writing reliable automated tests Familiarity with build tools, monorepos, CI/CD pipelines, and dependency management Strong problem-solving, ownership, and communication skills What we offer: A place to grow, together: A unique opportunity to join an international and collaborative office in a vibrant neighbourhood Practical perks for everyday balance: Cab Facility and meal vouchers per day; Employee-friendly salary structure with tax-saving components. 1.4x pay on holidays/weekends for critical work; excellent referral program with high-value gift options (e.g., bike, flight tickets) Learning, every step of the way: Over 155,000 courses on Udemy Flexible for life: Generous leave policy and holiday calendar Wellbeing that works: INR 10 Lakh medical insurance fully covered by the company; A culture that cares: Bi-annual global company off-sites and inter-office travel; Team outings, virtual celebrations, and birthday recognitions Interview Process: Round 1 - Technical Interview via Virtual (60mins) Round 2 - Technical Interview via Virtual (60 mins) Round 3 - Hiring Manager Interview In-Person (60 mins) Round 4 - HR round (30mins) Brevo puts diversity and inclusion at the heart of its values. We examine all applications with treatment based on equal skills and applying the principles of non-discrimination. Brevo values work-life balance and offers flexible working hours and remote work. This policy is based on a mutual understanding between the Head of, Managers, and Team Members. We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Hospitality, Food and Beverage Services, and Retail Referrals increase your chances of interviewing at Brevo by 2x See who you know",
+      "score": 32,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "Node",
+        "CI/CD"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Software Engineer 3",
+      "company": "MongoDB",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-3-at-mongodb-4471630738",
+      "postedAt": "2026-11-28",
+      "jobId": "4471630738",
+      "description": "Software Engineer 3 MongoDB Gurugram, Haryana, India 17 hours ago Over 200 applicants See who MongoDB has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer 3 role at MongoDB Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Enterprise Advanced is a distributed team across Europe and India that builds the software running MongoDB on any infrastructure, at global scale — from on-prem data centers to private cloud. You'll work primarily on Ops Manager and Automation, the systems that let customers deploy fault-tolerant, globally distributed MongoDB clusters in minutes. Our software manages some of the largest self-managed MongoDB deployments in the world, with production clusters running hundreds of shards and nodes under a single deployment. The main focus of this team is to adapt our software to manage MongoDB clusters which are deployed in data centers or private cloud platforms. You will work on the core functionality for all of our products, mainly on the Ops Manager, and Automation products. Our team's end users are some of the largest businesses in the world, deploying massive clusters and processing huge amounts of data. This role is based in our Gurgaon office, and can work in a hybrid fashion. This role will report to the Senior Engineering Manager also based in our Gurgaon office. What you’ll do Design, implement, test, and release features for Ops Manager Own end-to-end delivery of complex projects, from design through incremental shipping Troubleshoot and resolve issues surfaced in customer deployments running at scale Apply engineering judgment and MongoDB's core values across planning, design, and code review A great fit for this role will be You enjoy distributed-systems problems; consistency, fault tolerance, and scale are the daily reality, not edge cases People who like ambiguity and are comfortable defining their own approach with guidance, not step-by-step instruction You're flexible! You're willing to take on a wide variety of responsibilities, learning as you go You're a self-starter! You're comfortable organizing your own time, acting on feedback and prioritizing with guidance from senior members of your team Requirements 4+ years experience with a language such as Java or GO. Experience building multi-threaded, asynchronous, distributed systems Good knowledge of Computer Science fundamentals (data structures and algorithms) Good understanding of Object Orientation concepts Ability to think conceptually and design modular, complex systems Nice to have Familiarity running services on Cloud Infrastructure (Amazon AWS, Google Cloud Platform, Microsoft Azure), using containers and/or container orchestration platforms (Docker, Kubernetes, Openshift) Experience working directly with production systems Experience with multiple programming languages Experience with the MongoDB Server (specialized, in-depth training will be provided upon joining) Experience or interest in full-stack web application development What is in it for you Generous compensation package (top-range salary, equity, comprehensive benefits) Hybrid working model (3 days in office, 2 days working from home) Opportunities to learn on the job (time to upskill in new technologies) Team budget for attending industry-specific conferences and training High level of independence in your day to day work Engineers in our team have the chance to work with multiple programming languages (JAVA, Javascript/React, Golang, Python) You'll be joining a good-humored supportive team that works well together! About MongoDB MongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure. With offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software. Our compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB. To drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy, we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB, and help us make an impact on the world! MongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter. MongoDB is an equal opportunities employer. Requisition ID 3273552501 Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at MongoDB by 2x See who you know",
+      "score": 31,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "Node",
         "REST",
-        "Jest"
+        "Docker",
+        "Kubernetes",
+        "MongoDB"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React - Typescript Developer",
+      "company": "LTM",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/react-typescript-developer-at-ltm-4494256329",
+      "postedAt": "2026-11-28",
+      "jobId": "4494256329",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Software Engineer – .NET / React",
+      "company": "MegaNucleus",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-net-react-at-meganucleus-4495607067",
+      "postedAt": "2026-11-29",
+      "jobId": "4495607067",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Native Developer",
+      "company": "AstroKarma",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-astrokarma-4495607310",
+      "postedAt": "2026-11-29",
+      "jobId": "4495607310",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Full-Stack Developer (E-commerce, Next.js/Go)",
+      "company": "SRILIN ELECTRONICS PRIVATE LIMITED",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-e-commerce-next-js-go-at-srilin-electronics-private-limited-4494248428",
+      "postedAt": "2026-11-28",
+      "jobId": "4494248428",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "Next.js"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior React Developer",
+      "company": "Persistent Systems",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-react-developer-at-persistent-systems-4495600041",
+      "postedAt": "2026-11-28",
+      "jobId": "4495600041",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Web Frontend Lead – AI-Native Care Experience Platform (React)",
+      "company": "Azodha",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/web-frontend-lead-%E2%80%93-ai-native-care-experience-platform-react-at-azodha-4494251397",
+      "postedAt": "2026-11-28",
+      "jobId": "4494251397",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Native Developer",
+      "company": "Skild AI",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-skild-ai-4374946439",
+      "postedAt": "2026-11-29",
+      "jobId": "4374946439",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Technical Consultant – Full Stack (.NET, React), AEC / D&M",
+      "company": "Autodesk",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-technical-consultant-%E2%80%93-full-stack-net-react-aec-d-m-at-autodesk-4469692027",
+      "postedAt": "2026-11-29",
+      "jobId": "4469692027",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
       ],
       "excluded": false
     }
