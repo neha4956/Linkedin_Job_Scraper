@@ -1,88 +1,116 @@
 {
-  "generatedAt": "2026-11-30T14:20:18.805Z",
-  "totalScraped": 326,
-  "totalMatched": 10,
+  "generatedAt": "2026-12-01T21:55:56.694Z",
+  "totalScraped": 393,
+  "totalMatched": 15,
   "jobs": [
     {
-      "title": "Senior Product Engineer (TypeScript, Node.js, React)",
-      "company": "DataLunix",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-product-engineer-typescript-node-js-react-at-datalunix-4490585667",
-      "postedAt": "2026-11-30",
-      "jobId": "4490585667",
+      "title": "Full Stack Engineer (React+Redux+ Azure cloud)",
+      "company": "Creospan Private Limited",
+      "location": "Pune District, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-react%2Bredux%2B-azure-cloud-at-creospan-private-limited-4496278267",
+      "postedAt": "2026-12-01",
+      "jobId": "4496278267",
       "description": "",
-      "score": 32,
+      "score": 40,
       "matchedSkills": [
         "React",
-        "TypeScript",
-        "Node"
+        "Redux"
       ],
       "excluded": false
     },
     {
-      "title": "Full Stack Developer (Node.js / Next.js)",
-      "company": "TruEdge Technology",
-      "location": "Delhi, Delhi, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-node-js-next-js-at-truedge-technology-4495680725",
-      "postedAt": "2026-11-30",
-      "jobId": "4495680725",
+      "title": "F22 LABS - Senior Frontend Engineer - TypeScript/React",
+      "company": "F22 Labs",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/f22-labs-senior-frontend-engineer-typescript-react-at-f22-labs-4496551723",
+      "postedAt": "2026-12-01",
+      "jobId": "4496551723",
+      "description": "F22 LABS - Senior Frontend Engineer - TypeScript/React F22 Labs Bengaluru, Karnataka, India 21 hours ago Over 200 applicants See who F22 Labs has hired for this role Apply Join or sign in to find your next job Join to apply for the F22 LABS - Senior Frontend Engineer - TypeScript/React role at F22 Labs Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save F22 LABS - Senior Frontend Engineer - TypeScript/React at F22 Labs Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job A Senior Frontend Engineer Should Be A builder of AI interfaces: they've shipped an LLM chat or assistant to real users, including answers that arrive gradually, handling slow or wrong replies, and citations that link to the exact passage. Deep in TypeScript, React and Next.js: 5+ years in production, where they understand server versus browser rendering and can prove a speed-up with numbers. The owner of a frontend: 2+ years owning a customer-facing product, where they set the standards, review PRs, grow the design system, and work closely with the designer. Experienced with document-heavy UI: PDF viewers, rich-text editors, redlines or large tables that stay fast on long documents. Focused on the user: they build for non-technical lawyers who need to trust every answer, and they ship, measure and fix. AI-native in how they work: they use Claude Code or Cursor daily, and check what it writes. Nice To Have Word or Outlook add-ins (Office.js) React Native or Expo TipTap or PDF.js Seed-stage startup experience. (ref:hirist.tech) Show more Show less Seniority level Not Applicable Employment type Full-time Industries Technology, Information and Internet, Software Development, and Technology, Information and Media Referrals increase your chances of interviewing at F22 Labs by 2x See who you know",
+      "score": 36,
+      "matchedSkills": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Software Engineer III",
+      "company": "Transaction Network Services (TNS)",
+      "location": "Bengaluru East, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-at-transaction-network-services-tns-4494886367",
+      "postedAt": "2026-12-01",
+      "jobId": "4494886367",
+      "description": "Software Engineer III Transaction Network Services (TNS) Bengaluru East, Karnataka, India 3 hours ago 45 applicants See who Transaction Network Services (TNS) has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer III role at Transaction Network Services (TNS) Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Engineer III at Transaction Network Services (TNS) Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job An extraordinarily talented group of individuals work together every day to drive TNS' success, from both professional and personal perspectives. Come join the excellence! Overview The Software Developer is responsible for developing, testing, and maintaining software solutions within TNS’s SDLC delivery framework. The role focuses on delivering reliable, maintainable, and efficient code that meets TNS quality and performance standards, while contributing to project delivery, testing, and system documentation. The position works collaboratively as part of a professional technology team, supporting structured and timely delivery of technology solutions. It requires solid problem-solving ability, attention to quality, clear communication of progress and issues, and a willingness to learn and apply engineering best practices. The role contributes within established design and architectural direction, with less ownership and strategic influence than a Senior Software Developer. The role typically requires experience in Java/J2EE, Spring/Hibernate, and SOAP/REST APIs, along with exposure to web technologies, testing practices, agile delivery, and modern development tools. Payment industry experience and familiarity with DevOps, cloud, and automation tooling are beneficial. Responsibilities Overall Objective: Working within the execute / delivery phase of TNS’ Systems Development Life Cycle (SDLC) to develop software which meets or exceeds the company’s quality and performance standards including the preparation and maintenance of system documentation. You will function collaboratively as part of a professional technology team engaged in the structured and timely delivery of technology solutions. A Software Developer at TNS is expected to pursue self-improvement, innovation and the adoption of best practice to enhance the productivity and effectiveness of the team. As part of a vibrant and entrepreneurial working culture you will be assessed on your creativity and ability to contribute within the scope of your role and experience. This role will work within the software architecture and design direction provided by senior technical stakeholders and the TNS Global Architecture Function, contributing to the development of systems that meet required qualities such as modifiability, availability, and security. Responsibilities: Essential responsibilities include: Assisting with analysis, problem-solving, development and delivery of maintainable and efficient software solution elements across TNS’ business capabilities. Develop software which meets or exceeds TNS’ quality and performance standards. Function collaboratively as a member of a professional technology team engaged in the structured and timely delivery of technology solutions. Pursue self-improvement, innovation and the adoption of best practice to enhance the productivity and effectiveness of the team. Develop and execute test plans that thoroughly test applications and allow for quality implementation of applications. Prepare and maintain documentation of applications and systems. Communicate status, issues and risks with leaders in a timely manner. Deliver outcomes that fit within the design direction and architectural boundaries provided by the design team and senior developers. Contribute to a consistent and improving level of quality within the code base, working with the Quality Assurance team to support an efficient, high quality test capability. Provide delivery outcomes that minimize impact on operations while supporting third-level support activities and contributing to the stability of TNS’ enterprise applications. Experience / Qualifications: Experience developing Java and J2EE applications. Strong experience developing with Spring &amp; Hibernate based Java applications and libraries. Good knowledge of distributed system APIs including SOAP/REST services &amp; clients. Experience developing with JavaScript, ideally including experience with JQuery, AngularJS, Angular, React and TypeScript. Can work independently and/or in a team. Demonstrated experience contributing to work item estimates. Ability to manage time effectively, working towards and meeting agreed deadlines. Experience preparing and maintaining documentation of applications and systems Optional Desired Qualifications: Experience working within a Scrum team and understand the various Scrum roles. Experience writing User Stories and acceptance criteria. Experience with Atlassian suite of products such as Jira, Bitbucket, Bamboo and Confluence. Experience with test-driven development using JUnit and Selenium. Experience with design documentation. Basic knowledge of: PostgreSQL, ActiveMQ, JMS, Spring Security, Quartz, Camel, CXF and JSON libraries. Experience with Maven, Gradle or Ant for building applications and maintaining dependencies. Experience in using JSPs, GWT, Spring MVC and Web Services. Good understanding of HTML, PHP, AJAX and CSS. Familiarity with basic AWS concepts and services including EC2, S3, CloudWatch, CloudFormation and Lambda Experience with automation tools such as ansible, docker, Kubernetes, chef, puppet Experience with Linux operating environments Proficiency with AI coding assistants and a strong conceptual grasp of generative AI development workflows Education / Certifications: Computer science degree or equivalent work experience within a professional software environment. Payment industry experience highly desired Qualifications If you are passionate about technology, love personal growth and opportunity, come see what TNS is all about! TNS is an equal opportunity employer. TNS evaluates qualified applicants without regard to race, color, religion, gender, national origin, age, sexual orientation, gender identity or expression, protected veteran status, disability/handicap status or any other legally protected characteristic. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Telecommunications Referrals increase your chances of interviewing at Transaction Network Services (TNS) by 2x See who you know",
+      "score": 34,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "Express",
+        "REST",
+        "Docker",
+        "Kubernetes",
+        "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Software Engineer - (PHP, Node.js & React)",
+      "company": "Entrata",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-php-node-js-react-at-entrata-4496614314",
+      "postedAt": "2026-12-01",
+      "jobId": "4496614314",
       "description": "",
       "score": 26,
       "matchedSkills": [
-        "Next.js",
+        "React",
         "Node"
       ],
       "excluded": false
     },
     {
-      "title": "Senior Full Stack Engineer(C# and React.js)",
-      "company": "SITA",
-      "location": "Delhi, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-c%23-and-react-js-at-sita-4494531222",
-      "postedAt": "2026-11-30",
-      "jobId": "4494531222",
+      "title": "Software Engineer - (PHP, Node.js & React)",
+      "company": "Entrata India",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-php-node-js-react-at-entrata-india-4496767450",
+      "postedAt": "2026-12-01",
+      "jobId": "4496767450",
       "description": "",
-      "score": 20,
+      "score": 26,
       "matchedSkills": [
-        "React"
+        "React",
+        "Node"
       ],
       "excluded": false
     },
     {
-      "title": "React Native Developer",
-      "company": "Paisabazaar",
-      "location": "Gurugram, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-paisabazaar-4490426461",
-      "postedAt": "2026-11-30",
-      "jobId": "4490426461",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "React Frontend Developer",
-      "company": "Capco",
-      "location": "Pune District, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/react-frontend-developer-at-capco-4495608838",
-      "postedAt": "2026-11-29",
-      "jobId": "4495608838",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Full Stack Engineer – Ruby on Rails, React.js from 4+ years",
-      "company": "Cisco",
+      "title": "Staff Full Stack Developer",
+      "company": "geidea",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-%E2%80%93-ruby-on-rails-react-js-from-4%2B-years-at-cisco-4488764408",
-      "postedAt": "2026-11-29",
-      "jobId": "4488764408",
+      "url": "https://in.linkedin.com/jobs/view/staff-full-stack-developer-at-geidea-4496720220",
+      "postedAt": "2026-12-01",
+      "jobId": "4496720220",
+      "description": "Staff Full Stack Developer geidea Bengaluru, Karnataka, India 11 hours ago 74 applicants See who geidea has hired for this role Apply Save Join or sign in to save this job Join to save Staff Full Stack Developer at geidea Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Direct message the job poster from geidea Omar Magdy Omar Magdy Established in 2008, Geidea epitomises customer focused empowerment and commercial success through continuous innovation. Geidea makes best in class digital payment solutions available for all by attracting and leveraging the best creative &amp; entrepreneurial talent in the market. Our solutions give any business the chance to get ahead and reach for more no matter their size or maturity. Our technology mirrors our people - Smart, Innovative &amp; Forward Thinking www.geidea.net To maintain competitive advantage as we grow, we are currently looking for a new Full Stack Engineer Job purpose: Geidea Store is the platform Geidea uses to remotely manage, update and control its POS terminal fleet. This role designs, builds and runs it end to end, across backend services and the web console. Without it, app and firmware rollouts slow down, terminals need costly field visits, and security and compliance gaps go unnoticed. Merchants would face more downtime, and Geidea would lose its ability to scale the fleet and launch new merchant services quickly. Responsibilities: Design, build and own complex Java / Spring Boot microservices end to end that handle traffic from up to 1M users and devices. Design REST APIs and event contracts on Kafka and MQTT between web clients, services and devices. Model MongoDB data and Redis caching for high-volume, scalable systems. Implement secure flows: JWT at the API gateway (Spring Cloud Gateway), RBAC, OTP login and TOTP-based device authentication. Build data-heavy Vue 3 screens (PrimeVue, Pinia) with dashboards (Chart.js) and maps (Leaflet, MapLibre). Add structured logging, metrics and tests so production issues can be traced across services. Review code, mentor developers and take part in design reviews. Qualifications: 7+ years in software development, 4+ of them on production Java / Spring Boot backends. (High) Java 17/21, Spring Boot 3, Spring Security, Spring Cloud Gateway (WebFlux) and Spring Data MongoDB. (High) 3+ years of frontend, ideally Vue 3 with Pinia and PrimeVue (React or Angular acceptable). (Low) Microservices and event-driven design with Kafka: retries, ordering, idempotency. (High) MongoDB and Redis: data modelling, indexing, caching. (High) JWT, OTP / TOTP and role-based access control. (Medium) Docker, CI/CD (Azure DevOps or similar), JUnit and Mockito. (Medium) Our values guide how we think and act - They describe what we care about the most C ustomer first - It’s embedded in our design thinking and customer service approach O pen - Openness allows us to constantly improve and evolve R eal - No jargon and no excuses! B old - Constantly challenging ourselves and our way of thinking R esilient – If we fail, we bounce back stronger than before C ollaborative - We know that we can achieve a lot more as a team We are changing lives by constantly striving for a better solution Click apply below and become part of the Geidea story Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Financial Services Referrals increase your chances of interviewing at geidea by 2x See who you know",
+      "score": 22,
+      "matchedSkills": [
+        "React",
+        "REST",
+        "Docker",
+        "CI/CD",
+        "MongoDB"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Native Developer(Tier 1 B.tech College)",
+      "company": "Collegedunia",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/react-native-developer-tier-1-b-tech-college-at-collegedunia-4494823046",
+      "postedAt": "2026-12-01",
+      "jobId": "4494823046",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -91,12 +119,12 @@
       "excluded": false
     },
     {
-      "title": "Senior Software Engineer - FE (React Native)",
-      "company": "Skillz",
-      "location": "Greater Bengaluru Area",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-fe-react-native-at-skillz-4496318918",
-      "postedAt": "2026-11-30",
-      "jobId": "4496318918",
+      "title": "ReactJS Developer",
+      "company": "McAfee",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/reactjs-developer-at-mcafee-4496626482",
+      "postedAt": "2026-12-01",
+      "jobId": "4496626482",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -105,12 +133,26 @@
       "excluded": false
     },
     {
-      "title": "Senior Software Engineer - FE (React Native)",
-      "company": "FIRY",
-      "location": "Greater Bengaluru Area",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-fe-react-native-at-firy-4496338237",
-      "postedAt": "2026-11-30",
-      "jobId": "4496338237",
+      "title": "DTICI AI Augmented - Full Stack Developer- React",
+      "company": "Daimler Truck Innovation Center India (DTICI)",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/dtici-ai-augmented-full-stack-developer-react-at-daimler-truck-innovation-center-india-dtici-4496291338",
+      "postedAt": "2026-12-01",
+      "jobId": "4496291338",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Mobile App Developer React Native 2 + years",
+      "company": "Impacto Digifin Technologies",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/mobile-app-developer-react-native-2-%2B-years-at-impacto-digifin-technologies-4496708274",
+      "postedAt": "2026-12-01",
+      "jobId": "4496708274",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -122,9 +164,9 @@
       "title": "Software Engineer_5+ yearsPython, React & Distributed Systems_Bangalore",
       "company": "Cisco",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-5%2B-yearspython-react-distributed-systems-bangalore-at-cisco-4496341199",
-      "postedAt": "2026-11-30",
-      "jobId": "4496341199",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-5%2B-yearspython-react-distributed-systems-bangalore-at-cisco-4496717820",
+      "postedAt": "2026-12-01",
+      "jobId": "4496717820",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -133,17 +175,62 @@
       "excluded": false
     },
     {
-      "title": "Software Development Engineer II",
-      "company": "Amazon Web Services (AWS)",
+      "title": "Mobile App Developer React Native  2+ years",
+      "company": "Sirma Business Consulting India Private Ltd.,",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-amazon-web-services-aws-4471888874",
-      "postedAt": "2026-11-29",
-      "jobId": "4471888874",
-      "description": "Software Development Engineer II Amazon Web Services (AWS) Bengaluru, Karnataka, India 23 hours ago Over 200 applicants See who Amazon Web Services (AWS) has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Development Engineer II role at Amazon Web Services (AWS) Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Description AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help. You’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion. AIS is seeking a highly motivated and passionate Software Development Engineer who is responsible for designing, developing, testing, and deploying Supply Chain Software and Application. In this role you will collaborate with business leaders, work backwards from customers, identify problems, propose innovative solutions, relentlessly raise standards, and have a positive impact on AWS Infrastructure Supply Chain &amp; Procurement. In this, you will work closely with a team of Data Engineers and Data Scientists to architect the application programming interface (API) and user Interface (UI) in context with the business outcomes. You will be responsible for the full software development life cycle to build scalable application and deploy in AWS Cloud with high security bar. These are all greenfield projects offering a rare opportunity to build systems from the ground up. You will be part of a Supply Chain Automation team within AWS building large scale distributed applications, designing and developing systems from scratch utilizing technologies and frameworks like reactive micro services, serverless computing and distributed NoSQL data stores. Key job responsibilities Solve complex architecture and business problems to come up with extensible solutions. Work with business leaders, Data Engineers, and Data Scientists to ideate business-friendly software solutions. Design client-side and server-side architecture for Supply Chain applications. Write high quality code that is modular, functional and testable. Develop functional databases, applications, and servers to support Supply Chain platforms. Write effective APIs and develop technical specifications and documentation. Test software to ensure responsiveness and efficiency; troubleshoot, debug and upgrade applications. Formally mentor junior engineers on design, coding and troubleshooting. Communicate, collaborate and work effectively in a global environment. Basic Qualifications 5+ years of non-internship professional software development experience 3+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience Experience programming with at least one software programming language Preferred Qualifications 5+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience Bachelor's degree in computer science or equivalent Experience building complex software systems that have been successfully delivered to customers Experience communicating with users, other technical teams, and management to collect requirements, describe software product features, and technical designs 1+ years of supply chain management within a procurement organization experience Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. Company - ADSIPL - Karnataka Job ID: A10560180 Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Amazon Web Services (AWS) by 2x See who you know",
+      "url": "https://in.linkedin.com/jobs/view/mobile-app-developer-react-native-2%2B-years-at-sirma-business-consulting-india-private-ltd-4496705363",
+      "postedAt": "2026-12-01",
+      "jobId": "4496705363",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior React Developer",
+      "company": "Persistent Systems",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-react-developer-at-persistent-systems-4496271085",
+      "postedAt": "2026-12-01",
+      "jobId": "4496271085",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Developer III - Software Engineering-.net Fullstack",
+      "company": "UST",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/developer-iii-software-engineering-net-fullstack-at-ust-4494872559",
+      "postedAt": "2026-12-01",
+      "jobId": "4494872559",
+      "description": "Developer III - Software Engineering-.net Fullstack UST Bengaluru, Karnataka, India 4 hours ago Be among the first 25 applicants See who UST has hired for this role Apply Join or sign in to find your next job Join to apply for the Developer III - Software Engineering-.net Fullstack role at UST Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Developer III - Software Engineering-.net Fullstack at UST Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Role Description At UST, we help the world’s best organizations grow and succeed through transformation. Bringing together the right talent, tools, and ideas, we work with our client to co-create lasting change. Together, with over 30,000 employees in 30+ countries, we build a boundless impact—touching billions of lives in the process. Full Stack Engineer - Provider Management Engineering Experience: 5+ years Core Skills Full Stack Development (.NET, Angular/React) REST APIs &amp; Microservices SQL &amp; Database Development ETL/Data Engineering Master Data Management (MDM) Provider Data Management Match/Merge &amp; Golden Record Concepts Event-Driven Integration Informatica MDM / Reltio FHIR &amp; Healthcare Interoperability Git, CI/CD &amp; Automated Testing Debugging &amp; Performance Optimization Data Validation &amp; Data Governance Agile/Scrum Methodologies Agentic AI &amp; Model Context Protocol (MCP) Workflow &amp; Email Automation Cloud-Native Development Domain Expertise Healthcare Payer Domain Provider Directory &amp; Provider Data Accuracy Data Lineage, Audit Tracking &amp; Reconciliation Provider Data Ingestion &amp; Distribution Pipelines Skills Angular, Agile, Full-Stack Development, Git, Debugging, Data Validation, Data Governance, Informatica MDM, Master Data Management, Provider Data Management, Model Context Protocol Skills Full-Stack Development, Event-Driven Architecture, Debugging, Angular, Agentic AI, .NET, FHIR, Data Engineering, Cloud-Native Development, Microservices, Performance Tuning Skills NET, Agile, C#, CI/CD Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at UST by 2x See who you know",
+      "score": 19,
+      "matchedSkills": [
+        "React",
+        "REST",
+        "CI/CD",
+        "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Software Engineer_Java_Springboot_Microservices_Kafka",
+      "company": "Lowe's India",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-java-springboot-microservices-kafka-at-lowe-s-india-4496296456",
+      "postedAt": "2026-12-01",
+      "jobId": "4496296456",
+      "description": "Software Engineer_Java_Springboot_Microservices_Kafka Lowe's India Bengaluru, Karnataka, India 10 hours ago Over 200 applicants See who Lowe&#39;s India has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer_Java_Springboot_Microservices_Kafka role at Lowe&#39;s India Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Engineer_Java_Springboot_Microservices_Kafka at Lowe&#39;s India Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Innovate in Bengaluru This position is based at our on-site office in Bengaluru. Lowe's offers an ultramodern work environment, complete with cutting-edge technology, collaborative workspaces, an on-site gym and clinic, and other perks to enhance your work experience. About Lowe’s Lowe's Companies, Inc. (NYSE: LOW) is a FORTUNE® 100 home improvement company serving approximately 16 million customer transactions a week, with total fiscal year 2024 sales of more than $83 billion. Lowe's employs approximately 300,000 associates and operates over 1,700 home improvement stores, 530 branches and 130 distribution centers. Based in Mooresville, N.C., Lowe's supports the communities it serves through programs focused on creating safe, affordable housing, improving community spaces, helping to develop the next generation of skilled trade experts and providing disaster relief to communities in need. For more information, visit Lowes.com. At Lowe's India, we are the enablers who help create an engaging customer experience for our $90+ billion home improvement business at Lowe's. Our 4000+ associates work across technology, analytics, business operations, finance &amp; accounting, product management, and shared services. We leverage new technologies and find innovative methods to ensure that Lowe's has a competitive edge in the market. To know more about Lowe's India, visit Lowes.co.in Job Summary The primary purpose of this role is to translate business requirements and functional specifications into logical program designs and to deliver code modules, stable application systems, and software solutions. This includes developing, configuring, or modifying integrated business and/or enterprise application solutions within various computing environments. This role will be working closely with stakeholders and cross-functional departments to communicate project statuses and proposals. Roles &amp; Responsibilities Translates business requirements and specifications into logical program designs, code modules, stable application systems, and software solutions with occasional guidance from senior colleagues; partners with the product team to understand business needs and functional specifications. Develops, configures, or modifies integrated business and/or enterprise application solutions within various computing environments by designing and coding component-based applications using various programming languages. Tests application using test-driven development and behavior-driven development frameworks to ensure the integrity of the application. Conducts root cause analysis of issues and participates in the code review process to identify gaps. Implements continuous integration/continuous delivery processes to ensure quality and efficiency in the development cycle using DevOps automation processes and tools. Ideates, builds, and publishes reusable libraries to improve productivity across teams. Conducts the implementation and maintenance of complex business and enterprise software solutions to ensure successful deployment of released applications. Solves difficult technical problems to ensure solutions are testable, maintainable, and efficient. Years Of Experience 2+ years of experience writing technical documentation in a software environment and developing and implementing business systems within an organization Education Qualification &amp; Certifications Bachelor’s degree in computer science, computer information systems, or related field or equivalent years of experience in lieu of education requirement, if applicable 2+ years of experience in software development or a related field 2+ years of experience working on project(s) involving the implementation of solutions applying development life cycles (SDLC) through iterative agile development 2+ years experience working with any of the following: frontend technologies (user interface/user experience), middleware (microservices and application programming interfaces), database technologies, or DevOps Skill Set Required Java Springboot Microservices Kafka Postgres Secondary Skills (desired) ReactJS Pyspark Lowe's is an equal opportunity employer and administers all personnel practices without regard to race, color, religious creed, sex, gender, age, ancestry, national origin, mental or physical disability or medical condition, sexual orientation, gender identity or expression, marital status, military or veteran status, genetic information, or any other category protected under federal, state, or local law. Starting rate of pay may vary based on factors including, but not limited to, position offered, location, education, training, and/or experience. For information regarding our benefit programs and eligibility, please visit https://talent.lowes.com/us/en/benefits. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Retail Referrals increase your chances of interviewing at Lowe&#39;s India by 2x See who you know",
       "score": 13,
       "matchedSkills": [
         "React",
-        "SQL"
+        "Express"
       ],
       "excluded": false
     }
