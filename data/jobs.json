@@ -1,52 +1,35 @@
 {
-  "generatedAt": "2026-12-03T03:02:14.655Z",
-  "totalScraped": 395,
-  "totalMatched": 10,
+  "generatedAt": "2026-12-04T04:52:19.009Z",
+  "totalScraped": 394,
+  "totalMatched": 14,
   "jobs": [
     {
-      "title": "Senior Product Engineer (TypeScript, Node.js, React)",
-      "company": "DataLunix",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-product-engineer-typescript-node-js-react-at-datalunix-4490585667",
-      "postedAt": "2026-12-02",
-      "jobId": "4490585667",
-      "description": "",
-      "score": 32,
-      "matchedSkills": [
-        "React",
-        "TypeScript",
-        "Node"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Software Engineer - Dot Net developer",
-      "company": "HARMAN India",
+      "title": "Developer II - Software Engineering(FullStack Developer)",
+      "company": "UST",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-dot-net-developer-at-harman-india-4495189353",
-      "postedAt": "2026-12-02",
-      "jobId": "4495189353",
-      "description": "Software Engineer - Dot Net developer HARMAN India Bengaluru, Karnataka, India 14 hours ago 142 applicants See who HARMAN India has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer - Dot Net developer role at HARMAN India Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Introduction: A Career at HARMAN Automotive We’re a global, multi-disciplinary team that’s putting the innovative power of technology to work and transforming tomorrow. At HARMAN Automotive, we give you the keys to fast-track your career. Engineer audio systems and integrated technology platforms that augment the driving experience Combine ingenuity, in-depth research, and a spirit of collaboration with design and engineering excellence Advance in-vehicle infotainment, safety, efficiency, and enjoyment About The Role We are looking for an experienced .NET Developer with 3–6 years of software development experience to design, develop, and maintain scalable enterprise applications. The candidate should have strong hands-on expertise in C#, .NET Core/.NET, ASP.NET Core Web API, SQL , and modern software development practices. The role requires strong programming fundamentals, problem-solving skills, and the ability to work effectively with cross-functional teams in an Agile development environment. What You Will Do Design, develop, test, and maintain applications using C# and .NET Core/.NET. Develop and maintain RESTful APIs using ASP.NET Core Web API. Design and implement scalable backend services and application components. Work with SQL Server for database development, queries, stored procedures, and performance optimization. Apply Object-Oriented Programming (OOP) and SOLID design principles. Troubleshoot application issues and perform root-cause analysis. Write clean, maintainable, reusable, and testable code. Perform code reviews and ensure adherence to coding standards and development best practices. Develop unit tests and support integration and functional testing. Work with source-control and CI/CD tools such as Git, Azure DevOps, or Jenkins. Participate in requirement analysis, technical discussions, estimation, sprint planning, and Agile ceremonies. Collaborate with architects, developers, QA engineers, and other stakeholders for successful delivery. Support application deployment, production troubleshooting, bug fixes, and continuous improvement activities. What You Need To Be Successful 3–6 years of professional software development experience. Strong hands-on programming experience in C#. Strong experience with .NET Core / .NET 6 or later. Good experience with ASP.NET Core and Web API development. Strong understanding of OOP, SOLID principles, design patterns, and clean coding practices. Experience working with REST APIs, JSON, authentication, and authorization. Good knowledge of SQL Server, including complex queries, joins, stored procedures, and database concepts. Experience with Entity Framework Core or similar ORM frameworks. Hands-on experience with Git and software configuration management. Working knowledge of unit-testing frameworks such as xUnit, NUnit, or MSTest. Understanding of microservices architecture and distributed application concepts. Experience working in an Agile/Scrum development environment. Strong debugging, analytical, and problem-solving skills. Good written and verbal communication skills. Bonus Points If You Have Experience with Microsoft Azure and cloud-native application development. Experience with Docker and Kubernetes. Knowledge of messaging technologies such as Kafka, RabbitMQ, or Azure Service Bus. Exposure to CI/CD pipelines using Azure DevOps or Jenkins. Experience with Redis or other caching technologies. Knowledge of frontend technologies such as Angular or React. Experience developing applications based on microservices and event-driven architectures. Familiarity with application monitoring, logging, and performance optimization. What Makes You Eligible Bachelor’s or Master’s degree in Computer Science, Information Technology, Electronics, Engineering, or a related technical discipline. 3–6 years of relevant hands-on experience in .NET application development. Demonstrated experience delivering production-quality software using C#, .NET Core/.NET, Web API, and SQL. Ability to independently handle development activities while collaborating effectively within a technical team. What We Offer Competitive salary and benefits package Opportunities for professional growth and development Collaborative and dynamic work environment Access to cutting-edge technologies and tools Recognition and rewards for outstanding performance through BeBrilliant Work from Office environment with in-person collaboration, with most office-based roles onsite Five days a week. , You Belong Here HARMAN is committed to making every employee feel welcomed, valued, and empowered. No matter what role you play, we encourage you to share your ideas, voice your distinct perspective, and bring your whole self with you – all within a support-minded culture that celebrates what makes each of us unique. We also recognize that learning is a lifelong pursuit and want you to flourish. We proudly offer added opportunities for training, development, and continuing education, further empowering you to live the career you want. About HARMAN: Where Innovation Unleashes Next-Level Technology Ever since the 1920s, we’ve been amplifying the sense of sound. Today, that legacy endures, with integrated technology platforms that make the world smarter, safer, and more connected. Across automotive, lifestyle, and digital transformation solutions, we create innovative technologies that turn ordinary moments into extraordinary experiences. Our renowned automotive and lifestyle solutions can be found everywhere, from the music we play in our cars and homes to venues that feature today’s most sought-after performers, while our digital transformation solutions serve humanity by addressing the world’s ever-evolving needs and demands. Marketing our award-winning portfolio under 16 iconic brands, such as JBL, Mark Levinson, and Revel, we set ourselves apart by exceeding the highest engineering and design standards for our customers, our partners and each other. If you’re ready to innovate and do work that makes a lasting impact, join our talent community today! Important Notice: Recruitment Scams Please be aware that HARMAN recruiters will always communicate with you from an '@harman.com', ‘@careers.harman.com’ or ‘harmanglobal.avature.net’ email address. We will never ask for payments, banking, credit card, personal financial information or access to your LinkedIn/email account during the screening, interview, or recruitment process. If you are asked for such information or receive communication from an email address not ending in one of the above email domains about a job with HARMAN, please cease communication immediately and report the incident to us through: harmancareers@harman.com. HARMAN is proud to be an Equal Opportunity employer. HARMAN strives to hire the best qualified candidates and is committed to building a workforce representative of the diverse marketplaces and communities of our global colleagues and customers. All qualified applicants will receive consideration for employment without regard to race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. HARMAN attracts, hires, and develops employees based on merit, qualifications and job-related performance.(www.harman.com) Show more Show less Seniority level Not Applicable Employment type Full-time Industries Computers and Electronics Manufacturing Referrals increase your chances of interviewing at HARMAN India by 2x See who you know",
-      "score": 31,
+      "url": "https://in.linkedin.com/jobs/view/developer-ii-software-engineering-fullstack-developer-at-ust-4433957443",
+      "postedAt": "2026-12-03",
+      "jobId": "4433957443",
+      "description": "Developer II - Software Engineering(FullStack Developer) UST Bengaluru, Karnataka, India 18 hours ago Over 200 applicants See who UST has hired for this role Apply Join or sign in to find your next job Join to apply for the Developer II - Software Engineering(FullStack Developer) role at UST Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Role Description Developer II - Software Engineering Who We Are At UST, we help the world’s best organizations grow and succeed through transformation. Bringing together the right talent, tools, and ideas, we work with our client to co-create lasting change. Together, with over 26,000 employees in 25 countries, we build for boundless impact—touching billions of lives in the process. Visit us at . Job Responsibilities Bachelor's degree in Computer Science, Computer Engineering, Computer Science or related degree field 6 plus years of coding experience in Node JS, knowledge of NestJS and Jest frameworks is a plus Experience in designing and building APIs and microservices for large volumes applications Good knowledge of SQL databases (Postgres) and NoSQL databases (MongoDB) Experience in working with Gitlab Working knowledge of AWS cloud services (EKS, S3, RDS, DocumentDB, SQS, Kinesis) Experience with client-side UI technologies like NextJS, React JS, VueJS or similar frameworks is a plus Demonstrated knowledge of data structures and algorithms. Experience in designing foundations of Operational excellence and implementing. Provide on-call support for the platform and troubleshooting any issues that arise. Curiosity and passion to learn with a strong bias to action. What We Believe We’re proud to embrace the same values that have shaped UST since the beginning. Since day one, we’ve been building enduring relationships and a culture of integrity. And today, it's those same values that are inspiring us to encourage innovation from everyone, to champion diversity and inclusion and to place people at the center of everything we do. Humility We will listen, learn, be empathetic and help selflessly in our interactions with everyone. Humanity Through business, we will better the lives of those less fortunate than ourselves. Integrity We honor our commitments and act with responsibility in all our relationships. Equal Employment Opportunity Statement UST is an Equal Opportunity Employer. We believe that no one should be discriminated against because of their differences, such as age, disability, ethnicity, gender, gender identity and expression, religion or sexual orientation All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, veteran status, sexual orientation, gender identity or expression, genetic information, marital status, citizenship status or any other basis as protected by federal, state, or local law. UST reserves the right to periodically redefine your roles and responsibilities based on the requirements of the organization and/or your performance. To support and promote the values of UST. Comply with all Company policies and procedures Skills nodejs,api development,javascript,asynchronous programming,database management,json Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at UST by 2x See who you know",
+      "score": 28,
       "matchedSkills": [
         "React",
+        "JavaScript",
+        "Node",
         "Express",
-        "REST",
-        "Docker",
-        "Kubernetes",
-        "Jenkins",
-        "CI/CD",
-        "SQL"
+        "SQL",
+        "MongoDB",
+        "Jest"
       ],
       "excluded": false
     },
     {
-      "title": "Senior Software Engineer (React + Node)",
-      "company": "Tricog Health",
+      "title": "Full stack Lead or Architect Nodejs and Reactjs IRC309250",
+      "company": "GlobalLogic",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-react-%2B-node-at-tricog-health-4495163102",
-      "postedAt": "2026-12-02",
-      "jobId": "4495163102",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-lead-or-architect-nodejs-and-reactjs-irc309250-at-globallogic-4497137600",
+      "postedAt": "2026-12-03",
+      "jobId": "4497137600",
       "description": "",
       "score": 26,
       "matchedSkills": [
@@ -56,42 +39,139 @@
       "excluded": false
     },
     {
-      "title": "Senior Frontend Engineer (React.js / TypeScript)",
+      "title": "Fullstack - Node.js, React",
+      "company": "UST",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/fullstack-node-js-react-at-ust-4488243155",
+      "postedAt": "2026-12-03",
+      "jobId": "4488243155",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "Node"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Specialist – Software Engineering (.NET Azure ReactJS Full Stack)",
+      "company": "Vivantify Technology Solutions India Pvt. Ltd.",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-specialist-%E2%80%93-software-engineering-net-azure-reactjs-full-stack-at-vivantify-technology-solutions-india-pvt-ltd-4497145194",
+      "postedAt": "2026-12-03",
+      "jobId": "4497145194",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Web Frontend Developer – AI-Native Care Experience Platform (React)",
+      "company": "Azodha",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/web-frontend-developer-%E2%80%93-ai-native-care-experience-platform-react-at-azodha-4495751848",
+      "postedAt": "2026-12-04",
+      "jobId": "4495751848",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Developer",
+      "company": "CSC",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/react-developer-at-csc-4495488118",
+      "postedAt": "2026-12-03",
+      "jobId": "4495488118",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Software Engineer - II (React Native)",
+      "company": "GeekyAnts",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-ii-react-native-at-geekyants-4497119629",
+      "postedAt": "2026-12-03",
+      "jobId": "4497119629",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React JS Developer",
+      "company": "AeroAegis",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/react-js-developer-at-aeroaegis-4497138388",
+      "postedAt": "2026-12-03",
+      "jobId": "4497138388",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Consultant - Mobile Developer – Cross-Platform (React Native)",
+      "company": "Deloitte",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/consultant-mobile-developer-%E2%80%93-cross-platform-react-native-at-deloitte-4497116486",
+      "postedAt": "2026-12-03",
+      "jobId": "4497116486",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React.js Developer - Azure GenAI",
+      "company": "Capgemini",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/react-js-developer-azure-genai-at-capgemini-4498104890",
+      "postedAt": "2026-12-03",
+      "jobId": "4498104890",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Consultant - Mobile Developer – Cross-Platform (React Native)",
+      "company": "Deloitte",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/consultant-mobile-developer-%E2%80%93-cross-platform-react-native-at-deloitte-4497113331",
+      "postedAt": "2026-12-03",
+      "jobId": "4497113331",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Senior Programmer Analyst",
       "company": "Citi",
       "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-frontend-engineer-react-js-typescript-at-citi-4496974790",
-      "postedAt": "2026-12-02",
-      "jobId": "4496974790",
-      "description": "",
-      "score": 26,
-      "matchedSkills": [
-        "React",
-        "TypeScript"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Lead Fullstack Engineer (Node + React)",
-      "company": "Tricog Health",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-fullstack-engineer-node-%2B-react-at-tricog-health-4495153551",
-      "postedAt": "2026-12-02",
-      "jobId": "4495153551",
-      "description": "",
-      "score": 26,
-      "matchedSkills": [
-        "React",
-        "Node"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "SDE 3 (App/React Native)",
-      "company": "Groww",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/sde-3-app-react-native-at-groww-4495163998",
-      "postedAt": "2026-12-02",
-      "jobId": "4495163998",
+      "url": "https://in.linkedin.com/jobs/view/react-senior-programmer-analyst-at-citi-4497308830",
+      "postedAt": "2026-12-03",
+      "jobId": "4497308830",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -100,12 +180,12 @@
       "excluded": false
     },
     {
-      "title": "React Native Developer",
-      "company": "Onsurity",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-onsurity-4497296684",
-      "postedAt": "2026-12-02",
-      "jobId": "4497296684",
+      "title": "Consultant - Mobile Developer – Cross-Platform (React Native)",
+      "company": "Deloitte",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/consultant-mobile-developer-%E2%80%93-cross-platform-react-native-at-deloitte-4497111833",
+      "postedAt": "2026-12-03",
+      "jobId": "4497111833",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -114,40 +194,12 @@
       "excluded": false
     },
     {
-      "title": ".NET Full Stack Developer (React.js) | 5–7 Years | Bangalore | Immediate to 15 days Notice only",
-      "company": "Headway Tek Inc",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/net-full-stack-developer-react-js-5%E2%80%937-years-bangalore-immediate-to-15-days-notice-only-at-headway-tek-inc-4495163474",
-      "postedAt": "2026-12-02",
-      "jobId": "4495163474",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Mobile Engineer (React Native)",
-      "company": "Swipe Deals LLP",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/mobile-engineer-react-native-at-swipe-deals-llp-4497827380",
-      "postedAt": "2026-12-02",
-      "jobId": "4497827380",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Full stack Developer with React - Pune",
-      "company": "Luxoft",
-      "location": "Pune District, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-developer-with-react-pune-at-luxoft-4497297327",
-      "postedAt": "2026-12-02",
-      "jobId": "4497297327",
+      "title": "React Native Lead",
+      "company": "YesMadam",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/react-native-lead-at-yesmadam-4497127299",
+      "postedAt": "2026-12-03",
+      "jobId": "4497127299",
       "description": "",
       "score": 20,
       "matchedSkills": [
