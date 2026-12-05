@@ -1,177 +1,92 @@
 {
-  "generatedAt": "2026-12-04T04:52:19.009Z",
-  "totalScraped": 394,
-  "totalMatched": 14,
+  "generatedAt": "2026-12-05T12:34:49.644Z",
+  "totalScraped": 375,
+  "totalMatched": 16,
   "jobs": [
     {
-      "title": "Developer II - Software Engineering(FullStack Developer)",
-      "company": "UST",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/developer-ii-software-engineering-fullstack-developer-at-ust-4433957443",
-      "postedAt": "2026-12-03",
-      "jobId": "4433957443",
-      "description": "Developer II - Software Engineering(FullStack Developer) UST Bengaluru, Karnataka, India 18 hours ago Over 200 applicants See who UST has hired for this role Apply Join or sign in to find your next job Join to apply for the Developer II - Software Engineering(FullStack Developer) role at UST Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Role Description Developer II - Software Engineering Who We Are At UST, we help the world’s best organizations grow and succeed through transformation. Bringing together the right talent, tools, and ideas, we work with our client to co-create lasting change. Together, with over 26,000 employees in 25 countries, we build for boundless impact—touching billions of lives in the process. Visit us at . Job Responsibilities Bachelor's degree in Computer Science, Computer Engineering, Computer Science or related degree field 6 plus years of coding experience in Node JS, knowledge of NestJS and Jest frameworks is a plus Experience in designing and building APIs and microservices for large volumes applications Good knowledge of SQL databases (Postgres) and NoSQL databases (MongoDB) Experience in working with Gitlab Working knowledge of AWS cloud services (EKS, S3, RDS, DocumentDB, SQS, Kinesis) Experience with client-side UI technologies like NextJS, React JS, VueJS or similar frameworks is a plus Demonstrated knowledge of data structures and algorithms. Experience in designing foundations of Operational excellence and implementing. Provide on-call support for the platform and troubleshooting any issues that arise. Curiosity and passion to learn with a strong bias to action. What We Believe We’re proud to embrace the same values that have shaped UST since the beginning. Since day one, we’ve been building enduring relationships and a culture of integrity. And today, it's those same values that are inspiring us to encourage innovation from everyone, to champion diversity and inclusion and to place people at the center of everything we do. Humility We will listen, learn, be empathetic and help selflessly in our interactions with everyone. Humanity Through business, we will better the lives of those less fortunate than ourselves. Integrity We honor our commitments and act with responsibility in all our relationships. Equal Employment Opportunity Statement UST is an Equal Opportunity Employer. We believe that no one should be discriminated against because of their differences, such as age, disability, ethnicity, gender, gender identity and expression, religion or sexual orientation All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, veteran status, sexual orientation, gender identity or expression, genetic information, marital status, citizenship status or any other basis as protected by federal, state, or local law. UST reserves the right to periodically redefine your roles and responsibilities based on the requirements of the organization and/or your performance. To support and promote the values of UST. Comply with all Company policies and procedures Skills nodejs,api development,javascript,asynchronous programming,database management,json Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at UST by 2x See who you know",
-      "score": 28,
-      "matchedSkills": [
-        "React",
-        "JavaScript",
-        "Node",
-        "Express",
-        "SQL",
-        "MongoDB",
-        "Jest"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Full stack Lead or Architect Nodejs and Reactjs IRC309250",
-      "company": "GlobalLogic",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-lead-or-architect-nodejs-and-reactjs-irc309250-at-globallogic-4497137600",
-      "postedAt": "2026-12-03",
-      "jobId": "4497137600",
+      "title": "Senior Full-Stack Engineer (Tech Lead) | React, Next.js, Node.js, Azure",
+      "company": "Techdome",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-tech-lead-react-next-js-node-js-azure-at-techdome-4497597461",
+      "postedAt": "2026-12-05",
+      "jobId": "4497597461",
       "description": "",
-      "score": 26,
+      "score": 46,
       "matchedSkills": [
         "React",
+        "Next.js",
         "Node"
       ],
       "excluded": false
     },
     {
-      "title": "Fullstack - Node.js, React",
-      "company": "UST",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/fullstack-node-js-react-at-ust-4488243155",
-      "postedAt": "2026-12-03",
-      "jobId": "4488243155",
-      "description": "",
-      "score": 26,
-      "matchedSkills": [
-        "React",
-        "Node"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Specialist – Software Engineering (.NET Azure ReactJS Full Stack)",
-      "company": "Vivantify Technology Solutions India Pvt. Ltd.",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-specialist-%E2%80%93-software-engineering-net-azure-reactjs-full-stack-at-vivantify-technology-solutions-india-pvt-ltd-4497145194",
-      "postedAt": "2026-12-03",
-      "jobId": "4497145194",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Web Frontend Developer – AI-Native Care Experience Platform (React)",
-      "company": "Azodha",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/web-frontend-developer-%E2%80%93-ai-native-care-experience-platform-react-at-azodha-4495751848",
+      "title": "Full Stack Developer (Node.js, React, PostgreSQL)",
+      "company": "BioBrain Insights",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-node-js-react-postgresql-at-biobrain-insights-4496115945",
       "postedAt": "2026-12-04",
-      "jobId": "4495751848",
+      "jobId": "4496115945",
       "description": "",
-      "score": 20,
+      "score": 32,
       "matchedSkills": [
-        "React"
+        "React",
+        "Node",
+        "SQL"
       ],
       "excluded": false
     },
     {
-      "title": "React Developer",
-      "company": "CSC",
+      "title": "Senior Frontend Engineer (React + Node.js)",
+      "company": "Fairdeal Market",
+      "location": "Gurgaon, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-frontend-engineer-react-%2B-node-js-at-fairdeal-market-4497532222",
+      "postedAt": "2026-12-04",
+      "jobId": "4497532222",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "Node"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Software Engineer - Frontend (React/TypeScript)",
+      "company": "Applied Materials India",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/react-developer-at-csc-4495488118",
-      "postedAt": "2026-12-03",
-      "jobId": "4495488118",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-frontend-react-typescript-at-applied-materials-india-4484381505",
+      "postedAt": "2026-12-04",
+      "jobId": "4484381505",
       "description": "",
-      "score": 20,
+      "score": 26,
       "matchedSkills": [
-        "React"
+        "React",
+        "TypeScript"
       ],
       "excluded": false
     },
     {
-      "title": "Senior Software Engineer - II (React Native)",
-      "company": "GeekyAnts",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-ii-react-native-at-geekyants-4497119629",
-      "postedAt": "2026-12-03",
-      "jobId": "4497119629",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "React JS Developer",
-      "company": "AeroAegis",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/react-js-developer-at-aeroaegis-4497138388",
-      "postedAt": "2026-12-03",
-      "jobId": "4497138388",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Consultant - Mobile Developer – Cross-Platform (React Native)",
-      "company": "Deloitte",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/consultant-mobile-developer-%E2%80%93-cross-platform-react-native-at-deloitte-4497116486",
-      "postedAt": "2026-12-03",
-      "jobId": "4497116486",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "React.js Developer - Azure GenAI",
-      "company": "Capgemini",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/react-js-developer-azure-genai-at-capgemini-4498104890",
-      "postedAt": "2026-12-03",
-      "jobId": "4498104890",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Consultant - Mobile Developer – Cross-Platform (React Native)",
-      "company": "Deloitte",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/consultant-mobile-developer-%E2%80%93-cross-platform-react-native-at-deloitte-4497113331",
-      "postedAt": "2026-12-03",
-      "jobId": "4497113331",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "React Senior Programmer Analyst",
+      "title": "Senior Frontend Engineer (React.js / TypeScript)",
       "company": "Citi",
       "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/react-senior-programmer-analyst-at-citi-4497308830",
-      "postedAt": "2026-12-03",
-      "jobId": "4497308830",
+      "url": "https://in.linkedin.com/jobs/view/senior-frontend-engineer-react-js-typescript-at-citi-4497577849",
+      "postedAt": "2026-12-04",
+      "jobId": "4497577849",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Full Stack Application Development, React.js - 1SHLJP00012400",
+      "company": "CGI",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-application-development-react-js-1shljp00012400-at-cgi-4498551985",
+      "postedAt": "2026-12-04",
+      "jobId": "4498551985",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -180,26 +95,138 @@
       "excluded": false
     },
     {
-      "title": "Consultant - Mobile Developer – Cross-Platform (React Native)",
-      "company": "Deloitte",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/consultant-mobile-developer-%E2%80%93-cross-platform-react-native-at-deloitte-4497111833",
-      "postedAt": "2026-12-03",
-      "jobId": "4497111833",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "React Native Lead",
-      "company": "YesMadam",
+      "title": "Full Stack Engineer (React.js + Spring Boot / Kotlin)",
+      "company": "HuntingCube",
       "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/react-native-lead-at-yesmadam-4497127299",
-      "postedAt": "2026-12-03",
-      "jobId": "4497127299",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-react-js-%2B-spring-boot-kotlin-at-huntingcube-4498534169",
+      "postedAt": "2026-12-04",
+      "jobId": "4498534169",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Full Stack Engineer (.NET / React)",
+      "company": "BotFriday AI",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-net-react-at-botfriday-ai-4490426092",
+      "postedAt": "2026-12-05",
+      "jobId": "4490426092",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Dot Net with React Full-Stack - Developer II - Software Engineering",
+      "company": "UST",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/dot-net-with-react-full-stack-developer-ii-software-engineering-at-ust-4488916668",
+      "postedAt": "2026-12-05",
+      "jobId": "4488916668",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "ReactJs/Senior Consultant Specialist",
+      "company": "HSBC",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/reactjs-senior-consultant-specialist-at-hsbc-4497560579",
+      "postedAt": "2026-12-04",
+      "jobId": "4497560579",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Full Stack with .NET",
+      "company": "Synechron",
+      "location": "Greater Bengaluru Area",
+      "url": "https://in.linkedin.com/jobs/view/react-full-stack-with-net-at-synechron-4481685802",
+      "postedAt": "2026-12-04",
+      "jobId": "4481685802",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Software Engineer - React Native",
+      "company": "PhonePe",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-react-native-at-phonepe-4463008081",
+      "postedAt": "2026-12-04",
+      "jobId": "4463008081",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Founding App Engineer (React Native)",
+      "company": "Walnutt",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/founding-app-engineer-react-native-at-walnutt-4497729519",
+      "postedAt": "2026-12-05",
+      "jobId": "4497729519",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Mobile Developer (React Native)",
+      "company": "Uplers",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/mobile-developer-react-native-at-uplers-4497570479",
+      "postedAt": "2026-12-04",
+      "jobId": "4497570479",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Native Developer",
+      "company": "CoreFlex Solutions Inc.",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-coreflex-solutions-inc-4497522369",
+      "postedAt": "2026-12-04",
+      "jobId": "4497522369",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Native Developer",
+      "company": "CoreFlex Solutions Inc.",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-coreflex-solutions-inc-4497507966",
+      "postedAt": "2026-12-04",
+      "jobId": "4497507966",
       "description": "",
       "score": 20,
       "matchedSkills": [
