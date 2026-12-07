@@ -1,148 +1,179 @@
 {
-  "generatedAt": "2026-12-06T12:32:01.808Z",
-  "totalScraped": 303,
-  "totalMatched": 10,
+  "generatedAt": "2026-12-07T14:09:57.452Z",
+  "totalScraped": 343,
+  "totalMatched": 11,
   "jobs": [
     {
-      "title": "LTM - React TypeScript Developer",
-      "company": "LTIMindtree",
+      "title": "SDE-1",
+      "company": "Surma",
       "location": "Gurugram, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/ltm-react-typescript-developer-at-ltimindtree-4498939443",
-      "postedAt": "2026-12-06",
-      "jobId": "4498939443",
-      "description": "",
-      "score": 26,
+      "url": "https://in.linkedin.com/jobs/view/sde-1-at-surma-4498457535",
+      "postedAt": "2026-12-07",
+      "jobId": "4498457535",
+      "description": "SDE-1 Surma Gurugram, Haryana, India 1 hour ago Over 200 applicants See who Surma has hired for this role Apply Save Join or sign in to save this job Join to save SDE-1 at Surma Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Direct message the job poster from Surma Kunal Gupta Kunal Gupta Fullstack Developer (SDE-1) Company: Surma About Surma Surma started in July 2024 with the vision of making good design accessible. We cater to modern women who are aspirational and looking for elevated everyday wear. We have grown rapidly and received tremendous love from our early customers. At Surma, the consumer sits at the heart of every decision, and we constantly strive to improve customer experience at every touchpoint. We are now entering a new phase of scale, where sharper execution, disciplined operations, and faster go-to-market will define the next chapter of growth. Great software, built in-house, is a big part of what gets us there. Who We're Looking For We are looking for someone who: Thinks from first principles: You don't stop at what a framework does; you want to understand why it works that way and what happens when it breaks. Doesn't give up on hard problems: You stay with challenges until they're solved, not until they're worked around. Has exceptionally high standards: \"It works on my machine\" has never been enough for you. Neither has code that works but reads badly. Is deeply curious: You go one level deeper than necessary because you want to understand how things really work, from the HTTP request to the database row. Wants to learn fast: You'd rather be stretched than comfortable. You ship to learn, not just learn to ship. Competes mostly with yourself: Your standards keep rising, whether or not anyone is watching. Communicates brilliantly: You make complicated ideas simple, whether in writing, PRs, or conversations. Takes ownership seriously: Your word means something. When you say you'll ship something, it ships. If this sounds like you, we'd love to hear from you. The Role You'll join Surma's engineering team as a Fullstack Developer (SDE-1) , building the internal tools, customer-facing experiences, and data infrastructure that run the business. Surma is growing fast, and much of what we need doesn't exist off the shelf. You'll be building it from the ground up. You don't need to have shipped systems at scale yet. You'll learn how to design, build, deploy, and maintain production systems directly from engineers and founders who have done it. Within months, you'll own features end-to-end, from database schema to deployed UI, that real people inside and outside Surma use every day. We're building a small engineering team, and we see the people who join us now growing into Surma's future tech leaders. What You'll Learn In your first year, you'll learn to: Design and build complete features across the stack (database schema, API, and UI) and own them in production. Write clean, typed, and testable TypeScript across the frontend (React, Next.js) and backend (NestJS, Node.js). Model data effectively: understand when to normalise, when not to, and how a good schema makes everything downstream easier. Debug real systems under real traffic and distinguish symptoms from root causes. Ship fast without shipping fragile code: learn what to automate, what to review, and when to roll back. Break vague problems into smaller pieces and come back with a clear plan and estimate. Work directly with business teams and translate their needs into the simplest effective technical solutions. What You'll Do Build and ship features end-to-end across the stack using React/Next.js on the frontend and NestJS/Node.js on the backend, with MongoDB for data. Design clean, well-typed APIs and database schemas. Write TypeScript that your teammates will enjoy reading even six months later. Translate requirements from business, operations, and growth teams into working software, and push back when a simpler approach will do. Write tests where they add value, review PRs thoughtfully, and maintain code quality. Debug production issues, trace them to their root causes, and fix the underlying class of problem rather than just the symptom. Own what you build after it ships, including monitoring, iteration, and the small details that make a feature reliable. Maintain high standards for performance, correctness, and user experience without over-engineering. Take complete ownership of your work and close the loop every time. Requirements Fresher or up to 1 year of professional work experience. Strong problem-solving skills and clarity in core computer science fundamentals, including data structures, algorithms, time and space complexity, and how the web works under the hood. Strong understanding of JavaScript and TypeScript. You should know the language, not just its syntax. Working knowledge of the MERN stack: MongoDB, Express.js, Node.js, and React. Hands-on experience with Next.js on the frontend and NestJS on the backend, or the ability to pick them up quickly with strong fundamentals. Comfortable working with Git, basic Linux commands, REST APIs, and reading and understanding someone else's code. Excellent written and spoken communication skills, including writing PRs, documentation, and explaining complex technical issues to non-engineers. Bonus points if you have: Built and shipped something independently, such as a side project, open-source contribution, or a tool that people actually use. Graduated from a top engineering college. This is a plus, not a requirement. What you can build matters more. How You'll Grow at Surma 1. Real Responsibility, Early You'll own production features that real users interact with, starting within your first few weeks. 2. Direct Mentorship You'll work closely with senior engineers and the founding team, learning how great software is designed, built, and maintained end-to-end. 3. Growth on Merit We're a flat, fast-moving team. If you perform, you grow, regardless of tenure. 4. A Long-Term Path We're hiring engineers we see growing into senior engineering and leadership roles as Surma scales. If you're someone who loves building, solving hard problems, and taking ownership, we'd love to hear from you. Show more Show less Seniority level Entry level Employment type Full-time Industries Retail Apparel and Fashion Referrals increase your chances of interviewing at Surma by 2x See who you know",
+      "score": 38,
       "matchedSkills": [
         "React",
-        "TypeScript"
+        "Next.js",
+        "JavaScript",
+        "TypeScript",
+        "Node",
+        "Express",
+        "REST",
+        "MongoDB"
       ],
       "excluded": false
     },
     {
-      "title": "Lead TypeScript / JS / React Engineer (Full Stack)",
-      "company": "BotFriday AI",
+      "title": "Senior Full Stack Developer with React",
+      "company": "Luxoft",
       "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-typescript-js-react-engineer-full-stack-at-botfriday-ai-4496195382",
-      "postedAt": "2026-12-06",
-      "jobId": "4496195382",
-      "description": "",
-      "score": 26,
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-developer-with-react-at-luxoft-4499217622",
+      "postedAt": "2026-12-07",
+      "jobId": "4499217622",
+      "description": "Senior Full Stack Developer with React Luxoft Hyderabad, Telangana, India 9 hours ago Over 200 applicants See who Luxoft has hired for this role Apply Save Join or sign in to save this job Join to save Senior Full Stack Developer with React at Luxoft Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Project Description: MTS/WLTS is looking for intermediate-level Full Stack Engineers to support platform modernization, automation initiatives, and delivery of new business capabilities. Candidates should be self-motivated, delivery-focused engineers who take ownership and thrive in a fast-paced environment. Responsibilities: • Design, develop, and support full-stack applications and services. • Drive modernization of existing applications and workflows. • Build automation solutions to reduce manual operational activities. • Deliver business enhancements and production-ready solutions. • Participate in application support, troubleshooting, and continuous improvement initiatives. Mandatory Skills Description: • 4- 5+ years of development experience, ideally in financial services • Frontend: React, Vite, Node.js, JavaScript/TypeScript • Backend: Java, Spring Boot, REST APIs • Database: Sybase, SQL • Platform: Unix/Linux command line, shell scripting • DevOps: GitLab, CI/CD pipelines • Strong ownership mindset and accountability • Self-starter with minimal supervision requirements • Problem solver focused on outcomes and execution • Effective communicator and team collaborator • Willingness to learn complex business domains and contribute across the technology stack as needed AI-Augmented Development: You should be comfortable leveraging modern AI-assisted development tools as part of their daily workflow, including • GitHub Copilot • GitHub Copilot CLI (GHCP CLI) • AI-assisted code generation, troubleshooting, documentation, and testing • Experience building custom AI workflows, skills, agents, or developer productivity accelerators that improve day-to-day engineering efficiency Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Luxoft by 2x See who you know",
+      "score": 38,
       "matchedSkills": [
         "React",
-        "TypeScript"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Software Engineer - ReactJS FullStack",
-      "company": "Brevo",
-      "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-reactjs-fullstack-at-brevo-4494270558",
-      "postedAt": "2026-12-06",
-      "jobId": "4494270558",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior React Native Developer",
-      "company": "Criclive.in",
-      "location": "Janakpuri, Delhi, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-react-native-developer-at-criclive-in-4496415028",
-      "postedAt": "2026-12-06",
-      "jobId": "4496415028",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Software Engineer III - React Developer",
-      "company": "JPMorganChase",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-react-developer-at-jpmorganchase-4489919980",
-      "postedAt": "2026-12-06",
-      "jobId": "4489919980",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "React Native/React Developer - AI SDLC (Mobile App, Web - OTAs, Channel manager, PMS)",
-      "company": "Homeyhuts",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/react-native-react-developer-ai-sdlc-mobile-app-web-otas-channel-manager-pms-at-homeyhuts-4496186698",
-      "postedAt": "2026-12-06",
-      "jobId": "4496186698",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Software Engineer (Frontend - React)",
-      "company": "Impact Analytics",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-frontend-react-at-impact-analytics-4482858588",
-      "postedAt": "2026-12-05",
-      "jobId": "4482858588",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "super.money - Senior React Native Developer",
-      "company": "super.money",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/super-money-senior-react-native-developer-at-super-money-4498931637",
-      "postedAt": "2026-12-06",
-      "jobId": "4498931637",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Manager UI – React",
-      "company": "Amgen",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/manager-ui-%E2%80%93-react-at-amgen-4490751435",
-      "postedAt": "2026-12-05",
-      "jobId": "4490751435",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Software Dev Engineer-II, Infra Supply Chain Automation",
-      "company": "Amazon Web Services (AWS)",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/software-dev-engineer-ii-infra-supply-chain-automation-at-amazon-web-services-aws-4465043242",
-      "postedAt": "2026-12-05",
-      "jobId": "4465043242",
-      "description": "Software Dev Engineer-II, Infra Supply Chain Automation Amazon Web Services (AWS) Bengaluru, Karnataka, India 23 hours ago Over 200 applicants See who Amazon Web Services (AWS) has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Dev Engineer-II, Infra Supply Chain Automation role at Amazon Web Services (AWS) Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Dev Engineer-II, Infra Supply Chain Automation at Amazon Web Services (AWS) Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Description AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help. You’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion. These are all greenfield projects offering a rare opportunity to build systems from the ground up. You will be part of a new organization within AWS building large scale distributed applications. We will be designing and developing these systems from scratch utilizing technologies and frameworks like reactive micro services, serverless computing and distributed NoSQL data stores. If you have a solid understanding of fundamental algorithms and system design and are able to produce bulletproof code, we are looking for you. To succeed in this role, you must be passionate about delivering high-quality designs and components. You must be creative in solving hard problems and unafraid to think out-of-the-box. Key job responsibilities Solve complex architecture and business problems to come up with extensible solutions. Write high quality code that are modular, functional and testable. Formally mentor junior engineers on design, coding and troubleshooting. Communicate, collaborate and work effectively in a global environment. About The Team About the team Diverse Experiences Amazon values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying. Why AWS Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses. Work/Life Balance We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve. Inclusive Team Culture AWS values curiosity and connection. Our employee-led and company-sponsored affinity groups promote inclusion and empower our people to take pride in what makes us unique. Our inclusion events foster stronger, more collaborative teams. Our continual innovation is fueled by the bold ideas, fresh perspectives, and passionate voices our teams bring to everything we do. Mentorship and Career Growth We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional. Basic Qualifications 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience Experience programming with at least one software programming language Preferred Qualifications Bachelor's degree in computer science or equivalent Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. Company - ADCI - Karnataka Job ID: A10533782 Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Amazon Web Services (AWS) by 2x See who you know",
-      "score": 13,
-      "matchedSkills": [
-        "React",
+        "JavaScript",
+        "TypeScript",
+        "Node",
+        "REST",
+        "CI/CD",
         "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Product Engineer (TypeScript, Node.js, React)",
+      "company": "DataLunix",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-product-engineer-typescript-node-js-react-at-datalunix-4490585667",
+      "postedAt": "2026-12-07",
+      "jobId": "4490585667",
+      "description": "",
+      "score": 32,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Node"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Full Stack Web Developer – React / Node.js",
+      "company": "EXL",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-web-developer-%E2%80%93-react-node-js-at-exl-4446577561",
+      "postedAt": "2026-12-07",
+      "jobId": "4446577561",
+      "description": "Full Stack Web Developer – React / Node.js EXL Gurugram, Haryana, India 2 hours ago Over 200 applicants See who EXL has hired for this role Apply Join or sign in to find your next job Join to apply for the Full Stack Web Developer – React / Node.js role at EXL Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Full Stack Web Developer – React / Node.js at EXL Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Job Summary We are looking for a Full Stack Web Developer with strong experience in React, Node.js, and HTML/CSS to build web‑based, pixel‑perfect invoice and receipt‑type reports. The applications will sit alongside Metabase and render complex layouts on top of Db2 stored procedures and APIs, ensuring reliability, performance, and enterprise‑grade user experience. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Business Consulting and Services Referrals increase your chances of interviewing at EXL by 2x See who you know",
+      "score": 29,
+      "matchedSkills": [
+        "React",
+        "HTML",
+        "Node"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Sr React Native Developer",
+      "company": "Vecton AI",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/sr-react-native-developer-at-vecton-ai-4496462064",
+      "postedAt": "2026-12-07",
+      "jobId": "4496462064",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Software Engineer – ReactJS",
+      "company": "coursefinder.ai",
+      "location": "Greater Hyderabad Area",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-reactjs-at-coursefinder-ai-4499219595",
+      "postedAt": "2026-12-07",
+      "jobId": "4499219595",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Full stack Developer with React - Immediate Joiner",
+      "company": "Luxoft",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-developer-with-react-immediate-joiner-at-luxoft-4499250897",
+      "postedAt": "2026-12-07",
+      "jobId": "4499250897",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "ReactJs/Senior Consultant Specialist",
+      "company": "HSBC",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/reactjs-senior-consultant-specialist-at-hsbc-4499243859",
+      "postedAt": "2026-12-07",
+      "jobId": "4499243859",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Lead Full Stack Engineer - Springboot,React,AWS",
+      "company": "Optum India",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-full-stack-engineer-springboot-react-aws-at-optum-india-4499249342",
+      "postedAt": "2026-12-07",
+      "jobId": "4499249342",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React.js Intern",
+      "company": "Diginex Media",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "url": "https://in.linkedin.com/jobs/view/react-js-intern-at-diginex-media-4498457750",
+      "postedAt": "2026-12-07",
+      "jobId": "4498457750",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Software Engineer - Managed Devices",
+      "company": "TeamViewer",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-managed-devices-at-teamviewer-4499256068",
+      "postedAt": "2026-12-07",
+      "jobId": "4499256068",
+      "description": "Senior Software Engineer - Managed Devices TeamViewer Noida, Uttar Pradesh, India 2 hours ago Be among the first 25 applicants See who TeamViewer has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Software Engineer - Managed Devices role at TeamViewer Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Senior Software Engineer - Managed Devices at TeamViewer Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . TeamViewer provides a leading Digital Workplace platform that connects people with technology—enabling, improving and automating digital processes to make work better. Our software solutions harness the power of AI and shape the future of digitalization. We believe that our diverse teams and strong company culture are key to the success of our products and technologies, that hundreds of millions of users around the world and around 645,000 customers across all industries rely on. With more than 1,900 employees worldwide, we celebrate the unique perspectives and talents that each individual brings to the table and foster a dynamic work environment where new ideas thrive. Are you ready to join our team and make an impact? Responsibilities Managed devices is one of the most impactful and technically demanding parts of our product. It touches many other features, so building it well takes more than strong coding skills. It takes someone who can break down complex problems, understand how the whole system fits together, and bring several teams toward a shared goal. As a Senior Software Engineer, you’ll work across the full stack (TypeScript, React and C++/C#) to shape how customers deploy, monitor and control their devices at scale. You’ll use AI-assisted development tools in your daily work and help build AI-powered capabilities into managed devices, such as smarter insights, recommendations, and automation for device management. You’ll report to the Team Lead Software Development and work closely with product owners, other engineering teams, QA and UX. Design and build end-to-end functionality for our managed devices solution, from backend services in C++/C# to user interfaces in React and TypeScript Analyze complex, cross-cutting problems, such as device state, policies, permissions and scale, and turn them into clear, well-reasoned technical solutions Work with other feature teams to align on interfaces, dependencies and timelines, since managed devices connects to many parts of the product Drive technical discussions and design decisions that make our systems more reliable, maintainable, scalable and efficient Make sure our software runs reliably across a very large and diverse install base (more than 2.5 billion installations) Advise product owners on feasibility, trade-offs, risks and effort estimates, and help shape requirements before they’re finalized Mentor other engineers and raise the bar through code reviews and knowledge sharing Build AI-powered features into managed devices, such as anomaly detection, intelligent alerts and automated remediation, working with data and AI specialists where needed Use AI-assisted development tools (for example coding assistants and AI agents) to speed up design, coding, testing and debugging, while keeping quality and security high Requirements 8+ years of professional software development experience, including significant work on complex, distributed or large-scale systems Strong experience with C++/C#, plus a solid grasp of software engineering principles and architecture Deep knowledge of TypeScript/JavaScript and React Hands-on experience using AI-assisted development tools in professional work, and a good sense of where they help and where they don’t Interest in, or experience with, integrating AI or LLM-based capabilities into products (for example through APIs, retrieval or agent workflows) A strongly analytical mindset: you dig into root causes, reason from data, and weigh trade-offs before committing to a solution A proven track record of working across teams and stakeholders to deliver features that span several systems or domains Clear communication skills, including explaining technical topics to non-technical stakeholders Fluency in English A degree in computer science, software engineering or a related field, or equivalent practical experience TeamViewer is an equal opportunities employer and is committed to building an inclusive culture where everyone feels welcome and supported. We C-A-R-E and understand that our diverse, values-driven culture makes us stronger. As we continue to grow as a company, we also focus on enabling our employees to grow both personally and professionally. We are proud to have an open and embracing workplace environment that will empower you to be your best no matter your gender, civil or family status, sexual orientation, religion, age, disability, education level, or race. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at TeamViewer by 2x See who you know",
+      "score": 19,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "REST"
       ],
       "excluded": false
     }
