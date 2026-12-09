@@ -1,101 +1,130 @@
 {
-  "generatedAt": "2026-12-08T14:57:36.368Z",
-  "totalScraped": 387,
-  "totalMatched": 13,
+  "generatedAt": "2026-12-09T17:21:54.440Z",
+  "totalScraped": 463,
+  "totalMatched": 25,
   "jobs": [
     {
-      "title": "Software Development Engineer III-1",
-      "company": "Clearwater Analytics",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-iii-1-at-clearwater-analytics-4489747558",
-      "postedAt": "2026-12-08",
-      "jobId": "4489747558",
-      "description": "Software Development Engineer III-1 Clearwater Analytics Bengaluru, Karnataka, India 5 hours ago 37 applicants See who Clearwater Analytics has hired for this role Apply Save Join or sign in to save this job Join to save Software Development Engineer III-1 at Clearwater Analytics Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . The Role We are looking for a Senior React.js Developer to enhance the user experience of our Enfusion software. You will own the design and delivery of complex, high-performance front-end features, and your full-stack background in Java Spring Boot and databases will let you collaborate closely with backend teams on APIs and data flows. The ideal candidate has a strong eye for clean, intuitive interfaces, writes maintainable and well-tested code, and can turn high-level requirements and design mockups into scalable, production-grade UIs. What You’ll Do Design, build and maintain React-based web applications, with a strong emphasis on front-end architecture and performance Build and maintain reusable components for our design system and document them in Storybook Implement pixel-accurate UIs from Figma designs, working closely with UX/UI designers and the Product Owner Build data-intensive screens using AG Grid, including real-time updates over WebSockets Design and consume REST APIs, and contribute to backend services in Java Spring Boot when required Work with relational databases (schema design, query optimization) to support feature development Drive technical decisions, conduct code reviews, and mentor junior developers Improve code quality, accessibility, performance, and CI/CD practices across the front-end codebase Collaborate with product, QA and backend teams to deliver features end to end What You’ll Need 5-7 years of software development experience, with 4+ years in React.js and modern JavaScript/TypeScript (ES6+) Deep knowledge of HTML5, CSS3, responsive design, and front-end performance optimization Strong experience with state management (Redux, Context, or similar), hooks, and component architecture Hands-on experience with AG Grid or other complex data-grid libraries Working experience with Java and Spring Boot (REST APIs, microservices, security basics) Solid understanding of SQL databases (e.g., PostgreSQL, MySQL, Oracle) and data modeling Experience with Ajax/REST integration and WebSockets for real-time data Experience with Storybook, design systems, and translating Figma designs into code Proficiency with testing tools (Jest, React Testing Library, Cypress/Playwright) Familiarity with Git, CI/CD pipelines, webpack/Vite, and monorepo workflows Strong communication skills and the ability to mentor and collaborate across teams Nice To Have Experience in fintech, trading, or portfolio management platforms Experience with cloud-native, multi-tenant SaaS architectures Exposure to mobile or cross-platform development (React Native) Experience with desktop/web interop or Electron-based applications Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at Clearwater Analytics by 2x See who you know",
-      "score": 47,
-      "matchedSkills": [
-        "React",
-        "Redux",
-        "JavaScript",
-        "TypeScript",
-        "Webpack",
-        "HTML",
-        "REST",
-        "CI/CD",
-        "SQL",
-        "Jest",
-        "Testing Library"
-      ],
-      "excluded": false
-    },
-    {
       "title": "Senior Software Engineer",
-      "company": "Pearson",
+      "company": "Sage",
       "location": "Bengaluru East, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-pearson-4490934844",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-sage-4482728199",
       "postedAt": "2026-12-08",
-      "jobId": "4490934844",
-      "description": "Senior Software Engineer Pearson Bengaluru East, Karnataka, India 5 hours ago Over 200 applicants See who Pearson has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Software Engineer role at Pearson Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Senior Software Engineer at Pearson Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Role: Full‑Stack Developer – Credly Location: Bangalore Description: Credly are growing platforms with increasing customer demand and evolving product priorities. We’re seeking a Full‑Stack Developer to build and operate end‑to‑end features across our web applications—delivering excellent user experiences while ensuring backend services, APIs, and data layers are performant, reliable, and scalable. You’ll collaborate closely with Product, Design, and Engineering to deliver customer-facing value quickly and safely, and you’ll help raise engineering standards through mentorship and technical leadership. Key Responsibilities Build and maintain full-stack features across front-end applications and supporting services/APIs. Architect and develop scalable UI solutions using React.js and modern front-end patterns; create reusable components and libraries. Integrate RESTful services and third-party APIs (e.g., authentication, LMS) and optimize end-to-end performance. Partner with stakeholders to clarify requirements, estimate work, and deliver features on schedule. Ensure quality and operational readiness by meeting usability, accessibility, and performance standards. Mentor and guide engineers on technical best practices and maintainable, scalable design. Minimum Qualifications 5+ years of professional software development experience with strong full-stack delivery ownership. Strong proficiency in JavaScript (ES6), TypeScript, React.js, Redux, Node.js , plus solid HTML/CSS fundamentals. Experience with modular, maintainable, scalable architectures and performance optimization . Hands-on experience integrating RESTful services and modern JavaScript design patterns; familiarity with micro frontends . Familiarity with PostgreSQL and ElasticSearch . Nice to Have Experience with Progressive Web Apps (PWAs) . Experience with Ruby on Rails . Who we are: At Pearson, our purpose is simple: to help people realize the life they imagine through learning. We believe that every learning opportunity is a chance for a personal breakthrough. We are the world's lifelong learning company. For us, learning isn't just what we do. It's who we are. To learn more: We are Pearson. Pearson is an Equal Opportunity Employer and a member of E-Verify. Employment decisions are based on qualifications, merit and business need. Qualified applicants will receive consideration for employment without regard to race, ethnicity, color, religion, sex, sexual orientation, gender identity, gender expression, age, national origin, protected veteran status, disability status or any other group protected by law. We actively seek qualified candidates who are protected veterans and individuals with disabilities as defined under VEVRAA and Section 503 of the Rehabilitation Act. If you are an individual with a disability and are unable or limited in your ability to use or access our career site as a result of your disability, you may request reasonable accommodations by emailing TalentExperienceGlobalTeam@grp.pearson.com. Job: Engineering Job Family: TECHNOLOGY Organization: Enterprise Learning &amp; Skills Schedule: FULL_TIME Workplace Type: Req ID: 26474 Show more Show less Seniority level Not Applicable Employment type Full-time Industries Education Administration Programs and E-Learning Providers Referrals increase your chances of interviewing at Pearson by 2x See who you know",
+      "jobId": "4482728199",
+      "description": "Senior Software Engineer Sage Bengaluru East, Karnataka, India 23 hours ago Over 200 applicants See who Sage has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Software Engineer role at Sage Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Senior Software Engineer at Sage Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Job Description (Client Group - Sage X3) Role purpose Lead substantial engineering work within a X3 squad, delivering maintainable modern capabilities while protecting X3 behaviour, upgradeability and operational continuity. X3 context Sage X3 is the SaaS-readiness programme for X3: a progressive transformation from tightly coupled legacy runtime patterns towards portable, cloud-operable and upgradeable capabilities. The programme protects customer behaviour, partner IP and rollback while it modernises journeys, APIs, components, data paths, business logic, delivery automation and migration economics. The role contributes to outcome-owned squads. India is a scalable engineering and product delivery centre, connected to Europe and North America through deliberate overlap, shared standards, recorded decisions and continuous support of production outcomes. Required Technical And Domain Skills Strong software engineering experience delivering cloud-native SaaS platforms and distributed systems using modern programming languages such as Rust, TypeScript/Node.js, Go, Python, Java, or C#, with a track record of building secure, scalable, maintainable, and production-ready services. Strong understanding of distributed systems architecture, including service decomposition, synchronous and asynchronous communication patterns, event-driven architectures, resiliency engineering, fault tolerance, scalability, observability, eventual consistency, and failure-recovery strategies. Deep experience designing, developing, and evolving API-first platforms, including REST, GraphQL, event-driven integrations, service contracts, versioning, backward compatibility, security controls, and integration governance. Experience designing and operating solutions using relational databases and document databases, including data modeling, performance optimization, scalability, reliability, migration strategies, and operational support. Strong cloud-native engineering experience across containers, orchestration platforms, CI/CD, infrastructure automation, observability, telemetry, secure software supply chains, reliability engineering, release management, upgrade strategies, disaster recovery, and rollback mechanisms. Hands-on experience with containerization and Kubernetes. Experience defining domain boundaries, service ownership models, integration contracts, extensibility frameworks, and modernization patterns that improve maintainability, scalability, and customer continuity. Strong understanding of modern web application architecture, including React, TypeScript, component-based design, state management, accessibility, responsive design, browser performance optimization, and browser-to-service integration patterns where relevant to the domain. Ability to leverage AI-assisted engineering responsibly with appropriate human review, traceability, automated testing, security validation, and regression evidence. Excellent written and verbal communication skills, with the ability to lead technical discussions, mentor engineers, participate in architecture reviews, and collaborate effectively across globally distributed engineering teams. Modern Platform Skills for this Role Own service and API contracts, event-driven integrations, and domain boundaries within the assigned area, ensuring scalability, resilience, security, maintainability, and backward compatibility. Design and operate distributed services using modern SaaS engineering principles, including observability, performance management, fault isolation, resiliency patterns, capacity planning, and reliability engineering. Drive secure software delivery through CI/CD, supply-chain security controls, identity and secrets management, policy enforcement, automated quality gates, and infrastructure automation. Establish and maintain OpenTelemetry-compatible observability practices, including logs, metrics, traces, SLOs, operational dashboards, alerting strategies, and production diagnostics. Contribute to platform engineering capabilities through containers, orchestration, Infrastructure as Code, GitOps, self-service delivery patterns, and automation that improves developer productivity and operational excellence. Own compatibility, upgrade, migration, recovery, and rollback strategies for services under management, ensuring customer continuity and operational resilience. Preferred Skills Experience modernizing legacy business applications, ERP platforms, batch-processing systems, data migration solutions, reporting platforms, or other enterprise software environments. Legacy X3 technologies and 4GL experience are beneficial but not required. Experience building modern web applications using React, Next.js, TypeScript, design systems, micro-frontends, accessibility frameworks, and advanced user experience patterns. Experience with event-driven systems, messaging platforms, distributed data architectures, performance engineering, platform engineering, and production operations at SaaS scale. Experience with AI-assisted software development practices, including code generation, automated testing, code review workflows, security validation, traceability, and regression management. Experience operating global-scale SaaS platforms with strong reliability, observability, security, compliance, and operational governance requirements. Senior Software Engineer Hiring Signal Senior Software Engineers are expected to design, build, and operate distributed SaaS platforms, own domain-level architecture decisions, drive modernization initiatives, mentor engineers, and deliver reliable cloud-native services using technologies such as Rust, TypeScript, Go, Python, Java, or C#, while leveraging X3 domain knowledge to accelerate transformation rather than as a prerequisite for hiring. Experience And Qualifications Typically 6+ years of software engineering experience delivering commercial products. Degree or equivalent practical experience in computer science, engineering or a related field. Professional English is required for global collaboration. Equivalent practical experience is valued alongside formal qualifications. Expected outcomes / success measures Substantial slices reach production predictably with tests, telemetry, documentation and rollback plans. Technical debt and coupling are reduced in the owned area without breaking supported customer behaviour. Code reviews, estimates and incident learning improve squad flow and engineering quality. Less experienced engineers deliver safely with useful coaching and examples. Measures should be agreed with the squad and reviewed through the X3 monthly scorecard and quarterly evidence gates. For this role’s owned scope, show how customer behaviour and partner investment are preserved, capabilities become portable, secure, cloud-operable and upgradeable, and quality, reliability, supportability and rollback are proven. Include safe migration and improved cost or delivery economics where relevant. Key stakeholders and collaboration model Collaborates with Product, Principal/Staff Engineers, Software and Automation Engineers, Architects, Cloud Support/L3, Security, Customer Services and domain specialists in Europe/North America. Owns outcomes from India with deliberate overlap for design and production conversations. Sage behaviours / leadership expectations Customer Focus, Action Orientation, Trust, Innovation and Collaboration. Takes ownership, raises risks early, gives kind and precise feedback, and keeps learning visible. Every colleague is expected to protect customer continuity, partner investment, security and the integrity of evidence. Leaders additionally create clarity, develop talent and make accountable decisions visible. Key Responsibilities Core accountabilities and decision ownership Break outcomes into sound designs, vertical slices and estimates; deliver production-quality code across services, APIs, UI or data paths. Make day-to-day technical decisions on component boundaries, GraphQL contracts, PostgreSQL access, observability, test strategy and safe rollout. Analyse legacy dependencies and contribute to retain, wrap, translate, rebuild or retire decisions with evidence. Review code and designs, support incident resolution and improve the squad’s automation, documentation and delivery flow. Pair with and mentor Software Engineers while learning from Principal Engineers and Architects. Decision ownership: Implementation design and sequencing inside the squad, technical risk escalation, test and observability approach, and readiness of owned work for review and release. Common capability baseline All X3 roles are expected to build capability in the following areas. Depth and decision scope increase with level: Understand X3 customer workflows, metadata, customisation and architecture well enough to protect supported behaviour, partner investment and SaaS readiness in the decisions owned by the role. Treat the internal platform as a product: use developer and operator research, feedback and adoption evidence to reduce cognitive load; provide self-service APIs and golden paths where they solve a demonstrated need. Use cloud-native service boundaries, versioned API contracts and event integration where appropriate, preserving compatibility and clear ownership across X3 capabilities. Apply CI/CD and secure software-supply-chain controls, with identity, secrets and policy enforcement built into relevant delivery and runtime paths. Make services diagnosable with OpenTelemetry-compatible logs, metrics and traces; define role-appropriate SLOs, reliability and resilience evidence. Manage performance and cost deliberately, and engineer lifecycle, upgrade, deprecation and rollback paths as part of supported capability ownership. Use migration, reconciliation and compatibility evidence to preserve customer data and behaviour while moving towards portable, secure, cloud-operable and upgradeable capabilities. Use AI-assisted engineering securely, with human review, privacy and IP protection, regression evidence and a recovery path; use deterministic methods when they are more appropriate. Depth follows role scope: engineers demonstrate hands-on lifecycle capability in their discipline; managers, product and programme leaders, and architects need decision-relevant fluency, not universal coding or every tool. Containerization and Kubernetes are required for all engineering roles. Infrastructure as code, GitOps and a custom internal developer platform apply where the role owns those paths. Show more Show less Seniority level Mid-Senior level Employment type Contract Industries Software Development Referrals increase your chances of interviewing at Sage by 2x See who you know",
       "score": 41,
       "matchedSkills": [
         "React",
-        "Redux",
-        "JavaScript",
+        "Next.js",
         "TypeScript",
-        "HTML",
         "Node",
-        "Express",
         "REST",
-        "SQL"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Software Engineer I",
-      "company": "Vertex Inc.",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-i-at-vertex-inc-4496865601",
-      "postedAt": "2026-12-08",
-      "jobId": "4496865601",
-      "description": "Software Engineer I Vertex Inc. Hyderabad, Telangana, India 7 hours ago Over 200 applicants See who Vertex Inc. has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer I role at Vertex Inc. Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Engineer I at Vertex Inc. Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Job Description: This position is focused on developing and maintaining modular, scalable, and secure software components under the guidance of senior team members. The position emphasizes hands-on learning, collaboration in agile environments, and the application of foundational programming principles and technologies across the full stack. This is a Hybrid position at our Hyderabad, India location. You will be required to be onsite for a minimum of 4 days a week. Essential Job Functions And Responsibilities Implement features or small modules with a focus on high quality and security, ensuring protection against unauthorized access or use. Develop modular, scalable, testable, and performant subsystems interfacing via well-defined endpoints, using software engineering best practices such as unit testing, TDD, and design patterns. Modify and implement small, well-defined programming tasks; independently debug own code with limited support. Interpret and work from completed technical design specifications to implement, test, maintain, and support software components. Prepare technical design documentation based on functional requirements and analysis, with guidance and feedback from senior team members. Participate in discussions and provide input during reviews of functional requirements, analysis, and design documents. Assist in identifying, triaging, and resolving issues reported by customers and internal users, with support and supervision as needed. Plan, prioritize, and complete assigned work within project teams, with a focus on tasks that are smaller in scope and complexity. Participate in architecture and code reviews, offering input and learning from peer and senior developer feedback. Promote continuous improvement by identifying process inefficiencies and proposing enhancements, under team guidance. Receive regular daily supervision and guidance for decision-making and task execution. Occasional travel may be required. Participate in additional projects or duties as assigned. Supervisory Responsibilities N/A Knowledge, Skills And Abilities Developing foundational knowledge of design patterns, SOLID principles, and both functional and object-oriented programming; applies these concepts to simple tasks with guidance. Gaining experience with dependency injection (DI), aspect-oriented programming (AOP) frameworks, and asynchronous/event-driven design; beginning to apply basic patterns in implementation and testing. Writes simple unit and functional tests, guided by established testing methodologies and peer feedback. Learning and applying basic skills in full-stack development using Java, JavaScript, JSON/XML, Spring, REST APIs, and common front-end frameworks such as React/Redux, Angular, and jQuery. Acquiring hands-on experience with containers (Docker), message queues, and foundational AWS cloud technologies as part of feature development. Demonstrates a basic understanding of relational and NoSQL databases; works with SQL Server and PostgreSQL, and is learning to write and optimize SQL and T-SQL queries. Familiar with integrated development environments (IDEs) and version control systems such as Git; learning continuous integration and continuous delivery (CI/CD) practices. Follows established software design patterns and contributes to technical and design discussions in a team setting; gradually building capability in SOA, SaaS development, and secure application design (OpenID, OAuth). Shows potential in working with middleware (e.g., ESB), messaging systems, and tools such as the Elastic Stack; demonstrates adaptability and eagerness to learn emerging technologies. Collaborates effectively in team-oriented, agile environments; participates in retrospectives, design reviews, and technical planning discussions. Possesses strong analytical and problem-solving skills; demonstrates initiative in learning and applying new technologies to real-world tasks. Communicates effectively, both verbally and in writing; displays a strong customer service orientation and interpersonal awareness. Able to assist in identifying the root cause of issues and provide input toward both immediate and long-term solutions. Demonstrates organizational skills and professionalism in handling communications via email, phone, and in-office equipment. Proficient in Microsoft Office applications and familiar with standard office operations. EDUCATION AND TRAINING B.S. in Computer Science or Software Engineering, or equivalent education and experience. Zero to two years of experience in application development. Or equivalent combination of education and/or experience. COMMENTS: The above statements are intended to describe the general nature and level of work being performed by individuals in this position. Other functions may be assigned, and management retains the right to add or change the duties at any time. Vertex Values: Together We Win We're building a team of people who are passionate about making an impact for our customers and committed to how that impact is achieved. Our values define the behaviors, mindset, and culture that make Vertex a great place to grow and do meaningful work. Play to Win or We Don't Play — If we choose to do something, we're choosing to do it because we plan to win. That mindset raises our bar on product quality, customer outcomes, and how we show up for one another. Work As a Team, Putting the Customer At the Core — Our customers are our true north. Whatever your role, ask: how will this help a customer succeed today? We earn trust through outcomes, not promises. Achieve Excellence With Integrity, Speed, and Agility — The market isn't slowing down. We'll move faster, adapt quickly, and never compromise on doing things the right way — for teammates, customers, and partners. Innovate Boldly With a Growth Mindset — Progress demands smart risk. We'll try new approaches, learn fast, and keep pushing the boundaries — especially where AI can remove friction and unlock value. Communicate with Care, Candor and Transparency — Honest, constructive conversations make us better. Let's speak plainly about what's working and what isn't and help each other improve. Pay Transparency Statement: Annual Salary Range: ₹635,145.00 - ₹825,720.00 Pay Basis: Monthly The expected base salary range for this role varies by location and is expressed in local currency. The posted range reflects the anticipated hiring range for successful candidates at the time of hire, based on relevant job‑related skills, experience, geographic location, and business needs. Base pay offered to new hires may vary within the posted range depending on individual qualifications and market considerations. The posted salary range reflects compensation at the time of hire. Employees may experience additional compensation growth over time through performance‑based increases, expanded responsibilities, role progression, or internal career opportunities, in accordance with company policies and local practices. In addition to base pay, this role may be eligible for other elements of Vertex’s total compensation package, which may include participation in the Vertex Bonus Plan (VOB), a role‑specific sales commission or bonus, and/or equity grants, where applicable. Learn more about Life at Vertex and connect with your recruiter for more details regarding Vertex's compensation and benefit programs. In all cases, compensation will comply with applicable local pay transparency and minimum wage requirements. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at Vertex Inc. by 2x See who you know",
-      "score": 38,
-      "matchedSkills": [
-        "React",
-        "Redux",
-        "JavaScript",
-        "Express",
-        "REST",
-        "Docker",
+        "GraphQL",
+        "Kubernetes",
         "CI/CD",
         "SQL"
       ],
       "excluded": false
     },
     {
-      "title": "Software Engineer, AVP",
-      "company": "NatWest Group",
+      "title": "Software Engineer- ReactJS, Redux & Flux",
+      "company": "Blue Yonder",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-reactjs-redux-flux-at-blue-yonder-4500279126",
+      "postedAt": "2026-12-09",
+      "jobId": "4500279126",
+      "description": "",
+      "score": 40,
+      "matchedSkills": [
+        "React",
+        "Redux"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Full stack Engineer",
+      "company": "Consilio LLC",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-avp-at-natwest-group-4499452619",
-      "postedAt": "2026-12-07",
-      "jobId": "4499452619",
-      "description": "Software Engineer, AVP NatWest Group Bengaluru, Karnataka, India 15 hours ago 183 applicants See who NatWest Group has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer, AVP role at NatWest Group Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Engineer, AVP at NatWest Group Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Join us as a Software Engineer This is an opportunity for a driven Software Engineer to take on an exciting new career challenge Day-to-day, you'll build a wide network of stakeholders of varying levels of seniority It’s a chance to hone your existing technical skills and advance your career We're offering this role at associate vice president level What you'll do In your new role, you’ll engineer and maintain innovative, customer centric, high performance, secure and robust solutions. You’ll be working within a feature team and using your extensive experience to engineer software, scripts and tools that are often complex, as well as liaising with other engineers, architects and business analysts across the platform. You’ll Also Be Producing complex and critical software rapidly and of high quality which adds value to the business Working in permanent teams who are responsible for the full life cycle, from initial development, through enhancement and maintenance to replacement or decommissioning Collaborating to optimise our software engineering capability Designing, producing, testing and implementing our working code Working across the life cycle, from requirements analysis and design, through coding to testing, deployment and operations The skills you'll need You’ll need a background in software engineering, software design, architecture, and an understanding of how your area of expertise supports our customers. You’ll Also Need Experience Experience in React, Redux, Node.js, JavaScript, TypeScript, HTML5, and CSS3 Strong experience building responsive, accessible, and high-performance web applications using React, with hands-on experience in Micro Frontend architecture, API integration, and state management Experience using AI engineering tools such as Kiro, Claude Code, GitHub Copilot, or Cursor to accelerate development, generate components, refactor code, and create automated tests Good understanding of Agentic Software Engineering, including skills, workflows, tools, steering rules, and multi-agent development patterns Experience working in an AI-first development environment, leveraging AI agents across design, development, testing, and documentation Strong debugging and problem-solving skills, with the ability to use AI-assisted tools to identify and resolve UI defects, performance issues, accessibility gaps, and security vulnerabilities Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at NatWest Group by 2x See who you know",
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-at-consilio-llc-4439142781",
+      "postedAt": "2026-12-09",
+      "jobId": "4439142781",
+      "description": "Senior Full stack Engineer Consilio LLC Bengaluru, Karnataka, India 6 hours ago Over 200 applicants See who Consilio LLC has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Full stack Engineer role at Consilio LLC Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Senior Full stack Engineer at Consilio LLC Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job About The Company Consilio stands as the global leader in eDiscovery, document review, flexible legal talent, and legal advisory &amp; transformation consulting services. With its Consilio Complete suite of capabilities, the company empowers multinational law firms and corporations using innovative software, cost-effective managed services, and deep legal and regulatory industry expertise. Role Overview : The Senior Full Stack Software Engineer is responsible for software development, maintenance, monitoring, problem resolution of both front- and back-end systems development solutions with or within .NET, Relativity or other tools that relate to eDiscovery applications, databases and workflows. This role participates in projects from all SDLC lifecycles, including inception of the project through the maintenance phase. Executing on the analyzing, writing, building and deployment of software with high quality development solutions. Responsibilities Responsible for the creation and maintenance of moderate to highly complex solutions (including data infrastructure, reporting, and applications) that address the informational and analytical needs of the various groups. Responsible for all phases of the project lifecycle which include requirements definition, solution design, 1application development, and system testing. Analyze end user data needs and develop user-oriented solutions which interface with existing applications. Maintain documentation for all work processes and procedures. Make improvement suggestions and adhere to all approved work changes for the team. Interact and partner effectively across all appropriate internal business teams. Provide backup support for all work and project efforts as needed. Assist with team planning and growth strategy. Ensure execution of all industry InfoSec specific compliance matters within the team. Participate in major upgrades to systems, platforms and/or software. Participate or training on business functionality for system end users. Test operation of completed programs, debug as needed. Develop functional unit testing around developed applications for testing automation. Additional Responsibilities/Details: Works with minimal supervision and is responsible for making an established range of decisions, escalating to Manager when necessary and updating Manager on a regular basis Adaptable and able to learn quickly and demonstrate a big picture approach when working on projects. Qualifications Minimum Education Requirements: Bachelor of Science in Computer Science or related field, or comparable business/technical experience. Minimum Experience Requirements: At least 4 - 7 years of experience of application development experience which includes: programming, data management, collection, modeling and interpretation across complex data sets. Programming skills (database, system, or scripting). Front-end technology: Experience in front-end technologies: .Net, JavaScript, CSS3 and HTML5 and third-party libraries such as React Js, jQuery and LESS Development languages: Knowledge of server-side programming languages: .NET Database and cache: Familiarity with DBMS technology, including SQL Server, Oracle, MongoDB and MySQL and caching mechanisms such as Redis, Memcached and Varnish Proven ability to design, develop, and deploy full-stack web applications with both SQL and NoSQL databases Proven ability to coach more junior developers in the areas of design, development, and deployment of full-stack web applications with both SQL and NoSQL databases, Proven ability to rapidly learn and adapt to new engineering tools, languages, and frameworks Strong understanding of software development life cycle and testing strategies Comfortable working with Enterprise Integration Patterns, Service-Oriented Architecture, and Microservices Ideally experienced with Stream processing, Event-Driven Architecture, Messaging Protocols, and Data Engineering Ability to work independently or as a part of a broader team Technical Skills: Proficient in HTML5, CSS3, and JavaScript (ES6+) Proficient in modern web frontend frameworks and state management libraries Proficient in server-side languages and RESTful API design/development Solid understanding of database design/management and caching mechanisms Knowledge of authentication and authorization mechanisms such as OAuth 2.0 and JWT Strong experience with both Microsoft Windows Server infrastructure and distributed systems Experience with version control systems and CI/CD pipelines Experience with containerization technologies such as Docker and Kubernetes Work mode &amp; Shift timings: Work mode: Hybrid (3 days in a week at office) Shift Timings: 11 AM to 8 PM IST Our True North in Action Client Experience | Listen for the “why.\" Clearly define success. Be accountable. Go the extra distance to create moments that matter. Collaboration | Treat everyone with respect . Welcome diverse views . Partner across geographies, generations, and teams. Rally around final decisions. Innovation | Always be curious (ABC) . Challenge the status quo . Experiment and fail forward . Build for the future. Grit | Focus on what matters . Work with passion and persistence. Think like an owner . Deliver results you’re proud of. Consilio, LLC is an EEO/Affirmative Action Employer and does not discriminate on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, disability or any other legally protected status. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Law Practice Referrals increase your chances of interviewing at Consilio LLC by 2x See who you know",
+      "score": 34,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "REST",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "SQL",
+        "MongoDB"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Product Engineer (TypeScript, Node.js, React)",
+      "company": "DataLunix",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-product-engineer-typescript-node-js-react-at-datalunix-4490585667",
+      "postedAt": "2026-12-09",
+      "jobId": "4490585667",
+      "description": "",
       "score": 32,
       "matchedSkills": [
         "React",
-        "Redux",
-        "JavaScript",
         "TypeScript",
-        "HTML",
         "Node"
       ],
       "excluded": false
     },
     {
-      "title": "Senior Full Stack Engineer (Node/React) - Remote",
-      "company": "Kake",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-node-react-remote-at-kake-4496465763",
-      "postedAt": "2026-12-07",
-      "jobId": "4496465763",
+      "title": "Custom Software Engineer",
+      "company": "Accenture in India",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4500251710",
+      "postedAt": "2026-12-09",
+      "jobId": "4500251710",
+      "description": "Custom Software Engineer Accenture in India Gurugram, Haryana, India 6 hours ago Be among the first 25 applicants See who Accenture in India has hired for this role Apply Join or sign in to find your next job Join to apply for the Custom Software Engineer role at Accenture in India Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Custom Software Engineer at Accenture in India Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specific business needs. Must have skills : Java Full Stack Development Good to have skills : NA Minimum 5 Year(s) Of Experience Is Required Educational Qualification : 15 years full time education Summary: As a Custom Software Engineer, a typical day involves creating tailored software solutions by designing, coding, and improving various components within systems or applications. The role requires working closely with different teams to ensure that the software meets specific business requirements. The engineer applies modern development frameworks and follows agile methodologies to build scalable and efficient software products. Collaboration and continuous enhancement of software components are key aspects of the daily routine, ensuring that solutions remain aligned with evolving business needs and technological advancements. Roles &amp; Responsibilities: Expected to be an SME, collaborate and manage the team to perform. Responsible for team decisions. Engage with multiple teams and contribute on key decisions. Provide solutions to problems for their immediate team and across multiple teams. Lead efforts to identify and implement process improvements within the team to enhance productivity and quality. Mentor junior team members by sharing knowledge and best practices to support their professional growth. Coordinate cross-functional collaboration to ensure alignment of software development with organizational goals. Professional &amp; Technical Skills: Must Have Skills: Proficiency in Java Full Stack Development. A full-stack engineer with strong, hands-on depth in Java who takes ownership of feature delivery and independently handles small- to medium-complexity work in three secondary areas — React front-end, DevSecOps, and Test Automation — using AI/Agentic AI tools to extend breadth without needing deep specialization in each. M-Shaped Profile Primary (strong hands-on depth, delivery ownership): Java. Secondary (independent on small–medium complexity, AI/Agentic-assisted): React front-end, DevSecOps, Test Automation. Key Responsibilities 1. Java (primary): Build and maintain Spring Boot microservices integrating with databases, message brokers, and APIs develop REST APIs deliver reliable, well-tested services. 2.React (secondary, AI-assisted): Build and maintain React components and screens for small–medium features, integrating with back-end APIs. DevSecOps (secondary, AI-assisted): Work with Git workflows and CI/CD pipelines use containers (Docker/Kubernetes) and follow security and quality gates in the pipeline. 4. Test Automation (secondary, AI-assisted): Write and extend UI and API automated tests and integrate them into CI/CD apply TDD basics. Use AI/Agentic AI tools to deliver competently across secondary areas and accelerate primary Java delivery. Embed quality early (shift-left) and own delivery of assigned features from development through release. Experience with front-end technologies such as HTML, CSS, and JavaScript frameworks. Strong understanding of backend development, including RESTful API design and database management. Familiarity with version control systems and continuous integration/continuous deployment pipelines. Ability to write clean, maintainable, and efficient code following best practices and design patterns. Additional Information: The candidate should have minimum 5 years of experience in Java Full Stack Development. This position is based at our Gurugram office. A 15 years full time education is required. Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Accenture in India by 2x See who you know",
+      "score": 28,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "REST",
+        "Docker",
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Custom Software Engineer",
+      "company": "Accenture services Pvt Ltd",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-services-pvt-ltd-4499056137",
+      "postedAt": "2026-12-08",
+      "jobId": "4499056137",
+      "description": "Custom Software Engineer Accenture services Pvt Ltd Gurugram, Haryana, India 19 hours ago Be among the first 25 applicants See who Accenture services Pvt Ltd has hired for this role Apply Join or sign in to find your next job Join to apply for the Custom Software Engineer role at Accenture services Pvt Ltd Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Custom Software Engineer at Accenture services Pvt Ltd Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specific business needs. Must have skills : Java Full Stack Development Good to have skills : NA Minimum 5 Year(s) Of Experience Is Required Educational Qualification : 15 years full time education Summary As a Custom Software Engineer, a typical day involves creating tailored software solutions by designing, coding, and improving various components within systems or applications. The role requires working closely with different teams to ensure that the software meets specific business requirements. The engineer applies modern development frameworks and follows agile methodologies to build scalable and efficient software products. Collaboration and continuous enhancement of software components are key aspects of the daily routine, ensuring that solutions remain aligned with evolving business needs and technological advancements. Roles &amp; Responsibilities Expected to be an SME, collaborate and manage the team to perform. Responsible for team decisions. Engage with multiple teams and contribute on key decisions. Provide solutions to problems for their immediate team and across multiple teams. Lead efforts to identify and implement process improvements within the team to enhance productivity and quality. Mentor junior team members by sharing knowledge and best practices to support their professional growth. Coordinate cross-functional collaboration to ensure alignment of software development with organizational goals. Professional &amp; Technical Skills Must Have Skills: Proficiency in Java Full Stack Development. A full-stack engineer with strong, hands-on depth in Java who takes ownership of feature delivery and independently handles small- to medium-complexity work in three secondary areas — React front-end, DevSecOps, and Test Automation — using AI/Agentic AI tools to extend breadth without needing deep specialization in each. M-Shaped Profile Primary (strong hands-on depth, delivery ownership): Java. Secondary (independent on small–medium complexity, AI/Agentic-assisted): React front-end, DevSecOps, Test Automation. Key Responsibilities 1. Java (primary): Build and maintain Spring Boot microservices integrating with databases, message brokers, and APIs develop REST APIs deliver reliable, well-tested services. 2.React (secondary, AI-assisted): Build and maintain React components and screens for small–medium features, integrating with back-end APIs. DevSecOps (secondary, AI-assisted): Work with Git workflows and CI/CD pipelines use containers (Docker/Kubernetes) and follow security and quality gates in the pipeline. 4. Test Automation (secondary, AI-assisted): Write and extend UI and API automated tests and integrate them into CI/CD apply TDD basics. Use AI/Agentic AI tools to deliver competently across secondary areas and accelerate primary Java delivery. Embed quality early (shift-left) and own delivery of assigned features from development through release. Experience with front-end technologies such as HTML, CSS, and JavaScript frameworks. Strong understanding of backend development, including RESTful API design and database management. Familiarity with version control systems and continuous integration/continuous deployment pipelines. Ability to write clean, maintainable, and efficient code following best practices and design patterns. Additional Information The candidate should have minimum 5 years of experience in Java Full Stack Development. This position is based at our Gurugram office. A 15 years full time education is required. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Information Technology &amp; Services Referrals increase your chances of interviewing at Accenture services Pvt Ltd by 2x See who you know",
+      "score": 28,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "REST",
+        "Docker",
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React JS + Node JS Developer",
+      "company": "HCLSoftware",
+      "location": "Pune District, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/react-js-%2B-node-js-developer-at-hclsoftware-4500235572",
+      "postedAt": "2026-12-09",
+      "jobId": "4500235572",
       "description": "",
       "score": 26,
       "matchedSkills": [
@@ -105,127 +134,274 @@
       "excluded": false
     },
     {
-      "title": "Senior Full Stack Engineer",
-      "company": "InfoTech Consultancy",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-at-infotech-consultancy-4499846235",
-      "postedAt": "2026-12-08",
-      "jobId": "4499846235",
-      "description": "Senior Full Stack Engineer InfoTech Consultancy Hyderabad, Telangana, India 4 hours ago 29 applicants See who InfoTech Consultancy has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Full Stack Engineer role at InfoTech Consultancy Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Senior Full Stack Engineer at InfoTech Consultancy Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Direct message the job poster from InfoTech Consultancy Sandhya Ambati Sandhya Ambati Senior Full Stack Engineer Location: Hyderabad (Tue/Wed/Thu office) Timings: 4.00am IST - 1.00pm IST (Australia Time Zone) This role will work on consumer facing applications in digital chapter with responsibilities for both frontend and Backend applications. For this particular role in addition to the requirements the Tech Lead has requested: Experience with event publishing and AWS services like SNS, SQS, S3 are helpful and/or experience with auth and identity (oidc/oauth 2.0) Key responsibilities Contribute to delivery of features across frontend, backend, and integrations, following established architecture and patterns. Build high-quality, maintainable code with strong focus on testing, performance, and security (shift-left mindset). Apply existing engineering standards and best practices (coding, CI/CD, observability, DevSecOps). Experience with CI/CD pipelines and containerization (Docker and AWS EKS, ECS services). Collaborate within the squad to break down work, refine requirements, and deliver iteratively. Participate in technical design discussions, contributing ideas and feedback, but not owning final decisions. Work with BFF (Node.js, Hono) and integration layers (e.g., MuleSoft) to implement end-to-end flows across the experience layer. Basic understanding of Single Sign-On (SSO) concepts and common authentication/authorisation flows. Troubleshoot and resolve issues across the stack, including production support and root cause analysis. Support and mentor junior engineers, providing guidance on code quality and development practices. Continuously improve own skills in modern frameworks (React, NextJS, ModernJS), backend patterns, and cloud-native development. Contribute to incremental improvements in tooling, pipelines, and developer experience within the squad. Experience working with AI coding assistants such as GitHub Copilot or similar. Ensure the wellbeing of team members and proactively work to identify and manage workplace exposures which may precipitate workplace stress, bullying, harassment, and discrimination. Requirements Important to your success 7+ years of professional experience in software development. Proven experience designing and delivering scalable, cloud-native full stack platforms. Fundamental expertise in frontend development and state management (ReactJS strongly preferred). Fundamental backend API experience including microservices, BFFs, and event-driven architectures (good to have experience in AWS services like SQS, SNS, AWS Lambda). Hands-on experience in DevOps, CI/CD automation, containerization (Docker, Kubernetes) and production-grade platform delivery. Experience with cloud platforms (preferably with AWS services like EKS, ECS, DynamoDB) Proficiency in communication, and Ability to work in an Agile/Scrum environment. Experience in the Insurance or Financial Services industry is highly regarded. Having a mindset and the ability to align technology decisions with business outcomes. Interest or experience in AI engineering (e.g. integrating AI services, prompt engineering). Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at InfoTech Consultancy by 2x See who you know",
-      "score": 25,
+      "title": "Node JS Developer with React",
+      "company": "Populace World Solutions",
+      "location": "Pune City, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/node-js-developer-with-react-at-populace-world-solutions-4500240128",
+      "postedAt": "2026-12-09",
+      "jobId": "4500240128",
+      "description": "",
+      "score": 26,
       "matchedSkills": [
         "React",
-        "Node",
-        "REST",
-        "Docker",
-        "Kubernetes",
-        "CI/CD"
+        "Node"
       ],
       "excluded": false
     },
     {
-      "title": "Software Engineer - AI",
-      "company": "Barclays",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-ai-at-barclays-4496858888",
+      "title": "Staff Software Engineer - Frontend (React.js, Node.js)",
+      "company": "WapHire",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-frontend-react-js-node-js-at-waphire-4500277917",
+      "postedAt": "2026-12-09",
+      "jobId": "4500277917",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "Node"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Staff Software Engineer - Frontend (React.js, Node.js)",
+      "company": "PayPal",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-frontend-react-js-node-js-at-paypal-4500232146",
+      "postedAt": "2026-12-09",
+      "jobId": "4500232146",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "Node"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Interesting Job Opportunity: Yes Madam - Lead React Native Developer",
+      "company": "YesMadam",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/interesting-job-opportunity-yes-madam-lead-react-native-developer-at-yesmadam-4500087766",
+      "postedAt": "2026-12-09",
+      "jobId": "4500087766",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "REST"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Lead JavaScript Full Stack - React",
+      "company": "EPAM Systems",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-javascript-full-stack-react-at-epam-systems-4499025113",
       "postedAt": "2026-12-08",
-      "jobId": "4496858888",
-      "description": "Software Engineer - AI Barclays Pune Division, Maharashtra, India 5 hours ago 145 applicants See who Barclays has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer - AI role at Barclays Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Engineer - AI at Barclays Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Join us as Software Engineer - AI at Barclays, where you will spearhead the evolution of our infrastructure and deployment pipelines, driving innovation and operational excellence. You will harness cutting-edge technology to build and manage robust, scalable and secure infrastructure, ensuring seamless delivery of our digital solutions. To be successful as a Software Engineer - AI you should have experience with: Java 8/21 and above, good experience in Core Java, multi-threading processing, RESTful API, Spring Batch, Microservices Architecture. Spring MVC / Spring Boot / Spring Security. React, Java Script. Design and implementation of RESTful services. Build Tools like Maven or Gradle. Using Test Framework - Unit Test (Junit/Mockito) / Mutation (Pi Test/Stryker) / Component Test (Karate Wiremock / React Test Library). Back-end development with Java/SpringBoot. Relational databases like SQL Server and Oracle. Experience using observability tools such as logging and metrics for debugging (Elastic/Kibana). Some Other Highly Valued Skills May Include GitLab/Bit Bucket. Understanding of cloud, working with DevOps, Jenkins pipeline. Continuous integration and DevOps using GitLab. Hands-on experience with Docker/K8s/OpenShift. Good experience in Database queries design and Unix commands. Banking domain / Reg Reporting knowledge. Problem solving skills. Strong interpersonal and written/oral communications skills. Understanding of JIRA and Confluence process. Sound time management and organizational skills. Knowledge of CI/CD pipelines and DevOps practices. Experience in Software development methodologies (Agile, Scrum). You may be assessed on key critical skills relevant for success in role, such as risk and controls, change and transformation, business acumen, strategic thinking and digital and technology, as well as job-specific technical skills. This role is based out of Pune. Purpose of the role To design, develop and improve software, utilising various engineering methodologies, that provides business, platform, and technology capabilities for our customers and colleagues. Accountabilities Development and delivery of high-quality software solutions by using industry aligned programming languages, frameworks, and tools. Ensuring that code is scalable, maintainable, and optimized for performance. Cross-functional collaboration with product managers, designers, and other engineers to define software requirements, devise solution strategies, and ensure seamless integration and alignment with business objectives. Collaboration with peers, participate in code reviews, and promote a culture of code quality and knowledge sharing. Stay informed of industry technology trends and innovations and actively contribute to the organization’s technology communities to foster a culture of technical excellence and growth. Adherence to secure coding practices to mitigate vulnerabilities, protect sensitive data, and ensure secure software solutions. Implementation of effective unit testing practices to ensure proper code design, readability, and reliability. Analyst Expectations To perform prescribed activities in a timely manner and to a high standard consistently driving continuous improvement. Requires in-depth technical knowledge and experience in their assigned area of expertise Thorough understanding of the underlying principles and concepts within the area of expertise They lead and supervise a team, guiding and supporting professional development, allocating work requirements and coordinating team resources. If the position has leadership responsibilities, People Leaders are expected to demonstrate a clear set of leadership behaviours to create an environment for colleagues to thrive and deliver to a consistently excellent standard. The four LEAD behaviours are: L – Listen and be authentic, E – Energise and inspire, A – Align across the enterprise, D – Develop others. OR for an individual contributor, they develop technical expertise in work area, acting as an advisor where appropriate. Will have an impact on the work of related teams within the area. Partner with other functions and business areas. Takes responsibility for end results of a team’s operational processing and activities. Escalate breaches of policies / procedure appropriately. Take responsibility for embedding new policies/ procedures adopted due to risk mitigation. Advise and influence decision making within own area of expertise. Take ownership for managing risk and strengthening controls in relation to the work you own or contribute to. Deliver your work and areas of responsibility in line with relevant rules, regulation and codes of conduct. Maintain and continually build an understanding of how own sub-function integrates with function, alongside knowledge of the organisations products, services and processes within the function. Demonstrate understanding of how areas coordinate and contribute to the achievement of the objectives of the organisation sub-function. Make evaluative judgements based on the analysis of factual information, paying attention to detail. Resolve problems by identifying and selecting solutions through the application of acquired technical experience and will be guided by precedents. Guide and persuade team members and communicate complex / sensitive information. Act as contact point for stakeholders outside of the immediate function, while building a network of contacts outside team and external to the organisation. All colleagues will be expected to demonstrate the Barclays Values of Respect, Integrity, Service, Excellence and Stewardship – our moral compass, helping us do what we believe is right. They will also be expected to demonstrate the Barclays Mindset – to Empower, Challenge and Drive – the operating manual for how we behave. Show more Show less Seniority level Associate Employment type Full-time Industries Banking and Financial Services Referrals increase your chances of interviewing at Barclays by 2x See who you know",
+      "jobId": "4499025113",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "JavaScript"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Software Engineer III",
+      "company": "JPMorganChase",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-at-jpmorganchase-4500257659",
+      "postedAt": "2026-12-09",
+      "jobId": "4500257659",
+      "description": "Software Engineer III JPMorganChase Bengaluru, Karnataka, India 6 hours ago 78 applicants See who JPMorganChase has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer III role at JPMorganChase Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Engineer III at JPMorganChase Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Job Description We have an exciting and rewarding opportunity for you to take your software engineering career to the next level. As a Full Stack Engineer III at JPMorgan Chase within JPM - US Wealth Management Tech, you serve as a seasoned member of an agile team to design and deliver trusted, secure, stable, and scalable full stack solutions spanning backend microservices and frontend applications. You are responsible for developing, testing, and maintaining critical applications and services across multiple technical areas within various business functions in support of the firm's business objectives. Job Responsibilities Executes software solutions, design, development, and technical troubleshooting with ability to think beyond routine or conventional approaches to build solutions or breakdown technical problems Creates secure and high-quality production code and maintains algorithms that run synchronously with appropriate systems Leverages enterprise-authorized AI coding assist tools within the work environment to improve code quality, delivery speed, and productivity across complex deliverables (e.g., code generation/refactoring, unit test creation, documentation), while validating outputs through peer review, automated testing, and secure coding standards; contributes learnings and reusable patterns to improve broader team effectiveness. Applies knowledge of tools within the Software Development Life Cycle toolchain, including enterprise-authorized AI-assisted development and automation capabilities, to improve the value realized by automation. Produces architecture and design artifacts for complex applications while being accountable for ensuring design constraints are met by software code development Gathers, analyzes, synthesizes, and develops visualizations and reporting from large, diverse data sets in service of continuous improvement of software applications and systems Proactively identifies hidden problems and patterns in data and uses these insights to drive improvements to coding hygiene and system architecture Design, develop, and maintain Java-based backend services and React applications. Build and integrate REST APIs and event-driven services. Apply resilient microservice design practices, including service decomposition and inter-service communication and Deploy and support applications on AWS. Write and maintain automated tests, participate in code reviews, and help troubleshoot production issues. and Collaborate with product, design, and engineering partners throughout delivery demonstrating end-to-end ownership. Required Qualifications, Skills, And Capabilities Bachelor's or Master's degree in Computer Science or a related field Minimum 4+ years of professional experience in full stack/software engineering roles with strong Java, Microservices, Messaging, React, and AWS fundamentals, including Core Java, object-oriented design, collections, and concurrency. Experience building and supporting microservices and REST APIs. Deep knowledge of microservice architecture: service decomposition, inter-service communication, resilience patterns Experience with messaging or event-streaming technologies such as Kafka or RabbitMQ. Experience deploying or operating applications on AWS, using relevant services such as EC2, Lambda, S3, ECS/EKS, or API Gateway. Demonstrates strong, hands-on proficiency with Apache Spark or comparable distributed compute frameworks, including experience optimizing jobs for performance and cost at scale. Understanding of relational or NoSQL databases and secure software development practices. Hands-on experience using enterprise-authorized AI-assisted software development tools within the work environment (e.g., for coding, test creation, troubleshooting, or documentation) with demonstrated ability to critically evaluate, validate, and refine AI-generated outputs for correctness, performance, and security. Understanding of responsible AI use in engineering workflows, including data sensitivity considerations, secure handling of inputs/outputs, and adherence to resiliency and security expectations; ability to guide peers on safe and effective usage within team practices Observability practices, including logging, metrics, and distributed tracing; familiarity with tools such as ELK, Prometheus, Grafana, or CloudWatch. DevOps practices — Production monitoring, alerting, and reliability practices. and CI/CD pipelines, containerization (Docker), orchestration (Kubernetes), and infrastructure as code. Preferred Qualifications, Skills, And Capabilities Automated unit, integration, and end-to-end testing; performance testing is a plus. Good to have skill: Proficiency developing React applications using components, hooks, and state management. Good to have: Holds direct, production-level experience with Databricks, including notebooks, Delta Lake, job orchestration, and cluster management. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Financial Services Referrals increase your chances of interviewing at JPMorganChase by 2x See who you know",
       "score": 25,
       "matchedSkills": [
         "React",
         "REST",
         "Docker",
-        "Jenkins",
+        "Kubernetes",
         "CI/CD",
         "SQL"
       ],
       "excluded": false
     },
     {
-      "title": "Senior Full Stack Engineer (React + C#/.NET) - Industrial IoT Platform",
-      "company": "Expleo Group",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-react-%2B-c%23-net-industrial-iot-platform-at-expleo-group-4497404264",
-      "postedAt": "2026-12-08",
-      "jobId": "4497404264",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "ReactJs/Consultant Specialist",
-      "company": "HSBC",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/reactjs-consultant-specialist-at-hsbc-4499828169",
-      "postedAt": "2026-12-08",
-      "jobId": "4499828169",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Oracle FLEXCUBE Core Banking Developers",
-      "company": "Reacto Technologies",
-      "location": "Gurugram, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/oracle-flexcube-core-banking-developers-at-reacto-technologies-4496864752",
-      "postedAt": "2026-12-08",
-      "jobId": "4496864752",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior React Native Engineer (Mobile) - Remote",
-      "company": "Kake",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-react-native-engineer-mobile-remote-at-kake-4496458951",
-      "postedAt": "2026-12-07",
-      "jobId": "4496458951",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Software Development Engineer (Laravel, React & Game Development)",
-      "company": "Mellow Vault",
-      "location": "Faridabad, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-laravel-react-game-development-at-mellow-vault-4497445764",
-      "postedAt": "2026-12-08",
-      "jobId": "4497445764",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Application Developer-Cloud FullStack",
-      "company": "IBM",
+      "title": "Content Management System Developer",
+      "company": "MINDTEL",
       "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/application-developer-cloud-fullstack-at-ibm-4497412933",
-      "postedAt": "2026-12-08",
-      "jobId": "4497412933",
-      "description": "Application Developer-Cloud FullStack IBM Hyderabad, Telangana, India 1 hour ago Be among the first 25 applicants See who IBM has hired for this role Apply Join or sign in to find your next job Join to apply for the Application Developer-Cloud FullStack role at IBM Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Application Developer-Cloud FullStack at IBM Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. Your Role And Responsibilities As an Application Developer: Cloud FullStack, you will develop and deploy cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components. You will utilize expertise in multiple layers of application development to deliver efficient and secure cloud-based solutions. Your Primary Responsibilities Will Include Design and Develop Applications: Develop and deploy cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components, and persisting data in NoSQL or RDBMS databases. Apply DevOps Methodologies: Utilize DevOps methodologies and tools to ensure efficient development, testing, and deployment of cloud-based applications. Collaborate on Cloud Environments: Work with senior level practitioners to design, build, and maintain cloud environments, focusing on uptime, access, control, and network security using automation and configuration management tools. Integrate Multiple Technologies: Integrate multiple technologies, including Angular, React, CSS3, HTML5, Java, JEE, Spring, Hibernate, Groovy, REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases, to deliver comprehensive cloud-based solutions. Preferred Education Master's Degree Required Technical And Professional Expertise Cloud Application Development: Exposure to developing and deploying cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components, and persisting data in NoSQL or RDBMS databases. Multi-Layered Application Development: Experience working with multiple layers of application development, including front-end technologies such as Angular, React, CSS3, and HTML5, and back-end technologies such as Java, JEE, Spring, Hibernate, and Groovy. DevOps Methodologies: Exposure to utilizing DevOps methodologies and tools to ensure efficient development, testing, and deployment of cloud-based applications. Cloud Environment Maintenance: Experience working with cloud environments, focusing on uptime, access, control, and network security using automation and configuration management tools. Technology Integration: Exposure to integrating multiple technologies, including REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases, to deliver comprehensive cloud-based solutions. Preferred Technical And Professional Experience Cloud Security Knowledge: Exposure to implementing cloud security measures, including network security and access control, to ensure the integrity of cloud-based applications. Advanced DevOps Tools: Experience working with advanced DevOps tools and methodologies to optimize the development, testing, and deployment of cloud-based applications. Multi-Cloud Environments: Exposure to designing, building, and maintaining multi-cloud environments, focusing on uptime, scalability, and automation. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at IBM by 2x See who you know",
-      "score": 19,
+      "url": "https://in.linkedin.com/jobs/view/content-management-system-developer-at-mindtel-4499336187",
+      "postedAt": "2026-12-09",
+      "jobId": "4499336187",
+      "description": "Content Management System Developer MINDTEL Hyderabad, Telangana, India 8 hours ago 31 applicants See who MINDTEL has hired for this role Apply Save Join or sign in to save this job Join to save Content Management System Developer at MINDTEL Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Direct message the job poster from MINDTEL Nomaan Khan Nomaan Khan Work locations : Hyderabad/Gr Noida/Pune(Hybrid) Exp : 4+Yrs Key Responsibilities Design, build, and deploy high-performance CMS solutions using Optimizely (Episerver) and the .NET / .NET Core Framework . Customize and extend Optimizely CMS components, including page/block types, custom properties, workflows, and API integrations. Develop robust back-end APIs, microservices, and integrate third-party platforms (CRM, ERP, Payment Gateways, Search engines like Optimizely Search &amp; Navigation / Solr). Collaborate with UI/UX designers, front-end developers, and QA teams to deliver clean, responsive user experiences. Write clean, maintainable, and well-tested code following best practices in CI/CD and DevOps. Technical Skills &amp; Qualifications Core CMS: Minimum 3 years of strong development experience with Optimizely (Episerver CMS v11/v12) . Development Stack: Strong proficiency in C#, .NET Core / .NET Framework, ASP.NET MVC, Web API, and SQL Server . Architecture &amp; Patterns: Solid understanding of Object-Oriented Programming (OOP), SOLID principles, Design Patterns, and Dependency Injection. Front-end Integration: Experience integrating with HTML5, CSS3, JavaScript, and modern front-end frameworks (React, Angular, or Vue.js). Search &amp; Commerce (Plus): Exposure to Optimizely Search &amp; Navigation (Find) or Optimizely Commerce is a strong advantage. Tools &amp; Practices: Hands-on experience with Git, Azure DevOps, CI/CD pipelines, and Agile methodologies. You can also share your profile at nomaan@mindtelglobal.com Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at MINDTEL by 2x See who you know",
+      "score": 22,
       "matchedSkills": [
         "React",
+        "JavaScript",
         "HTML",
-        "REST",
+        "CI/CD",
         "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Software Engineer (ROR+React)",
+      "company": "BigStep Technologies",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-ror%2Breact-at-bigstep-technologies-4497959265",
+      "postedAt": "2026-12-09",
+      "jobId": "4497959265",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Mobile Developer - React Native",
+      "company": "TechGrove by Banyan Software",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/mobile-developer-react-native-at-techgrove-by-banyan-software-4499320429",
+      "postedAt": "2026-12-09",
+      "jobId": "4499320429",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Consultant - Tech Consulting - FS - CNS - TC - React Developer - Noida",
+      "company": "EY",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-consultant-tech-consulting-fs-cns-tc-react-developer-noida-at-ey-4490460854",
+      "postedAt": "2026-12-08",
+      "jobId": "4490460854",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Lead React Developer - IND",
+      "company": "DAZN",
+      "location": "Greater Hyderabad Area",
+      "url": "https://in.linkedin.com/jobs/view/lead-react-developer-ind-at-dazn-4500291658",
+      "postedAt": "2026-12-09",
+      "jobId": "4500291658",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "UI UX Designer + React.JS",
+      "company": "Celebal Technologies",
+      "location": "Pune City, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-%2B-react-js-at-celebal-technologies-4499338365",
+      "postedAt": "2026-12-09",
+      "jobId": "4499338365",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Software Developer - PHP &amp; React",
+      "company": "Aumni",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-developer-php-amp-react-at-aumni-4500093636",
+      "postedAt": "2026-12-09",
+      "jobId": "4500093636",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Junior React Native Developer",
+      "company": "HiLo Platform Inc",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/junior-react-native-developer-at-hilo-platform-inc-4494828010",
+      "postedAt": "2026-12-09",
+      "jobId": "4494828010",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Lead Engineer - R01573821",
+      "company": "Brillio",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-lead-engineer-r01573821-at-brillio-4497961387",
+      "postedAt": "2026-12-09",
+      "jobId": "4497961387",
+      "description": "Senior Lead Engineer - R01573821 Brillio Bengaluru, Karnataka, India 5 hours ago 118 applicants See who Brillio has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Lead Engineer - R01573821 role at Brillio Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Senior Lead Engineer - R01573821 at Brillio Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Senior Lead Engineer Primary Skills Native Android/iOS, Flutter, React Native Job requirements Experience Range: With at least 5 to 8 years of hands-on experience in mobile application development, including delivery of at least one full production app lifecycle for both iOS and Android platforms Key Responsibilities: 1. Deliver robust, production-grade mobile features for iOS and Android using native or cross-platform frameworks 2. Implement offline-first behavior, ensuring reliable local persistence, synchronization, and conflict resolution in environments with intermittent connectivity 3. Integrate device capabilities such as Bluetooth/BLE, camera access, and QR/barcode scanning to enhance restaurant operations 4. Securely connect mobile applications to REST APIs, utilizing authentication protocols (OAuth/OIDC), telemetry, and secure storage 5. Collaborate with Product, UX, API, IoT, and QA teams to deliver high-quality, testable increments 6. Optimize app performance, analyze crashes, and ensure release readiness with support for app store deployment 7. Maintain automated testing and CI/CD pipelines to ensure measurable release quality, including crash-free sessions and performance monitoring 8. Drive stable mobile operation under low-connectivity conditions, improving reliability and user satisfaction Required Skills: 1. Advanced proficiency in native Android (Kotlin) and iOS (Swift) development or cross-platform frameworks such as Flutter or React Native 2. Strong knowledge of offline synchronization, local persistence, and conflict handling strategies 3. Hands-on experience with Bluetooth/BLE integration 4. Implementation of QR/barcode scanning workflows 5. Proficient in integrating REST APIs, OAuth/OIDC authentication, and secure storage 6. Experience with push notifications and mobile analytics integration 7. Solid understanding of Git version control and branching strategies 8. Ability to implement automated testing and CI/CD practices for mobile releases Preferred Skills: 1. Experience in restaurant, retail, inventory, supply-chain, or field-operations mobile applications 2. Familiarity with App Center, Firebase, Azure DevOps, or GitHub Actions for mobile app deployment and monitoring 3. Awareness of accessibility standards and secure mobile engineering best practices 4. Knowledge of telemetry and advanced performance monitoring tools Desired Qualifications: 1. Bachelor's degree in Computer Science, Information Technology, Software Engineering, or a closely related discipline 2. Relevant certifications such as Google Associate Android Developer, Apple Certified iOS Developer, or Flutter Certified Application Developer (preferred) Show more Show less Seniority level Not Applicable Employment type Full-time Industries Artificial Intelligence Referrals increase your chances of interviewing at Brillio by 2x See who you know",
+      "score": 16,
+      "matchedSkills": [
+        "React",
+        "REST",
+        "CI/CD"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Frontend Developer",
+      "company": "Insight Global",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/frontend-developer-at-insight-global-4499066992",
+      "postedAt": "2026-12-09",
+      "jobId": "4499066992",
+      "description": "Frontend Developer Insight Global Bengaluru, Karnataka, India 15 hours ago 196 applicants See who Insight Global has hired for this role Apply Save Join or sign in to save this job Join to save Frontend Developer at Insight Global Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Insight Global provided pay range This range is provided by Insight Global. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more. Base pay range $3.00/hr - $8.00/hr Direct message the job poster from Insight Global Triona Cuddy Triona Cuddy Remote Hybrid Frontend Web Developer 6 month contract, high possibility of extensions 1-2 days a week on site in Bangalore JOB DESCRIPTION We are seeking a Front-End Software Developer with 3–4 years of experience specializing in React to support the development of a high-traffic marketing website. This role focuses on translating Figma designs into pixel-perfect, production-ready React components with heavy animations and high attention to detail. The ideal candidate is a self-sufficient engineer who can work independently after onboarding while collaborating closely with cross-functional teams. Key Responsibilities Develop and maintain front-end components using pure React for a marketing-focused web platform Convert Figma designs into pixel-perfect, responsive, production-ready UI Implement complex animations and interactions while maintaining performance and code quality Collaborate with back-end developers on API integrations and shared workflows Follow established coding standards, best practices, and modern front-end architecture Participate in agile ceremonies including sprint planning, stand-ups, and retrospectives Optimize front-end code for performance, accessibility, and maintainability Support prototype development for new features and enhancements Pay ranges from 3 - 8$/hr based on qualifications and years of experience REQUIRED SKILLS AND EXPERIENCE - 3–4 years of professional front-end development experience - Strong proficiency with React (pure React), React Plus and modern JavaScript - Solid experience with HTML, CSS, and animation-heavy UI implementations - Proven ability to implement pixel-perfect designs from Figma - Experience working independently and managing assigned work after initial onboarding - Strong debugging, problem-solving, and attention to detail - Familiarity with modern front-end tooling and build processes NICE TO HAVE SKILLS AND EXPERIENCE - Awareness of Drupal backend architecture (hands-on experience not required) - Exposure to SEO, accessibility standards, and analytics integration in front-end applications - Experience working on marketing or customer-facing websites - Prior collaboration with distributed or hybrid engineering teams Show more Show less Seniority level Associate Employment type Contract Industries Business Consulting and Services Referrals increase your chances of interviewing at Insight Global by 2x See who you know",
+      "score": 16,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "HTML"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Software Dev Engineer-II, Infra Supply Chain Automation",
+      "company": "Amazon Web Services (AWS)",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/software-dev-engineer-ii-infra-supply-chain-automation-at-amazon-web-services-aws-4465043242",
+      "postedAt": "2026-12-09",
+      "jobId": "4465043242",
+      "description": "Software Dev Engineer-II, Infra Supply Chain Automation Amazon Web Services (AWS) Bengaluru, Karnataka, India 37 minutes ago Over 200 applicants See who Amazon Web Services (AWS) has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Dev Engineer-II, Infra Supply Chain Automation role at Amazon Web Services (AWS) Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Dev Engineer-II, Infra Supply Chain Automation at Amazon Web Services (AWS) Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Description AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help. You’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion. These are all greenfield projects offering a rare opportunity to build systems from the ground up. You will be part of a new organization within AWS building large scale distributed applications. We will be designing and developing these systems from scratch utilizing technologies and frameworks like reactive micro services, serverless computing and distributed NoSQL data stores. If you have a solid understanding of fundamental algorithms and system design and are able to produce bulletproof code, we are looking for you. To succeed in this role, you must be passionate about delivering high-quality designs and components. You must be creative in solving hard problems and unafraid to think out-of-the-box. Key job responsibilities Solve complex architecture and business problems to come up with extensible solutions. Write high quality code that are modular, functional and testable. Formally mentor junior engineers on design, coding and troubleshooting. Communicate, collaborate and work effectively in a global environment. About The Team About the team Diverse Experiences Amazon values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying. Why AWS Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses. Work/Life Balance We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve. Inclusive Team Culture AWS values curiosity and connection. Our employee-led and company-sponsored affinity groups promote inclusion and empower our people to take pride in what makes us unique. Our inclusion events foster stronger, more collaborative teams. Our continual innovation is fueled by the bold ideas, fresh perspectives, and passionate voices our teams bring to everything we do. Mentorship and Career Growth We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional. Basic Qualifications 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience Experience programming with at least one software programming language Preferred Qualifications Bachelor's degree in computer science or equivalent Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. Company - ADCI - Karnataka Job ID: A10533782 Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Amazon Web Services (AWS) by 2x See who you know",
+      "score": 13,
+      "matchedSkills": [
+        "React",
+        "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Lead Software Engineer",
+      "company": "Beckman Coulter Diagnostics",
+      "location": "Bengaluru East, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-software-engineer-at-beckman-coulter-diagnostics-4482202467",
+      "postedAt": "2026-12-08",
+      "jobId": "4482202467",
+      "description": "Lead Software Engineer Beckman Coulter Diagnostics Bengaluru East, Karnataka, India 23 hours ago 167 applicants See who Beckman Coulter Diagnostics has hired for this role Apply Join or sign in to find your next job Join to apply for the Lead Software Engineer role at Beckman Coulter Diagnostics Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Lead Software Engineer at Beckman Coulter Diagnostics Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Bring more to life. Are you ready to accelerate your potential and make a real difference within life sciences, diagnostics and biotechnology? At Beckman Coulter Diagnostics, one of Danaher’s 15+ operating companies, our work saves lives—and we’re all united by a shared commitment to innovate for tangible impact. You’ll thrive in a culture of belonging where you and your unique viewpoint matter. And by harnessing Danaher’s system of continuous improvement, you help turn ideas into impact – innovating at the speed of life. As a global leader in clinical diagnostics, Beckman Coulter Diagnostics has challenged convention to elevate the diagnostic laboratory’s role in improving patient health for more than 90 years. Our diagnostic solutions are used in routine and complex clinical testing, and are used in hospitals, reference and research laboratories, and physician offices around the world. Every hour around the world, more than one million tests are run on Beckman Coulter Diagnostics systems, impacting 1.2 billion patients and more than three million clinicians per year. From uncovering the next clinical breakthrough, to rapid and reliable sample analysis, to more rigorous decision making—we are enabling clinicians to deliver the best possible care to their patients with improved efficiency, clinical confidence, adaptive collaboration, and accelerated intelligence. Learn about the Danaher Business System which makes everything possible. The Lead Software Engineer for Beckman Coulter Diagnostics is responsible to Architect, Design, Code, Debug and Implement software features, enhancements working collaboratively with team. He or She will develop quick prototypes to demonstrate the design concepts and product ideas to team and management. Furthermore, the candidate will work independently as well as with SME’s This position reports to the Senior Software Engineering manager of Digital solution – Cloud platform and is part of the Digital Solutions R&amp;D group located in Bengaluru and will be an on-site role. In This Role, You Will Have The Opportunity To Understand the overall requirements of the product/platform and specifically for the assigned feature/module. Design and Develop code as per the software requirements and generate Unit Test cases, Investigate software / system problems and fix defects and track it to closure Collaborate with cross-functional teams (locally &amp; globally) to ensure product releases meet quality, performance, scalability, reliability and schedule goals. The Essential Requirements Of The Job Include Bachelor’s/Master’s degree in Computer Science, Computer Engineering, or a related field with 10+ years proven experience in Java/J2EE/.Net Programming. At least 5 years of experience in front-end web development using modern frameworks such as AngularJS or React on Azure Cloud and working with Gen AI based product development Hands on experience on Java Script, Rest API, Microservice Architecture, DevOps, Continuous Integration, delivery and deployment, version Control (e.g., git). It would be a plus if you also possess previous experience in: Experience in medical device design &amp; development in Agile environment is a plus. Understanding of software development processes for a regulated environment (FDA/ISO13485) and experience in medical device verification is a plus Beckman Coulter Diagnostics, a Danaher operating company, offers a broad array of comprehensive, competitive benefit programs that add value to our lives. Whether it’s a health care program or paid time off, our programs contribute to life beyond the job. Check out our benefits at Danaher Benefits Info. At Beckman Coulter Diagnostics we believe in designing a better, more sustainable workforce. We recognize the benefits of flexible, remote working arrangements for eligible roles and are committed to providing enriching careers, no matter the work arrangement. This position is eligible for a remote work arrangement in which you can work remotely from your home. Additional information about this remote work arrangement will be provided by your interview team. Explore the flexibility and challenge that working for Beckman Coulter Diagnostics can provide. Join our winning team today. Together, we’ll accelerate the real-life impact of tomorrow’s science and technology. We partner with customers across the globe to help them solve their most complex challenges, architecting solutions that bring the power of science to life. For more information, visit www.danaher.com. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Medical Equipment Manufacturing Referrals increase your chances of interviewing at Beckman Coulter Diagnostics by 2x See who you know",
+      "score": 13,
+      "matchedSkills": [
+        "React",
+        "REST"
       ],
       "excluded": false
     }
