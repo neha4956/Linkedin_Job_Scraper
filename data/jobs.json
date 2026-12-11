@@ -1,304 +1,149 @@
 {
-  "generatedAt": "2026-12-10T18:54:02.395Z",
-  "totalScraped": 433,
-  "totalMatched": 19,
+  "generatedAt": "2026-12-11T20:08:56.537Z",
+  "totalScraped": 402,
+  "totalMatched": 9,
   "jobs": [
     {
-      "title": "Software Engineer - Frontend",
-      "company": "Ivanti",
+      "title": "Software Engineer [T500-31495]",
+      "company": "Ferguson India",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-frontend-at-ivanti-4498324034",
-      "postedAt": "2026-12-09",
-      "jobId": "4498324034",
-      "description": "Software Engineer - Frontend Ivanti Bengaluru, Karnataka, India 23 hours ago Over 200 applicants See who Ivanti has hired for this role Apply Save Join or sign in to save this job Join to save Software Engineer - Frontend at Ivanti Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Join our Network Security Group (NSG) and help build innovative networking and security solutions that enable organisations to securely connect and protect their environments. Why We Need you! We're looking for a curious, hands-on UI Engineer with 2+ years of experience who enjoys turning designs into polished, accessible and performant interfaces. You will build features for enterprise SaaS applications, learn from experienced engineers, and grow your skills in modern frontend architecture, testing and tooling. If you take ownership, welcome feedback and love building great user experiences — this role is for you . What You Will Be Doing: Feature Development Build and maintain responsive, reusable UI components for enterprise SaaS applications using React and Redux. Develop interactive dashboards, analytics interfaces and configuration screens from design specifications. Integrate frontend features with REST APIs and handle loading, error and edge-case states. Work with product managers and UX designers to understand user stories and implement customer-facing improvements. Quality, Testing &amp; Performance Write unit and integration tests using Jest and React Testing Library. Fix bugs, resolve UI defects and support regression testing. Apply performance best practices such as lazy loading, code splitting and bundle size reduction. Follow accessibility and frontend security guidelines (input validation, sanitization, secure authentication flows). Tooling &amp; Collaboration Contribute to TypeScript adoption and gradual modernization of existing JavaScript code. Use CI/CD pipelines (Jenkins / GitHub Actions / Azure DevOps) to build, test and deploy changes. Participate in code reviews, pair programming and Agile/Scrum ceremonies. Use AI-assisted tools such as GitHub Copilot responsibly to improve productivity. Share knowledge and keep learning from senior engineers and mentors. To Be Successful in The Role, You Will Have: Required Qualifications 2+ years of professional experience in frontend / UI development. Solid knowledge of JavaScript (ES6+) , with working knowledge of TypeScript . Hands-on experience with React — Hooks, Redux and component-based design. Strong understanding of HTML5 , CSS3/SCSS and responsive design principles. Experience integrating REST APIs into frontend applications. Experience writing unit tests with Jest and React Testing Library . Familiarity with build tools and package managers such as Webpack and NPM/Yarn . Working knowledge of Git and version control workflows. Basic awareness of frontend security and web accessibility practices. Experience working in Agile/Scrum teams with tools such as Jira . Quick learner with a growth mindset, open to feedback and eager to build new skills. Passion for quality, technology, and continuous improvement, with curiosity and a can-do attitude. Preferred Qualifications Exposure to data visualization libraries (AmCharts, D3.js or similar). Familiarity with Node.js and Express , and the Back-End-for-Front-End (BFF) concept. Basic understanding of micro-frontend and microservices concepts. Familiarity with Docker and CI/CD pipelines (Jenkins, GitHub Actions or Azure DevOps). Good to have Experience with AI-assisted development tools (GitHub Copilot or similar). Exposure to enterprise SaaS platforms, especially in security or IT management domains (e.g., VPN, Zero Trust, Secure Access). Awareness of internationalization/localization practices. Working knowledge of Python or Go as a secondary language Why Ivanti? Friendly flexible working model: Empower excellence whether you’re at home or in the office and support work-life balance . Competitive compensation &amp; total rewards : Including health, wellness, and financial plans tailored for you and your family. Global, diverse teams: Collaborate with talented people from 23+ countries. Learning &amp; development: Grow your skills with access to best-in-class learning tools and programs. Equity &amp; belonging: We value every voice. Your story helps inform our solutions for a changing world. What drives us: Ivanti’s mission is to elevate human potential within organizations by managing, protecting and automating technology for continuous innovation. It is through diverse and inclusive hiring, decision-making, and commitment to our employees and partners that we will continue to build and deliver world-class solutions for our customers. To learn more about Ivanti’s Mission and Core Values. Inclusion at Ivanti: Ivanti is proud to be an Equal Opportunity Employer . We’re committed to building a diverse team and fostering an inclusive environment where everyone belongs. We welcome applicants from all backgrounds and walks of life. Need adjustments during the process? Reach out to talent@ivanti.com we’re happy to help. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at Ivanti by 2x See who you know",
-      "score": 56,
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-t500-31495-at-ferguson-india-4501341500",
+      "postedAt": "2026-12-11",
+      "jobId": "4501341500",
+      "description": "Software Engineer [T500-31495] Ferguson India Bengaluru, Karnataka, India 9 hours ago Over 200 applicants See who Ferguson India has hired for this role Apply Save Join or sign in to save this job Join to save Software Engineer [T500-31495] at Ferguson India Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . About Ferguson: Since 1953, Ferguson has been a source of quality supplies for a variety of industries. Together We Build Better infrastructure, better homes and better businesses. We exist to make our customers’ complex projects simple, successful, and sustainable. We proactively solve problems, adapt and grow to continuously serve our customers, communities and each other. Ferguson, a Fortune 500 company, is proud to provide best-in-class products, service and capabilities across the following industries: Commercial/Mechanical, Facilities Supply, Fire and Fabrication, HVAC, Industrial, Residential Trade, Residential Building and Remodel, Waterworks and Residential Digital Commerce. Ferguson has approximately 36,000 associates across 1,700 locations. Ferguson is a community of proud associates who operate with the shared purpose of building something meaningful. You will build a career that you are proud of, at a company you can believe in. Software Engineer (Java, Spring Boot &amp; React) Job Title: Software Engineer (Full Stack Developer) Department: Supply Chain Solutions &amp; Infrastructure Experience Required: 2–4 Years Position Summary: Ferguson is seeking a talented and motivated Software Engineer (Full Stack Developer) with 2–4 years of hands-on experience in Java, Spring Boot, and React to join our Supply Chain Solutions &amp; Infrastructure team. The ideal candidate will have a strong foundation in backend development using Java and Spring Boot, along with working knowledge of frontend technologies such as React, JavaScript, and TypeScript. This role involves developing, enhancing, and maintaining scalable applications, building RESTful APIs, supporting application modernization initiatives, and collaborating with cross-functional teams to deliver high-quality software solutions. We are looking for a proactive, detail-oriented engineer who is passionate about learning new technologies, solving technical challenges, and contributing to Ferguson's ongoing technology modernization journey. Key Responsibilities: Develop, test, and maintain full-stack applications using Java, Spring Boot, and React . Design, develop, and integrate RESTful APIs and microservices to support business applications. Basic understanding of Artificial Intelligence (AI), Generative AI, and Large Language Models (LLMs), with exposure to AI-powered development tools such as GitHub Copilot or ChatGPT for code development, debugging, and productivity improvements. Participate in application modernization initiatives, including migrating legacy Java applications to newer versions of Java and Spring Boot. Develop reusable frontend components using React, JavaScript/TypeScript, HTML5, and CSS3. Work with MongoDB and other databases to implement data storage and retrieval solutions. Support integration between applications and third-party platforms using REST APIs and messaging services. Collaborate with senior engineers, architects, QA teams, and product owners to understand requirements and implement technical solutions. Write clean, maintainable, and efficient code following established development standards. Participate in code reviews, unit testing, debugging, and application performance improvements. Assist in troubleshooting application issues and supporting production environments. Work with CI/CD pipelines and version control tools to support automated build and deployment processes. Maintain technical documentation related to application development and integrations. Participate in Agile ceremonies, sprint planning, and development activities. Qualifications &amp; Experience: Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field. 2–4 years of hands-on experience in software development, preferably in full-stack or backend development. Strong programming knowledge of Java 8 or above , with exposure to Java 17 preferred. Hands-on experience developing applications using Spring Boot and RESTful APIs . Working experience with React.js, JavaScript, HTML5, and CSS3 . Basic understanding of Artificial Intelligence (AI), Generative AI, and Large Language Models (LLMs), Prompt Engineering with exposure to AI-powered development tools such as GitHub Copilot or ChatGPT for code development, debugging, and productivity improvements. Understanding of microservices architecture and backend integration concepts. Experience working with JSON and XML data formats. Working knowledge of MongoDB or other NoSQL databases . Familiarity with Git, GitHub/Bitbucket, Maven, and development IDEs such as IntelliJ or Eclipse. Basic understanding of cloud technologies – AWS / Azure / GCP, preferably Microsoft Azure. Exposure to CI/CD tools such as Jenkins. Good understanding of software development lifecycle (SDLC), Agile methodologies, and coding best practices. Strong analytical, debugging, and problem-solving skills. Good communication skills and ability to collaborate effectively within development teams. Willingness to learn new technologies and adapt to evolving technical requirements. Required Skills: 2–4 years of software development experience. Strong hands-on experience with Java and Spring Boot . Experience developing and consuming REST APIs and microservices . Working experience with React.js and JavaScript . Basic understanding of Artificial Intelligence (AI), Generative AI, and Large Language Models (LLMs) / Prompt Engineering. Understanding of MongoDB or similar databases. Exposure on any of the cloud platforms – AWS/Azure/GCP. Familiarity with Git and software development best practices. Good debugging, troubleshooting, and problem-solving capabilities. Good-to-Have Skills: Experience with Java 17 or Java 21. Exposure to Azure cloud services and AKS. Familiarity with Apache Camel and legacy application modernization. Understanding of event-driven architecture and Azure Service Bus. Experience with Jenkins and CI/CD automation. Exposure to Docker, Kubernetes, and containerized applications. Knowledge of TypeScript and frontend performance optimization. Show more Show less Seniority level Associate Employment type Full-time Industries Wholesale Referrals increase your chances of interviewing at Ferguson India by 2x See who you know",
+      "score": 43,
       "matchedSkills": [
         "React",
-        "Redux",
         "JavaScript",
         "TypeScript",
-        "Webpack",
         "HTML",
-        "Node",
-        "Express",
         "REST",
         "Docker",
+        "Kubernetes",
+        "GCP",
         "Jenkins",
         "CI/CD",
-        "Jest",
-        "Testing Library"
+        "SQL",
+        "MongoDB"
       ],
       "excluded": false
     },
     {
-      "title": "Position : Technical Lead Go Lang Developer with ( React/Next.js, PostgreSQL, NoSQL, Mobile Application Development and AWS/Azure, AI Tools.) Location : Remote Work India",
-      "company": "Synergy Technologies",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/position-technical-lead-go-lang-developer-with-react-next-js-postgresql-nosql-mobile-application-development-and-aws-azure-ai-tools-location-remote-work-india-at-synergy-technologies-4500811792",
-      "postedAt": "2026-12-10",
-      "jobId": "4500811792",
-      "description": "",
-      "score": 46,
-      "matchedSkills": [
-        "React",
-        "Next.js",
-        "SQL"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior React Native Developer",
-      "company": "Daivtech",
+      "title": "MODULE LEAD - React JS",
+      "company": "Happiest Minds Technologies",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-react-native-developer-at-daivtech-4499337164",
-      "postedAt": "2026-12-10",
-      "jobId": "4499337164",
-      "description": "Senior React Native Developer Daivtech Bengaluru, Karnataka, India 12 hours ago Over 200 applicants See who Daivtech has hired for this role Apply Save Join or sign in to save this job Join to save Senior React Native Developer at Daivtech Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Job Title: Senior React Native Developer Experience: 5+ Years Location: Bangalore Employment Type: Full-Time About the Role: We are seeking a highly experienced and passionate Senior React Native Developer to join our mobile development team. The ideal candidate will have at least 5 years of hands- on experience building and publishing robust mobile applications using React Native and Expo, with a deep understanding of mobile application architecture, performance optimization, and state management. Key Responsibilities: Develop and maintain high-quality mobile applications using React Native and Expo. Build scalable, performant apps for iOS and Android, including deep linking and push notification integrations. Manage complex app states using Redux (Thunk &amp; Saga), Zustand, and React Query. Integrate real-time features using Socket.IO (e.g., chat and notifications). Work closely with design and product teams to implement complex UIs with pixel-perfect precision. Handle App Store (iOS) and Google Play (Android) publishing and update processes. Collaborate with backend teams to consume REST and GraphQL APIs. Optimize app performance for speed, responsiveness, and memory usage. Write clean, maintainable, and well-tested code using TypeScript. Participate in code reviews, architectural discussions, and team mentoring. Debug, troubleshoot, and fix bugs or performance bottlenecks. Must-Have Skills: 5+ years of professional experience in mobile app development using React Native. Strong knowledge of Expo SDK, custom dev clients, and OTA updates. Experience with Redux, Thunk, Saga, and Zustand for state management.• Strong understanding of React Query for data fetching and caching. Deep understanding of Deep Linking, navigation patterns (React Navigation), and app lifecycle. Proficient with Socket.IO for real-time communication (e.g., chat apps). Experience in publishing and maintaining apps on Apple App Store and Google Play Store. Strong understanding of mobile UI/UX standards and best practices. Familiarity with TypeScript in a React Native context. Version control using Git. Nice-to-Have Skills: Experience with mobile security best practices (e.g., jailbroken/rooted detection, secure storage). Familiarity with tools like Firebase, Sentry, and Fastlane. Experience with push notification services (e.g., Expo Notifications, FCM, APNs). Knowledge of native iOS/Android modules and how to bridge them in React Native. Understanding of both New Architecture and Old Architecture. Understanding of accessibility and performance profiling on mobile. Soft Skills: Strong problem-solving and debugging skills. Excellent communication and collaboration abilities. Ability to work independently and lead technical initiatives. A passion for writing clean, scalable, and maintainable code. Education: Bachelor’s or Master’s degree in Computer Science, Engineering, or a related field (or equivalent experience). Job Type: Full-time Work Location: In person Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Daivtech by 2x See who you know",
-      "score": 42,
+      "url": "https://in.linkedin.com/jobs/view/module-lead-react-js-at-happiest-minds-technologies-4501503729",
+      "postedAt": "2026-12-11",
+      "jobId": "4501503729",
+      "description": "MODULE LEAD - React JS Happiest Minds Technologies Bengaluru, Karnataka, India 1 hour ago Be among the first 25 applicants See who Happiest Minds Technologies has hired for this role Apply Join or sign in to find your next job Join to apply for the MODULE LEAD - React JS role at Happiest Minds Technologies Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save MODULE LEAD - React JS at Happiest Minds Technologies Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . React JS and Flutter Developer Location: CUSTOMER-Bengaluru-Bengaluru Years of Experience: 5-8 Years Job Summary: We are seeking a skilled React JS and Flutter Developer with 5-7 years of experience to join our dynamic team in Bengaluru. The ideal candidate will have a strong background in developing user-friendly applications using React JS and Flutter, with a proven track record of delivering high-quality software solutions. This role requires a proactive individual who can work collaboratively in a fast-paced environment and is passionate about technology and innovation. Responsibilities Design, develop, and maintain web applications using React JS and mobile applications using Flutter. Collaborate with cross-functional teams to define, design, and ship new features. Ensure the performance, quality, and responsiveness of applications. Identify and correct bottlenecks and fix bugs. Participate in code reviews and maintain code quality standards. Stay updated with the latest industry trends and technologies to ensure best practices are followed. Provide technical guidance and mentorship to junior developers. Mandatory Skills Proven experience with React JS (deal breaker skill). Strong knowledge of Flutter for mobile application development. Experience with RESTful APIs and integration with back-end services. Proficiency in JavaScript, HTML, and CSS. Familiarity with version control systems such as Git. Preferred Skills Experience with state management libraries (e.g., Redux, MobX). Knowledge of mobile app deployment processes on iOS and Android platforms. Understanding of Agile methodologies and software development life cycle (SDLC). Experience with testing frameworks and tools. Familiarity with cloud services (e.g., AWS, Azure). Qualifications Bachelor's degree in Computer Science, Information Technology, or a related field. 5-8 years of professional experience in software development. Strong problem-solving skills and ability to work independently. Excellent communication and teamwork skills. If you are a motivated developer with a passion for creating exceptional user experiences, we encourage you to apply and join our innovative team! React JS Show more Show less Seniority level Not Applicable Employment type Full-time Industries Information Technology &amp; Services Referrals increase your chances of interviewing at Happiest Minds Technologies by 2x See who you know",
+      "score": 39,
       "matchedSkills": [
         "React",
         "Redux",
-        "TypeScript",
-        "Saga",
-        "REST",
-        "GraphQL"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Full-Stack Tech Lead – AI Best Practices - Remote",
-      "company": "McFadyen Digital",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-tech-lead-%E2%80%93-ai-best-practices-remote-at-mcfadyen-digital-4499612990",
-      "postedAt": "2026-12-09",
-      "jobId": "4499612990",
-      "description": "Full-Stack Tech Lead – AI Best Practices - Remote McFadyen Digital Bengaluru, Karnataka, India 19 hours ago 104 applicants See who McFadyen Digital has hired for this role Apply Join or sign in to find your next job Join to apply for the Full-Stack Tech Lead – AI Best Practices - Remote role at McFadyen Digital Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Full-Stack Tech Lead – AI Best Practices - Remote at McFadyen Digital Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . About AI Best Practices (AIBP) AI Best Practices (ai-best-practices.com) is a knowledge platform and toolset that helps enterprises benchmark and improve how they apply AI across their value chains. It pairs a content-rich Wiki — covering use cases, AI tools, ROI frameworks, and industry categorization — with Librarian, an AI-driven backend that curates, scores, and surfaces that content. The platform serves C-suite and VP-level decision-makers evaluating AI maturity, tooling, and vendor fit across industries. AIBP is a product line built and operated by McFadyen Digital. This role owns the full-stack engineering of the AIBP web application portfolio (Wiki, Librarian, and the surrounding product surface) end-to-end — including how work is planned, ticketed, sequenced, and released. Job Description Do you want to own architecture, delivery, and release for a fast-moving AI-native product line — not just write code for one? Can you turn a rough roadmap into a sequence of self-contained, agent-ready Linear tickets without anyone needing to ask a follow-up question? Have you made Claude Code and Claude.ai your daily driver for coding, planning, and ticket-writing, and built your own skills, hooks, or MCP integrations on top of them? Can you judge in seconds when AI-generated code needs a second look — especially around auth, access control, or anything destructive? Do you thrive in fast, ambiguous, unscoped delivery rather than traditional phased client work? If you answered yes, then we want to talk to you! We need a full-stack tech lead to own fast-moving AI-native products end-to-end — and to be the person who turns roadmap into shipped software through well-run Linear tickets, realistic timelines, and clean releases. We build with AI as a first-class part of the workflow: Claude (Claude Code and Claude.ai) is our daily driver for coding, ticket drafting, planning, and status reporting, alongside agentic coding tools, custom skills/hooks/MCP servers, and spec-driven plan/execute/verify loops. You'll work the same way — full-time, hands-on daily, owning architecture, planning, and delivery, and mentoring/reviewing other engineers. Responsibilities Top 5 responsibilities Own architecture and technical direction across the AIBP web application portfolio — data model, auth/access control, API design, and deployment. Ship full-stack features end-to-end — UI, backend logic, schema/migrations, and cloud deploy. Plan and run the team's work in Linear as the single source of truth — break initiatives into tickets, sequence them against timelines, and keep status, priority, and dependencies accurate at all times. Build and own delivery timelines and project plans, setting realistic estimates for a fast pace and flagging delays and blockers early with a clear cause and recovery plan. Own the release process end-to-end — decide what ships, verify migration/deploy readiness, write release notes, and hold the rollback plan. Additional Responsibilities Write and review tickets so they're self-contained and agent-ready — clear scope, acceptance criteria, and file/test pointers — whether executed by a person or an agentic coding tool. Use Claude (Claude Code and Claude.ai) as the default way of writing code, drafting/refining tickets, planning work, and producing status reports. Review PRs, mentor other engineers, and set technical and ticket-quality standards. Judge when AI output needs verification — especially auth, access control, and destructive data operations. Keep tests (unit/integration/E2E) and CI/CD gating healthy as things move fast. Report status concisely to stakeholders — what shipped, what's at risk, and what's needed to unblock it. Linear &amp; ticket quality: keep Linear accurate as the single source of truth (not a wiki or chat thread); maintain ticket hygiene — status, labels, priority, linked dependencies, sub-issue structure — continuously, not just before a status meeting. Timeline &amp; project planning: keep milestones, dependencies, and sequencing visibly current as scope shifts; surface risk and slippage the moment they're known, with a cause and recovery plan attached. Release ownership: gate every release through CI/CD and required checks, confirm migration safety, and ensure release notes and a rollback plan exist for every release; run post-release monitoring and any hotfix path. Qualifications Top 5 qualifications 8–12 years of software engineering experience, including 3+ years in a lead/ownership capacity. Strong TypeScript/React expertise with a modern full-stack framework such as Next.js (deep App Router experience a plus). 2+ years of daily, hands-on use of agentic coding tools, with Claude (Claude Code and/or Claude.ai) as a true daily driver — not occasional autocomplete. Relational database design and ORM experience (Prisma, Drizzle, TypeORM, or similar), with sound judgment on migration safety and cascade behavior. Fluency with Linear (or an equivalent issue tracker) as a planning and delivery tool, not just a task list. Additional Qualifications REST API design experience: auth boundaries, rate limiting, CSRF protection. Solid experience on at least one major cloud/edge platform (AWS, Azure, GCP, or Cloudflare) and the judgment to apply it elsewhere. CI/CD literacy: gating, required checks, migration safety. Session-based auth, RBAC, JWT experience; awareness of CSRF/XSS/injection and secure-by-design habits. Testing across the pyramid: mocked unit, real-DB integration, browser E2E (Playwright or equivalent). Release management: versioning, changelogs, rollback strategy, deployment gating. Has built/customized skills, hooks, subagents, or MCP integrations — extends the tooling, doesn't just consume it. Comfortable with spec-driven plan execute verify workflows, including using Claude to draft and refine Linear tickets themselves. Uses AI for UI/UX generation and can carry it to production quality. Thrives in fast, ambiguous, unscoped delivery — not traditional estimated client work. Nice to Have Experience running Linear as the source of truth across multiple concurrent workstreams or teams. CMS-style platforms (admin + public rendering split). SEO/AEO/GEO awareness (structured data, sitemaps, AI-crawler design). Experience running a smaller companion service alongside a larger app. Direct Cloudflare Workers/D1/R2 or Next.js App Router experience. Public/OSS contributions in agentic-tooling ecosystems. What We Can Offer You A career with thought leaders who literally wrote the book on Marketplace Best Practices. A career in the fast-paced world of retail eCommerce, digital marketplaces, and platform businesses. A career with first movers who are deploying new business models and strategies worldwide. A career in a flat management structure without a rigid hierarchy and bureaucracy. A career in a culture that rewards creativity and innovation, risk-taking and teamwork. Company Description McFadyen Digital is the leading advisor and implementer of eCommerce Marketplace solutions. During 15 years of implementing marketplaces, we've built dozens of platforms that cumulatively generate billions of dollars of gross merchandise value (GMV). We're honored to have supported 10% of the Fortune 500 with their digital marketplace initiatives. Over 250 global brands like ABB, AB InBev, ACCO, Albertsons, American Red Cross, American Eagle Outfitters, US Army, US Agriculture Dept, (and many more) have entrusted their digital transformations to McFadyen. We operate global offices across the US, Brazil, and India. McFadyen Digital has been a trusted employer for 35 years and believes that people are the most important part of our company. We're proud of our Great Place to Work certification. Learn more about us at our website: www.mcfadyen.com Additional Information Our Core Values: Caring, Adaptable, Proactive, Empowering Clients Keywords: Claude Code, Claude.ai, MCP, agentic coding, TypeScript, React, Next.js, App Router, Prisma, Drizzle, TypeORM, Linear, Playwright, CI/CD, RBAC, JWT, Cloudflare, AWS, Azure, GCP, release management McFadyen's goal is to ensure that our clients are able to maximize the return on their technology investment by providing better service to their clients, partners and internal teams. At McFadyen we truly believe our employees are our most valuable asset. Across our locations in the US, Brazil, and India, we offer a world class work culture that enables top notch delivery for some of the world's most influential companies. Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at McFadyen Digital by 2x See who you know",
-      "score": 32,
-      "matchedSkills": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "REST",
-        "GCP",
-        "CI/CD"
-      ],
-      "excluded": false
-    },
-    {
-      "title": ".net fullstack developer",
-      "company": "NowWiN International",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/net-fullstack-developer-at-nowwin-international-4500689480",
-      "postedAt": "2026-12-10",
-      "jobId": "4500689480",
-      "description": ".net fullstack developer NowWiN International Bengaluru, Karnataka, India 8 hours ago 190 applicants See who NowWiN International has hired for this role Apply Save Join or sign in to save this job Join to save .net fullstack developer at NowWiN International Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Job Summary We are looking for Full Stack Developers with strong 3+years hands-on experience in .NET, React, and Angular. The ideal candidate should have expertise in backend development using .NET and frontend development using React and Angular to build, enhance, and maintain scalable, secure, and high-performance web applications. The candidate should be comfortable working across the full application stack, developing APIs, integrating frontend components, managing databases, and collaborating with cross-functional teams to deliver quality software solutions. Roles &amp; Responsibilities 1. Full Stack Application Development Design, develop, and maintain web applications using .NET Core / ASP.NET Core. Build interactive and responsive user interfaces using React and Angular. Develop reusable components and maintain existing application functionality across frontend and backend systems. 2. Backend Development Develop and maintain backend services using .NET Core, ASP.NET MVC, and Web API. Design, develop, and integrate RESTful APIs. Apply LINQ and Entity Framework for efficient data access and manipulation. Ensure application security, performance, scalability, and maintainability. 3. Frontend Development Develop dynamic and responsive web interfaces using React and Angular. Use JavaScript, TypeScript, HTML5, and CSS3 to build user-friendly applications. Integrate frontend components with backend APIs and services. Implement frontend routing, form validation, reusable components, and state management. 4. Database Management Work with SQL Server or other relational databases. Write and optimize SQL queries, stored procedures, and database operations. Use LINQ and Entity Framework for database interaction and performance optimization. Required Skills Primary Skills .NET Core / ASP.NET Core React.js Angular ASP.NET MVC / Web API SQL Server Secondary Skills JavaScript TypeScript HTML5 and CSS3 LINQ Entity Framework (EF6 or later versions) RESTful APIs MVC Architecture Microservices Concepts Git / Version Control Unit Testing and Debugging Application Performance Optimization Agile / Scrum Methodology Required Skills &amp; Qualifications Hands-on experience as a Full Stack Developer or in a similar software development role. Strong experience in .NET Core / ASP.NET Core, MVC, and Web API. Hands-on experience with both React and Angular. Strong knowledge of JavaScript, TypeScript, HTML5, and CSS3. Experience developing and consuming RESTful APIs. Good knowledge of LINQ and Entity Framework. Experience with SQL Server or other relational databases. Familiarity with Git and version control systems. Understanding of MVC architecture, software design principles, and microservices concepts. Experience with unit testing, debugging, and application performance optimization. Familiarity with Agile/Scrum development methodologies. Strong analytical, problem-solving, and communication skills. Show more Show less Seniority level Entry level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at NowWiN International by 2x See who you know",
-      "score": 25,
-      "matchedSkills": [
-        "React",
         "JavaScript",
-        "TypeScript",
         "HTML",
-        "REST",
-        "SQL"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "LEAD ENGINEER - ReactJS",
-      "company": "Happiest Minds Technologies",
-      "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-engineer-reactjs-at-happiest-minds-technologies-4498753294",
-      "postedAt": "2026-12-10",
-      "jobId": "4498753294",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Software Engineer (C#, .NET Core, React JS, Azure, Retail Domain)",
-      "company": "Diebold Nixdorf",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-c%23-net-core-react-js-azure-retail-domain-at-diebold-nixdorf-4498722944",
-      "postedAt": "2026-12-10",
-      "jobId": "4498722944",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Full Stack Developer (React & Web API) - VOIS",
-      "company": "VOIS",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-react-web-api-vois-at-vois-4498769065",
-      "postedAt": "2026-12-10",
-      "jobId": "4498769065",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "JR-235714 React Developer Middle",
-      "company": "Customertimes",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/jr-235714-react-developer-middle-at-customertimes-4499711540",
-      "postedAt": "2026-12-10",
-      "jobId": "4499711540",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Full-Stack UI/UX Engineer (Next.js)",
-      "company": "ARM TECHNOLOGIEZ L.L.C",
-      "location": "Bengaluru East, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-ui-ux-engineer-next-js-at-arm-technologiez-l-l-c-4500613683",
-      "postedAt": "2026-12-10",
-      "jobId": "4500613683",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "Next.js"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "SPFx Developer with ReactJs",
-      "company": "Altraize",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/spfx-developer-with-reactjs-at-altraize-4500693289",
-      "postedAt": "2026-12-10",
-      "jobId": "4500693289",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Contract position - AEM React",
-      "company": "People Prime Worldwide",
-      "location": "Greater Hyderabad Area",
-      "url": "https://in.linkedin.com/jobs/view/contract-position-aem-react-at-people-prime-worldwide-4500865971",
-      "postedAt": "2026-12-10",
-      "jobId": "4500865971",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Lead Developer - React",
-      "company": "TransUnion",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-developer-react-at-transunion-4475451264",
-      "postedAt": "2026-12-10",
-      "jobId": "4475451264",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Frontend Lead (React + React Native)",
-      "company": "IndependenceOS",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/frontend-lead-react-%2B-react-native-at-independenceos-4498364927",
-      "postedAt": "2026-12-10",
-      "jobId": "4498364927",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Mobile Developer Intern – React Native",
-      "company": "Ethereal Labs",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/mobile-developer-intern-%E2%80%93-react-native-at-ethereal-labs-4498742580",
-      "postedAt": "2026-12-10",
-      "jobId": "4498742580",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "React Native Developer - NRI Mobile Banking Apps",
-      "company": "ZingMind Technologies",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/react-native-developer-nri-mobile-banking-apps-at-zingmind-technologies-4500606448",
-      "postedAt": "2026-12-10",
-      "jobId": "4500606448",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Software Engineering Tech Lead",
-      "company": "Philips",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineering-tech-lead-at-philips-4491875476",
-      "postedAt": "2026-12-10",
-      "jobId": "4491875476",
-      "description": "Software Engineering Tech Lead Philips Bengaluru, Karnataka, India 8 hours ago Over 200 applicants See who Philips has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineering Tech Lead role at Philips Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Engineering Tech Lead at Philips Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Job Title Software Engineering Tech Lead Job Description Your role: Work with and mentor a full stack development team to design, develop, and maintain high-quality applications using .NET, Angular, and React. Build responsive and user-friendly front-end interfaces using Angular and React. Develop robust and scalable back-end systems using .NET . Create and manage APIs for seamless integration between front-end and back-end components. Design and implement database schemas using relational databases like SQL Server. Write optimized SQL queries for efficient data retrieval and manipulation. Build cloud native systems using the AWS or Azure platform. You Are Part Of The Innovation Team is a dynamic group of skilled professionals that that will work with senior architects on forward-thinking solutions and advancements in the product portfolio. With a passion for staying ahead of the technological curve, members of this team implement new technologies into the existing products in order to enhance efficiency, productivity, and user experience. They will thrive on creativity and problem-solving, experimenting with emerging technologies like artificial intelligence, machine learning, and IoT. The team will work closely with the product teams to integrate the innovation into the products. You're The Right Fit If Minimum 5-14 years of experience in software development. Hands on software development technical expertise, preferably in .Net programming language. Strong working experience in front-end interfaces using Angular and React. Working knowledge of the AWS cloud platform Good communication skills. An engineering graduate (BE/B.Tech/ME/M.Tech) How We Work Together We believe that we are better together than apart. For our office-based teams, this means working in-person at least 3 days per week. Onsite roles require full-time presence in the company’s facilities. Field roles are most effectively done outside of the company’s main facilities, generally at the customers’ or suppliers’ locations. About Philips Are you ready to do the work of your life to help the lives of others? Learn more about our business, discover our rich and exciting history and learn more about our purpose. If you’re interested in this role and have many, but not all, of the experiences needed, we encourage you to apply. You may still be the right candidate for this or other opportunities at Philips. Learn more about our culture of impact with care. #connectedcare Show more Show less Seniority level Not Applicable Employment type Full-time Industries Hospitals and Health Care Referrals increase your chances of interviewing at Philips by 2x See who you know",
-      "score": 16,
-      "matchedSkills": [
-        "React",
-        "REST",
-        "SQL"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Lead Software Enineer",
-      "company": "Beckman Coulter Diagnostics",
-      "location": "Bengaluru East, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-software-enineer-at-beckman-coulter-diagnostics-4482203363",
-      "postedAt": "2026-12-10",
-      "jobId": "4482203363",
-      "description": "Lead Software Enineer Beckman Coulter Diagnostics Bengaluru East, Karnataka, India 2 hours ago 140 applicants See who Beckman Coulter Diagnostics has hired for this role Apply Join or sign in to find your next job Join to apply for the Lead Software Enineer role at Beckman Coulter Diagnostics Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Lead Software Enineer at Beckman Coulter Diagnostics Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Bring more to life. Are you ready to accelerate your potential and make a real difference within life sciences, diagnostics and biotechnology? At Beckman Coulter Diagnostics, one of Danaher’s 15+ operating companies, our work saves lives—and we’re all united by a shared commitment to innovate for tangible impact. You’ll thrive in a culture of belonging where you and your unique viewpoint matter. And by harnessing Danaher’s system of continuous improvement, you help turn ideas into impact – innovating at the speed of life. As a global leader in clinical diagnostics, Beckman Coulter Diagnostics has challenged convention to elevate the diagnostic laboratory’s role in improving patient health for more than 90 years. Our diagnostic solutions are used in routine and complex clinical testing, and are used in hospitals, reference and research laboratories, and physician offices around the world. Every hour around the world, more than one million tests are run on Beckman Coulter Diagnostics systems, impacting 1.2 billion patients and more than three million clinicians per year. From uncovering the next clinical breakthrough, to rapid and reliable sample analysis, to more rigorous decision making—we are enabling clinicians to deliver the best possible care to their patients with improved efficiency, clinical confidence, adaptive collaboration, and accelerated intelligence. Learn about the Danaher Business System which makes everything possible. The Lead Software Engineer for Beckman Coulter Diagnostics is responsible to Architect, Design, Code, Debug and Implement software features, enhancements working collaboratively with team. He or She will develop quick prototypes to demonstrate the design concepts and product ideas to team and management. Furthermore, the candidate will work independently as well as with SME’s This position reports to the Senior Software Engineering manager of Digital solution – Cloud platform and is part of the Digital Solutions R&amp;D group located in Bengaluru and will be an on-site role. In This Role, You Will Have The Opportunity To Understand the overall requirements of the product/platform and specifically for the assigned feature/module. Design and Develop code as per the software requirements and generate Unit Test cases, Investigate software / system problems and fix defects and track it to closure Collaborate with cross-functional teams (locally &amp; globally) to ensure product releases meet quality, performance, scalability, reliability and schedule goals. The Essential Requirements Of The Job Include Bachelor’s/Master’s degree in Computer Science, Computer Engineering, or a related field with 10+ years proven experience in Java/J2EE/.Net Programming. At least 5 years of experience in front-end web development using modern frameworks such as AngularJS or React on Azure Cloud and working with Gen AI based product development Hands on experience on Java Script, Rest API, Microservice Architecture, DevOps, Continuous Integration, delivery and deployment, version Control (e.g., git). It would be a plus if you also possess previous experience in: Experience in medical device design &amp; development in Agile environment is a plus. Understanding of software development processes for a regulated environment (FDA/ISO13485) and experience in medical device verification is a plus Beckman Coulter Diagnostics, a Danaher operating company, offers a broad array of comprehensive, competitive benefit programs that add value to our lives. Whether it’s a health care program or paid time off, our programs contribute to life beyond the job. Check out our benefits at Danaher Benefits Info. At Beckman Coulter Diagnostics we believe in designing a better, more sustainable workforce. We recognize the benefits of flexible, remote working arrangements for eligible roles and are committed to providing enriching careers, no matter the work arrangement. This position is eligible for a remote work arrangement in which you can work remotely from your home. Additional information about this remote work arrangement will be provided by your interview team. Explore the flexibility and challenge that working for Beckman Coulter Diagnostics can provide. Join our winning team today. Together, we’ll accelerate the real-life impact of tomorrow’s science and technology. We partner with customers across the globe to help them solve their most complex challenges, architecting solutions that bring the power of science to life. For more information, visit www.danaher.com. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Medical Equipment Manufacturing Referrals increase your chances of interviewing at Beckman Coulter Diagnostics by 2x See who you know",
-      "score": 13,
-      "matchedSkills": [
-        "React",
         "REST"
       ],
       "excluded": false
     },
     {
-      "title": "Sr. Software Engineer B3",
-      "company": "Cognizant",
+      "title": "Senior Full-Stack .NET Developer ( .Net Core, React, SQL, AI)",
+      "company": "CGI",
       "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/sr-software-engineer-b3-at-cognizant-4499699961",
-      "postedAt": "2026-12-10",
-      "jobId": "4499699961",
-      "description": "Sr. Software Engineer B3 Cognizant Hyderabad, Telangana, India 1 hour ago Be among the first 25 applicants See who Cognizant has hired for this role Apply Join or sign in to find your next job Join to apply for the Sr. Software Engineer B3 role at Cognizant Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Sr. Software Engineer B3 at Cognizant Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Job Summary This hybrid role for a Sr Software Engineer B3 focuses on designing and building high quality mobile applications using Swift Package Manager React Native React Js Kotlin Java for mobile devices and modern dependency injection patterns. The engineer will craft scalable mobile app architecture collaborate with cross functional teams and ensure robust delivery for digital products in cards and payments. Responsibilities Design develop and maintain robust mobile applications using Swift Package Manager Kotlin Java for mobile devices React Native and React Js to deliver secure and scalable digital experiences for customers Implement clean architecture and modular mobile app design to ensure maintainability testability and long term resilience of complex applications Create reusable components and libraries for mobile platforms using Compose React Native and Ionic Capacitor to accelerate development and improve consistency across products Apply dependency injection patterns across mobile codebases to improve separation of concerns enhance test coverage and simplify future enhancements Collaborate with product design and backend engineering peers in a hybrid work model to refine requirements and translate them into high quality technical solutions Optimize mobile app performance by profiling critical paths tuning rendering pipelines and improving startup times to provide responsive user experiences Integrate mobile applications with secure backend services and payment gateways while adhering to organizational standards for data protection and regulatory compliance Conduct thorough code reviews unit testing and integration testing to maintain code quality reduce defects and support reliable day to day releases Troubleshoot production issues by analyzing logs metrics and user feedback to identify root causes and deliver timely corrective actions Document technical designs architectural decisions and best practices to support knowledge sharing and consistent implementation across multiple mobile projects Coordinate with quality engineering partners to define test strategies automate critical user journeys and ensure mobile app reliability on diverse devices and operating systems Contribute to continuous improvement by evaluating new tools frameworks and patterns in mobile development and sharing recommendations with the wider engineering community Participate in solutioning for cards and payments initiatives by applying domain awareness to design secure and intuitive customer journeys across mobile channels Qualifications Demonstrate strong hands on experience in Swift Package Manager Kotlin Java for mobile devices React Native and React Js with a proven track record of delivering complex mobile applications Exhibit practical knowledge of dependency injection Compose and Ionic Capacitor with an ability to explain design choices and tradeoffs in simple terms Show depth in mobile app design and architecture including modularization navigation patterns state management and offline capabilities Apply sound understanding of secure coding practices in mobile environments especially when working with payment data and sensitive customer information Bring familiarity with cards and payments domain concepts such as transaction flows authentication and risk controls as a desirable advantage Work effectively in a hybrid model by communicating proactively managing time independently and collaborating across locations without frequent travel Utilize strong problem solving and analytical skills to address ambiguous requirements propose feasible options and drive them to completion Certifications Required Any one of Google Associate Android Developer Apple Certified iOS Developer or Meta React Native certification is preferred Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting and Business Consulting and Services Referrals increase your chances of interviewing at Cognizant by 2x See who you know",
-      "score": 10,
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-net-developer-net-core-react-sql-ai-at-cgi-4501387439",
+      "postedAt": "2026-12-11",
+      "jobId": "4501387439",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Technologist Frontend React-Q3 FY 26",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-technologist-frontend-react-q3-fy-26-at-infosys-4475951569",
+      "postedAt": "2026-12-11",
+      "jobId": "4475951569",
+      "description": "",
+      "score": 20,
       "matchedSkills": [
         "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Frontend Engineer (React.js, Hybrid Mobile)",
+      "company": "Fluke Corporation",
+      "location": "Bengaluru East, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-frontend-engineer-react-js-hybrid-mobile-at-fluke-corporation-4500889732",
+      "postedAt": "2026-12-10",
+      "jobId": "4500889732",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior React Native Developer",
+      "company": "Real Jobs Consulting Services",
+      "location": "Greater Bengaluru Area",
+      "url": "https://in.linkedin.com/jobs/view/senior-react-native-developer-at-real-jobs-consulting-services-4500113069",
+      "postedAt": "2026-12-11",
+      "jobId": "4500113069",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "ReactJS Development – Lead Programmer Analyst (Exp: 5+ Yrs to 7 Yrs)",
+      "company": "Bilvantis Technologies",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/reactjs-development-%E2%80%93-lead-programmer-analyst-exp-5%2B-yrs-to-7-yrs-at-bilvantis-technologies-4500154090",
+      "postedAt": "2026-12-11",
+      "jobId": "4500154090",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Mobile Developer - React Native",
+      "company": "TechGrove by Banyan Software",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/mobile-developer-react-native-at-techgrove-by-banyan-software-4500126059",
+      "postedAt": "2026-12-11",
+      "jobId": "4500126059",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Enterprise Resource Planning Specialist",
+      "company": "NTT DATA North America",
+      "location": "Bangalore Urban, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/enterprise-resource-planning-specialist-at-ntt-data-north-america-4483025352",
+      "postedAt": "2026-12-11",
+      "jobId": "4483025352",
+      "description": "Enterprise Resource Planning Specialist NTT DATA North America Bangalore Urban, Karnataka, India 8 hours ago 63 applicants See who NTT DATA North America has hired for this role Apply Join or sign in to find your next job Join to apply for the Enterprise Resource Planning Specialist role at NTT DATA North America Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Enterprise Resource Planning Specialist at NTT DATA North America Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . India T&amp;M Special Bonus: Role – SharePoint Developer Responsibilities - Design and develop custom SharePoint Online solutions using SPFx (React framework), including web parts, extensions, UI customizations, and integration components.2. Customize and enhance the SharePoint Online User Profile experience, including profile pages, directory views, and personalized dashboards. Build and integrate Power Apps (Canvas &amp; Model-driven) to extend SharePoint forms, data entry, workflows, and process automation. Develop and manage Power Automate flows to automate document lifecycle, approvals, notifications, and data integration. Work with SharePoint Search to configure search schema, custom refiners, result sources, adaptive cards, and search-driven pages. Implement robust Records Management capabilities in SharePoint Online, including retention labels, retention schedules, disposition review, and compliance policies. Support and optimize migration of eSafe records into SharePoint Online document libraries and records repositories. Implement best practices for SharePoint governance, permissions, auditing, and site hierarchy. Troubleshoot and resolve issues related to SharePoint, SPFx, Power Platform, and Microsoft 365 services. Requirement - Good hands-on experience with SharePoint Online (Modern Experience). Proven experience developing SPFx solutions using - React, TypeScript, PnP JS, Fluent UI (Office UI Fabric) Experience building SharePoint-integrated solutions using Power Apps and Power Automate. Deep understanding of SharePoint Search, Managed Properties, Refiners, Schema configuration. Experience with SharePoint Records Management (Retention labels, policies, file plans, metadata design). Experience working with SharePoint Site Columns, Content Types, Term Store (Managed Metadata). Knowledge of Microsoft Graph API, SharePoint REST API, and PnP libraries. Good understanding of Entra ID permissions, SharePoint app permissions, and App-Only authentication. Experience in document management systems, large-scale libraries, and metadata-driven information architecture. Ability to work with cross-functional teams and translate business requirements into technical designs. Good problem-solving and troubleshooting skills. Nice to Have Experience with PowerShell / PnP PowerShell for automation. Experience with SharePoint Framework extensions (command sets, field customizers). Experience with security and compliance in Microsoft 365. Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at NTT DATA North America by 2x See who you know",
+      "score": 16,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "REST"
       ],
       "excluded": false
     }
