@@ -1,105 +1,63 @@
 {
-  "generatedAt": "2026-12-14T20:01:26.579Z",
-  "totalScraped": 354,
-  "totalMatched": 21,
+  "generatedAt": "2026-12-15T23:46:31.350Z",
+  "totalScraped": 394,
+  "totalMatched": 13,
   "jobs": [
     {
-      "title": "Senior Full Stack .NET Developer, AVP",
-      "company": "NatWest Group",
-      "location": "Gurugram, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-net-developer-avp-at-natwest-group-4491594985",
-      "postedAt": "2026-12-14",
-      "jobId": "4491594985",
-      "description": "Senior Full Stack .NET Developer, AVP NatWest Group Gurugram, Haryana, India 2 hours ago 173 applicants See who NatWest Group has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Full Stack .NET Developer, AVP role at NatWest Group Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Join us as a Software Engineer This is an opportunity for a driven Software Engineer to take on an exciting new career challenge Day-to-day, you'll build a wide network of stakeholders of varying levels of seniority It’s a chance to hone your existing technical skills and advance your career We're offering this role at associate vice president What you'll do In your new role, you’ll engineer and maintain innovative, customer centric, high performance, secure and robust solutions. You’ll be working within a feature team and using your extensive experience to engineer software, scripts and tools that are often complex, as well as liaising with other engineers, architects and business analysts across the platform. You’ll Also Be Producing complex and critical software rapidly and of high quality which adds value to the business Working in permanent teams who are responsible for the full life cycle, from initial development, through enhancement and maintenance to replacement or decommissioning Collaborating to optimise our software engineering capability Designing, producing, testing and implementing our working code Working across the life cycle, from requirements analysis and design, through coding to testing, deployment and operations The skills you'll need You’ll need a background in software engineering, software design, architecture, and an understanding of how your area of expertise supports our customers. You’ll Also Need Eight to twelve years of experience in software engineering with strong object-oriented design, SOLID and clean code principles, practical design patterns, Clean or Hexagonal Architecture, DDD, microservices, micro-frontends, strangler-fig decomposition, resilience patterns, and OWASP Top 10 secure coding Strong back-end expertise in C# and .NET 8+ including ASP.NET Core Web API, contract-first OpenAPI REST design, Dapper, Entity Framework, OAuth 2.0, OIDC, JWT, SQL, Oracle PL/SQL, query tuning, Liquibase migrations, and stored procedure refactoring Strong front-end expertise in React 18+ and TypeScript, including Redux Toolkit, redux-saga, Module Federation, React Hook Form, Zod, front-end performance optimization, and WCAG 2.2 AA accessibility Proven experience with unit, integration, and test-driven development using xUnit or NUnit, Moq, Vitest or Jest, React Testing Library, GitLab CI/CD, code review, containerised deployment, dependency management, and SAST vulnerability remediation Hands-on experience with AI-driven development using Kiro or GitHub Copilot, spec-driven delivery from Jira stories, steering files, skills and hooks, MCP integrations with Jira, GitLab and Confluence, AI-assisted testing and code review, and secure validation of AI-generated output Desirable experience with Angular, AWS, HashiCorp Vault, PingFederate, PostgreSQL, Snowflake, event-driven architecture, and financial services or treasury domain knowledge Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at NatWest Group by 2x See who you know",
-      "score": 44,
-      "matchedSkills": [
-        "React",
-        "Redux",
-        "TypeScript",
-        "Module Federation",
-        "Saga",
-        "REST",
-        "CI/CD",
-        "SQL",
-        "Jest",
-        "Testing Library"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Full Stack Developer(.NET, React, Redux)",
-      "company": "UST",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-net-react-redux-at-ust-4500954697",
-      "postedAt": "2026-12-14",
-      "jobId": "4500954697",
-      "description": "",
-      "score": 40,
-      "matchedSkills": [
-        "React",
-        "Redux"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Sr. Full Stack Developer",
-      "company": "Mphasis",
-      "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/sr-full-stack-developer-at-mphasis-4460117434",
-      "postedAt": "2026-12-14",
-      "jobId": "4460117434",
-      "description": "Sr. Full Stack Developer Mphasis Noida, Uttar Pradesh, India 9 hours ago Over 200 applicants See who Mphasis has hired for this role Apply Join or sign in to find your next job Join to apply for the Sr. Full Stack Developer role at Mphasis Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . What You Need To Have Minimum 6+ years professional experience building applications. Strong proficiency in React (TypeScript preferred). Familiarity with Vue or Angular acceptable. Strong server-side experience with Node.js (NestJS or Express). TypeScript experience strongly preferred. Practical experience with MongoDB (or other document DBs) and data modeling. Familiarity with Python for scripting or ML integration. Solid understanding of RESTful APIs and web security best practices. Experience with containerization (Docker) and CI/CD pipelines. Familiarity with cloud deployments (AWS preferred/Azure) and basic infra-as-code (Terraform/CloudFormation) concepts. Familiarity with prompt engineering and integrating LLMs into applications. Copilot Application Developer to design, build, and deploy intelligent, AI-powered applications. The ideal candidate will bridge the gap between business needs and advanced AI by leveraging Microsoft Copilot Studio Hands-on problem solver with strong communication skills and ability to own features end-to-end. Good to have skills Production experience with Kubernetes, AWS services (S3, Lambdas, SQS, IAM), or equivalent cloud tooling. Experience with document ingestion pipelines and unstructured data storage (PDF/text ingestion, OCR, parsing). Experience building Retrieval-Augmented Generation (RAG) solutions and using vector databases (Pinecone, Milvus, Weaviate, FAISS). Experience deploying and monitoring LLM-based features: model selection, cost control, rate limiting, caching, observability. Familiarity with LLM frameworks/APIs (OpenAI, Anthropic, Llama-family) and embeddings workflows. Strong understanding of cloud-native architectures, observability (logs/metrics/tracing), reliability, and cost optimization. Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Mphasis by 2x See who you know",
-      "score": 34,
-      "matchedSkills": [
-        "React",
-        "TypeScript",
-        "Node",
-        "Express",
-        "REST",
-        "Docker",
-        "Kubernetes",
-        "CI/CD",
-        "MongoDB"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "IN-Senior Associate_Full Stack Developer_Advisory Corporate_Advisory_Bangalore",
-      "company": "PwC India",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/in-senior-associate-full-stack-developer-advisory-corporate-advisory-bangalore-at-pwc-india-4292873349",
-      "postedAt": "2026-12-14",
-      "jobId": "4292873349",
-      "description": "IN-Senior Associate_Full Stack Developer_Advisory Corporate_Advisory_Bangalore PwC India Bengaluru, Karnataka, India 6 hours ago Over 200 applicants See who PwC India has hired for this role Apply Join or sign in to find your next job Join to apply for the IN-Senior Associate_Full Stack Developer_Advisory Corporate_Advisory_Bangalore role at PwC India Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Line of Service Advisory Industry/Sector Not Applicable Specialism Data, Analytics &amp; AI Management Level Senior Associate Job Description &amp; Summary A career within Data and Analytics services will provide you with the opportunity to help organisations uncover enterprise insights and drive business results using smarter data analytics. We focus on a collection of organisational technology capabilities, including business intelligence, data management, and data assurance that help our clients drive innovation, growth, and change within their organisations in order to keep up with the changing nature of customers and technology. We make impactful decisions by mixing mind and machine to leverage data, understand and navigate risk, and help our clients gain a competitive edge. Creating business intelligence from data requires an understanding of the business, the data, and the technology used to store and analyse that data. Using our Rapid Business Intelligence Solutions, data visualisation and integrated reporting dashboards, we can deliver agile, highly interactive reporting and analytics that help our clients to more effectively run their business and understand what business questions can be answered and how to unlock the answers. *Why PWC At PwC, you will be part of a vibrant community of solvers that leads with trust and creates distinctive outcomes for our clients and communities. This purpose-led and values-driven work, powered by technology in an environment that drives innovation, will enable you to make a tangible impact in the real world. We reward your contributions, support your wellbeing, and offer inclusive benefits, flexibility programmes and mentorship that will help you thrive in work and life. Together, we grow, learn, care, collaborate, and create a future of infinite experiences for each other. Learn more about us . At PwC, we believe in providing equal employment opportunities, without any discrimination on the grounds of gender, ethnic background, age, disability, marital status, sexual orientation, pregnancy, gender identity or expression, religion or other beliefs, perceived differences and status protected by law. We strive to create an environment where each one of our people can bring their true selves and contribute to their personal growth and the firm’s growth. To enable this, we have zero tolerance for any discrimination and harassment based on the above considerations. \" Job Description &amp; Summary: A career within Data and Analytics services will provide you with the opportunity to help organisations uncover enterprise insights and drive business results using smarter data analytics. We focus on a collection of organisational technology capabilities, including business intelligence, data management, and data assurance that help our clients drive innovation, growth, and change within their organisations in order to keep up with the changing nature of customers and technology. We make impactful decisions by mixing mind and machine to leverage data, understand and navigate risk, and help our clients gain a competitive edge. Responsibilities: Key Responsibilities: · Develop and maintain web applications using Angular, and React. · Collaborate with cross-functional teams to define, design, and ship new features. · Participate in code reviews to maintain high-quality code. · Troubleshoot and resolve software defects and issues. · Ensure the performance, quality, and responsiveness of applications. · Stay updated with the latest industry trends and technologies to ensure our solutions remain cutting-edge. Qualifications: · Bachelor's or master's degree in computer science, Engineering, or a related field. · 4-6 years of professional experience in software development. · Proficiency in .React and Nodeprogramming. · Strong experience with front-end technologies, specifically Angular and React. · Familiarity with RESTful APIs and web services. · Solid understanding of version control systems, such as Git. · Excellent problem-solving skills and attention to detail. · Strong communication and teamwork skills. Preferred Skills: · Experience with cloud platforms such as Azure. · Experience in Agile/Scrum development environments. · Proficient in SQL and Stored procedures Mandatory skill sets: .Net, SQL, C# Preferred skill sets: .Net, SQL, C# Years of experience required: 4 - 8 Education qualification: B.Tech / M.Tech / MBA / MCA Creating business intelligence from data requires an understanding of the business, the data, and the technology used to store and analyse that data. Using our Rapid Business Intelligence Solutions, data visualisation and integrated reporting dashboards, we can deliver agile, highly interactive reporting and analytics that help our clients to more effectively run their business and understand what business questions can be answered and how to unlock the answers. Responsibilities:  Expertise with at least one Object Oriented JavaScript Framework (React, Angular, Ember, Dojo, Node etc.)  Good to have hands-on experience in Python development  Proficiency with Object Oriented Programming, multi-threading, data serialization and REST API to connect applications to back-end services.  Proficiency in Docker, Kubernetes (k8s), Jenkins, and GitHub Actions is essential for this role.  Proven cloud development experience AWS.  Understanding of IT life cycle methodology &amp; processes.  Experience in understanding and Leading Enterprise Platform /Solutions  Experience working with Microservices/Service Oriented Architecture Frameworks  Good Understanding on Middleware technologies Possess expertise in at least one unit testing framework Mandatory skill sets: React, Node Preferred skill sets: React, Node Years of experience required: 8 - 14 Education qualification: B.Tech / M.Tech / MBA / MCA Education (if blank, degree and/or field of study not specified) Degrees/Field of Study required: Master of Business Administration, Master of Engineering, Bachelor of Engineering Degrees/Field of Study preferred: Certifications (if blank, certifications not specified) Required Skills Python (Programming Language), React.js Optional Skills Accepting Feedback, Accepting Feedback, Active Listening, Analytical Reasoning, Analytical Thinking, Application Software, Business Data Analytics, Business Management, Business Technology, Business Transformation, Communication, Creativity, Documentation Development, Embracing Change, Emotional Regulation, Empathy, Implementation Research, Implementation Support, Implementing Technology, Inclusion, Intellectual Curiosity, Learning Agility, Optimism, Performance Assessment, Performance Management Software {+ 16 more} Desired Languages (If blank, desired languages not specified) Travel Requirements Not Specified Available for Work Visa Sponsorship? No Government Clearance Required? No Job Posting End Date Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Business Consulting and Services Referrals increase your chances of interviewing at PwC India by 2x See who you know",
-      "score": 34,
+      "title": "Consultant - Tech Consulting - National - CNS - TC - Digital Engineering - New Delhi",
+      "company": "EY",
+      "location": "Delhi, India",
+      "url": "https://in.linkedin.com/jobs/view/consultant-tech-consulting-national-cns-tc-digital-engineering-new-delhi-at-ey-4500754045",
+      "postedAt": "2026-12-15",
+      "jobId": "4500754045",
+      "description": "Consultant - Tech Consulting - National - CNS - TC - Digital Engineering - New Delhi EY Delhi, India 6 hours ago Be among the first 25 applicants See who EY has hired for this role Apply Join or sign in to find your next job Join to apply for the Consultant - Tech Consulting - National - CNS - TC - Digital Engineering - New Delhi role at EY Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Consultant - Tech Consulting - National - CNS - TC - Digital Engineering - New Delhi at EY Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Requisition Id: 1758509 As a global leader in assurance, tax, transaction and advisory services, we hire and develop the most passionate people in their field to help build a better working world. This starts with a culture that believes in giving you the training, opportunities and creative freedom. At EY, we don't just focus on who you are now, but who you can become. We believe that it’s your career and ‘It’s yours to build’ which means potential here is limitless and we'll provide you with motivating and fulfilling experiences throughout your career to help you on the path to becoming your best professional self. The opportunity : Consultant-National-Tech Consulting-CNS - TC - Digital Engineering - New Delhi National : National comprises of sector agnostic teams working across industries for a well rounded experience. CNS - TC - Digital Engineering : EY Consulting is building a better working world by transforming businesses through the power of people, technology and innovation. Our client-centric approach focuses on driving long-term value for our clients by solving their most strategic problems. EY Consulting is made up of three sub-service lines: Business Consulting (including Performance Improvement and Risk Consulting), Technology Consulting and People Advisory Services. In Tech Consulting, we are transforming businesses through the power of people, technology and innovation. It places humans@center, leverages technology@speed and enables innovation@scale. Your Key Responsibilities Technical Excellence Full Stack Developer Experience: 3–5 years Role: Full Stack Developer Employment Type: Full-time Role Overview We are looking for a hands-on Full Stack Developer with 3–5 years of experience in designing, developing, and maintaining scalable web applications. The candidate should be comfortable working across front-end, back-end, APIs, databases, and cloud environments and should have a strong understanding of software engineering best practices. Key Responsibilities Design, develop, test, and maintain end-to-end web applications. Develop responsive and reusable front-end components using React.js / Angular and TypeScript/JavaScript. Build scalable backend services and REST APIs using Node.js / Java / .NET / Python, depending on the project technology stack. Design and work with relational and NoSQL databases such as PostgreSQL, MySQL, SQL Server, or MongoDB. Integrate applications with internal and external systems through REST APIs and JSON-based interfaces. Implement authentication and authorization mechanisms such as OAuth 2.0, JWT, and role-based access control (RBAC). Write clean, modular, maintainable, and unit-testable code. Participate in code reviews, debugging, performance optimization, and production issue resolution. Work with Git, CI/CD pipelines, Docker, and cloud environments such as Azure/AWS. Collaborate with architects, UX/UI designers, business analysts, QA engineers, and other developers in an Agile/Scrum delivery model. Support application security, logging, monitoring, and production readiness. Required Skills Area Expected Skills Front End React.js or Angular, TypeScript, JavaScript, HTML5, CSS3 Back End Node.js / Java Spring Boot / .NET Core / Python API REST APIs, JSON, API integration Database PostgreSQL / MySQL / SQL Server; MongoDB exposure preferred Security OAuth 2.0, JWT, RBAC, secure coding fundamentals Development Git, debugging, unit testing, code reviews DevOps CI/CD, Docker; Kubernetes exposure is an advantage Cloud Azure or AWS Architecture Understanding of microservices, layered architecture, and API-driven applications Ways of Working Agile/Scrum, Jira, collaborative development Candidate Profile 3–5 years of hands-on software development experience. At least 2–3 years of practical experience developing full-stack web applications. Strong proficiency in at least one modern front-end framework and one backend technology. Good understanding of data structures, OOP, design patterns, API design, and database concepts. Ability to independently develop a feature from UI ? API ? database ? deployment. Strong troubleshooting and problem-solving skills. Good written and verbal communication skills. Experience working in enterprise-scale applications or cloud-based solutions is preferred. Good to Have Experience with microservices and event-driven architectures. Knowledge of Redis, Kafka, or message queues. Exposure to Kubernetes and containerized deployments. Experience with Azure DevOps / GitHub Actions / Jenkins. Understanding of tools such as SonarQube, Application Insights, or similar observability platforms. Exposure to GenAI/AI-enabled application integration is an added advantage. Education Bachelor's degree in Computer Science, Information Technology, Engineering, or a related discipline. Skills And Attributes To qualify for the role you must have Qualification Bachelor of Technology in Computer Science Experience Full Stack Development (4+ years) Data Engineering (4+ years) Data Analysis (2+ years) What We Look For People with the ability to work in a collaborative manner to provide services across multiple client departments while following the commercial and legal requirements. You will need a practical approach to solving issues and complex problems with the ability to deliver insightful and practical solutions. We look for people who are agile, curious, mindful, and able to sustain positive energy, while being adaptable and creative in their approach. What We Offer Fuelled by the brilliance of our people, EY has emerged as the strongest brand and the most attractive employer in our field, with market-leading growth over competitors. Our people work side-by-side with market-leading entrepreneurs, game-changers, disruptors, and visionaries. As an organization, we are investing more time, technology, and money than ever before in skills and learning for our people. At EY, you will have a personalized Career Journey and also the chance to tap into the resources of our career frameworks to better know about your roles, skills, and opportunities. EY is equally committed to being an inclusive employer, and we strive to achieve the right balance for our people—enabling us to deliver excellent client service while allowing our people to build their careers as well as focus on their wellbeing. If you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible. Join us in shaping the future with confidence. Apply Now Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Professional Services Referrals increase your chances of interviewing at EY by 2x See who you know",
+      "score": 46,
       "matchedSkills": [
         "React",
         "JavaScript",
+        "TypeScript",
+        "HTML",
         "Node",
-        "Express",
         "REST",
         "Docker",
         "Kubernetes",
         "Jenkins",
-        "SQL"
+        "CI/CD",
+        "SQL",
+        "MongoDB",
+        "SonarQube"
       ],
       "excluded": false
     },
     {
-      "title": "Senior Software Engineer",
-      "company": "Umanist NA",
+      "title": "Frontend Developer - React & Next.js",
+      "company": "Unbordered",
       "location": "Gurugram, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-umanist-na-4501206895",
-      "postedAt": "2026-12-14",
-      "jobId": "4501206895",
-      "description": "Senior Software Engineer Umanist NA Gurugram, Haryana, India 7 hours ago 108 applicants See who Umanist NA has hired for this role Apply Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Senior Software Engineer (Backend, Java) Only from Product based companies or SaaS Based companies candidates will be considered for the interview process. NO SERVICE BASED BACKGROUND. Only immediate joiners will be considered; no long notice period or who are not serving notice candidates Office location: Gurgaon Friday onsite drive for F2F in GGN About The Role We are looking for an experienced Senior Software Engineer to design, build, and scale backend services that power high-traffic, mission-critical applications. You will own features end to end, contribute to architectural decisions, and help raise engineering standards across the team. Key Responsibilities Design, develop, and maintain scalable, secure, and high-performance backend services using Java and Spring Boot. Build and optimize RESTful APIs and microservices that integrate with internal and external systems. Lead technical design discussions and translate business requirements into robust technical solutions. Implement event-driven architectures using messaging systems such as Kafka, RabbitMQ, or ActiveMQ. Own the monitoring, logging, and tracing of your services, and drive observability best practices. Diagnose and resolve production issues, perform root cause analysis, and tune performance. Conduct code reviews, uphold coding standards, and mentor junior engineers. Improve build, test, and deployment pipelines in collaboration with DevOps and QA teams. Work closely with product managers, frontend engineers, and other stakeholders to deliver quality releases. Required Qualifications 5-8 years of professional experience in backend development using Java (8/11/17 or higher). Strong foundation in object-oriented programming, design patterns, data structures, and algorithms. Deep expertise in Spring Boot, RESTful API design, and JPA/Hibernate, including query optimization and API security. Strong experience with relational databases such as MySQL (schema design, indexing, query tuning). Advanced understanding of multithreading, concurrency, and asynchronous programming. Hands-on experience with monitoring, logging, and tracing tools such as Grafana, Loki, Prometheus, Pinpoint, or similar. Solid experience with Docker, Kubernetes, and microservices architecture, including resilience patterns and deployment strategies. Working knowledge of messaging systems such as Kafka, RabbitMQ, or ActiveMQ. Proficiency with Git, Maven/Gradle, and CI/CD pipelines. Strong debugging, problem-solving, and performance tuning skills. Excellent communication skills and a collaborative mindset. Good to Have Experience with NoSQL databases such as MongoDB, Redis, or Cassandra. Exposure to cloud platforms (AWS, GCP, or Azure). Experience with reactive programming or high-throughput, low-latency systems. Prior experience mentoring engineers or leading small teams. What We Offer Opportunity to work on challenging, large-scale systems. A collaborative, learning-focused engineering culture. Ownership, growth, and career progression opportunities. Competitive Compensation And Benefits. Skills: data structures,git,gcp,java,ci/cd,hibernate,mysql,azure,microservices,redis,spring boot,mongodb,docker,kafka,kubernetes,communication,rest apis,aws Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Business Consulting and Services Referrals increase your chances of interviewing at Umanist NA by 2x See who you know",
-      "score": 31,
+      "url": "https://in.linkedin.com/jobs/view/frontend-developer-react-next-js-at-unbordered-4501476664",
+      "postedAt": "2026-12-15",
+      "jobId": "4501476664",
+      "description": "",
+      "score": 40,
       "matchedSkills": [
         "React",
+        "Next.js"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "Jacobs",
+      "location": "Gurgaon, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-at-jacobs-4502640588",
+      "postedAt": "2026-12-15",
+      "jobId": "4502640588",
+      "description": "Full Stack Developer Jacobs Gurgaon, Haryana, India 11 hours ago 176 applicants See who Jacobs has hired for this role Apply Join or sign in to find your next job Join to apply for the Full Stack Developer role at Jacobs Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Full Stack Developer at Jacobs Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . At Jacobs, we're challenging today to reinvent tomorrow by solving the world's most critical problems for thriving cities, resilient environments, mission-critical outcomes, operational advancement, scientific discovery and cutting-edge manufacturing, turning abstract ideas into realities that transform the world for good. Your impact As a Full Stack Developer , you will build cloud‑based applications used daily by global delivery teams across infrastructure, transport, water, utilities, and more. You will play a key role in shaping reusable digital platforms, modern cloud services, and intuitive user experiences. Build and maintain full‑stack web applications in a .NET‑centered environment. Develop REST services integrating data systems and engineering platforms. Build responsive frontends using Blazor, JavaScript, and TypeScript. Deploy and operate applications on Azure using GitHub Actions or Azure DevOps. Work with Product Owners to translate user needs into technical solutions. Write clean, maintainable code with strong documentation. Contribute to shared libraries and reusable components across teams. Here's what you'll need Strong experience with C#/.NET Experience building full‑stack web applications Experience with Blazor or modern JS frameworks Hands‑on Azure deployment experience CI/CD experience Strong REST API design knowledge Experience working in Agile product teams Hands‑on Azure experience (App Services, Storage, Key Vault, Functions) Experience with relational databases (SQL Server/PostgreSQL) Knowledge of CI/CD (GitHub Actions / Azure DevOps) Understanding of API security and secure coding practices Ability to debug integrations and work with monitoring/logging tools Nice to Have Experience with React or Vue Comfort collaborating with UX designers Familiarity with telemetry/usage analytics Contribution to reusable component libraries Experience with NoSQL data stores (MongoDB/Redis) Exposure to engineering tool integrations Please note that we are open to hiring candidates who are looking for remote job opportunities. At Jacobs we value people. Having the right balance of belonging, career and lifestyle enables us to consistently deliver and exceed clients’ expectations. Working alongside industry leaders, you will have the opportunity to develop your career working on key projects in an environment which encourages collaboration, knowledge sharing and innovation. To support your professional growth, Jacobs flexible working arrangements, extended leave options and a host of social, health and wellbeing events and initiatives will underpin our commitment to you. At Jacobs it’s all about what you do, not where you are, which counts! We value collaboration and believe that in-person interactions are crucial for both our culture and client delivery. We empower employees with our hybrid working policy, allowing them to split their work week between Jacobs offices/projects and remote locations enabling them to deliver their best work. Your application experience is important to us, and we’re keen to adapt to make every interaction even better. If you require further support or reasonable adjustments with regards to the recruitment process (for example, you require the application form in a different format), please contact the team via Careers Support. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, or disability. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Business Consulting and Services Referrals increase your chances of interviewing at Jacobs by 2x See who you know",
+      "score": 28,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "TypeScript",
         "REST",
-        "Docker",
-        "Kubernetes",
-        "GCP",
         "CI/CD",
         "SQL",
         "MongoDB"
@@ -107,33 +65,12 @@
       "excluded": false
     },
     {
-      "title": "Senior Software Engineer",
-      "company": "Umanist NA",
-      "location": "Ghaziabad, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-umanist-na-4501216406",
-      "postedAt": "2026-12-14",
-      "jobId": "4501216406",
-      "description": "Senior Software Engineer Umanist NA Ghaziabad, Uttar Pradesh, India 7 hours ago 39 applicants See who Umanist NA has hired for this role Apply Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Senior Software Engineer (Backend, Java) Only from Product based companies or SaaS Based companies candidates will be considered for the interview process. NO SERVICE BASED BACKGROUND. Only immediate joiners will be considered; no long notice period or who are not serving notice candidates Office location: Gurgaon Friday onsite drive for F2F in GGN About The Role We are looking for an experienced Senior Software Engineer to design, build, and scale backend services that power high-traffic, mission-critical applications. You will own features end to end, contribute to architectural decisions, and help raise engineering standards across the team. Key Responsibilities Design, develop, and maintain scalable, secure, and high-performance backend services using Java and Spring Boot. Build and optimize RESTful APIs and microservices that integrate with internal and external systems. Lead technical design discussions and translate business requirements into robust technical solutions. Implement event-driven architectures using messaging systems such as Kafka, RabbitMQ, or ActiveMQ. Own the monitoring, logging, and tracing of your services, and drive observability best practices. Diagnose and resolve production issues, perform root cause analysis, and tune performance. Conduct code reviews, uphold coding standards, and mentor junior engineers. Improve build, test, and deployment pipelines in collaboration with DevOps and QA teams. Work closely with product managers, frontend engineers, and other stakeholders to deliver quality releases. Required Qualifications 5-8 years of professional experience in backend development using Java (8/11/17 or higher). Strong foundation in object-oriented programming, design patterns, data structures, and algorithms. Deep expertise in Spring Boot, RESTful API design, and JPA/Hibernate, including query optimization and API security. Strong experience with relational databases such as MySQL (schema design, indexing, query tuning). Advanced understanding of multithreading, concurrency, and asynchronous programming. Hands-on experience with monitoring, logging, and tracing tools such as Grafana, Loki, Prometheus, Pinpoint, or similar. Solid experience with Docker, Kubernetes, and microservices architecture, including resilience patterns and deployment strategies. Working knowledge of messaging systems such as Kafka, RabbitMQ, or ActiveMQ. Proficiency with Git, Maven/Gradle, and CI/CD pipelines. Strong debugging, problem-solving, and performance tuning skills. Excellent communication skills and a collaborative mindset. Good to Have Experience with NoSQL databases such as MongoDB, Redis, or Cassandra. Exposure to cloud platforms (AWS, GCP, or Azure). Experience with reactive programming or high-throughput, low-latency systems. Prior experience mentoring engineers or leading small teams. What We Offer Opportunity to work on challenging, large-scale systems. A collaborative, learning-focused engineering culture. Ownership, growth, and career progression opportunities. Competitive Compensation And Benefits. Skills: data structures,git,gcp,java,ci/cd,hibernate,mysql,azure,microservices,redis,spring boot,mongodb,docker,kafka,kubernetes,communication,rest apis,aws Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Business Consulting and Services Referrals increase your chances of interviewing at Umanist NA by 2x See who you know",
-      "score": 31,
-      "matchedSkills": [
-        "React",
-        "REST",
-        "Docker",
-        "Kubernetes",
-        "GCP",
-        "CI/CD",
-        "SQL",
-        "MongoDB"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Full Stack Engineer (React + Node)",
-      "company": "Fractal",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-react-%2B-node-at-fractal-4450349266",
-      "postedAt": "2026-12-14",
-      "jobId": "4450349266",
+      "title": "Full Stack Engineer (React + Node)",
+      "company": "Recro",
+      "location": "Greater Bengaluru Area",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-react-%2B-node-at-recro-4501429416",
+      "postedAt": "2026-12-15",
+      "jobId": "4501429416",
       "description": "",
       "score": 26,
       "matchedSkills": [
@@ -146,10 +83,10 @@
       "title": "Software Engineer (Full Stack)",
       "company": "Flexiple",
       "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-full-stack-at-flexiple-4502204036",
-      "postedAt": "2026-12-14",
-      "jobId": "4502204036",
-      "description": "Software Engineer (Full Stack) Flexiple Noida, Uttar Pradesh, India 3 hours ago 88 applicants See who Flexiple has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer (Full Stack) role at Flexiple Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Direct message the job poster from Flexiple Suvansh Bansal Suvansh Bansal Hiring for Zero1 by Zerodha — via Flexiple, the recruiting partner on this role. About Company Zero1 by Zerodha is a new-age finance media brand, a joint venture between Zerodha and LearnApp, that makes money simple through storytelling across its own channels, the Zero1 Network, Zero1 Fest and community meetups, reaching millions of viewers every month. The team is based in Noida. Job Roles &amp; Responsibilities Build and ship end-to-end features across frontend and backend for Zero1's web products and internal tools Design APIs, data models and integrations that support content, community and event experiences Own features from spec to production: implementation, testing, deployment and monitoring Work directly with founders, content and design teams to turn ideas into shipped product quickly Improve performance, reliability and developer workflows as the engineering function grows Ideal Candidate Profile 2-4 years of hands-on software engineering experience at a product company Strong fundamentals in one modern frontend stack (e.g. React, Next.js, Angular, Vue) and one backend stack (e.g. Node.js, Python, Java, Go) Shipped full-stack features to real users, with clear ownership of outcomes Comfortable in a small, fast-moving team where you wear multiple hats Startup experience (angel/seed through late-stage funded) is a strong plus Based in or willing to work from Noida (Delhi NCR) Originally posted on: 28 Sept 2026 Show more Show less Seniority level Associate Employment type Full-time Industries Staffing and Recruiting Referrals increase your chances of interviewing at Flexiple by 2x See who you know",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-full-stack-at-flexiple-4502699846",
+      "postedAt": "2026-12-15",
+      "jobId": "4502699846",
+      "description": "Software Engineer (Full Stack) Flexiple Noida, Uttar Pradesh, India 6 hours ago 90 applicants See who Flexiple has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer (Full Stack) role at Flexiple Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Engineer (Full Stack) at Flexiple Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Direct message the job poster from Flexiple Suvansh Bansal Suvansh Bansal Hiring for Zero1 by Zerodha — via Flexiple, the recruiting partner on this role. About Company Zero1 by Zerodha is a new-age finance media brand, a joint venture between Zerodha and LearnApp, that makes money simple through storytelling across its own channels, the Zero1 Network, Zero1 Fest and community meetups, reaching millions of viewers every month. The team is based in Noida. Job Roles &amp; Responsibilities Build and ship end-to-end features across frontend and backend for Zero1's web products and internal tools Design APIs, data models and integrations that support content, community and event experiences Own features from spec to production: implementation, testing, deployment and monitoring Work directly with founders, content and design teams to turn ideas into shipped product quickly Improve performance, reliability and developer workflows as the engineering function grows Ideal Candidate Profile 2-4 years of hands-on software engineering experience at a product company Strong fundamentals in one modern frontend stack (e.g. React, Next.js, Angular, Vue) and one backend stack (e.g. Node.js, Python, Java, Go) Shipped full-stack features to real users, with clear ownership of outcomes Comfortable in a small, fast-moving team where you wear multiple hats Startup experience (angel/seed through late-stage funded) is a strong plus Based in or willing to work from Noida (Delhi NCR) Originally posted on: 28 Sept 2026 Show more Show less Seniority level Associate Employment type Full-time Industries Staffing and Recruiting Referrals increase your chances of interviewing at Flexiple by 2x See who you know",
       "score": 23,
       "matchedSkills": [
         "React",
@@ -159,30 +96,12 @@
       "excluded": false
     },
     {
-      "title": "Application Developer-Google Cloud FullStack",
-      "company": "IBM",
-      "location": "Gurgaon, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/application-developer-google-cloud-fullstack-at-ibm-4492394700",
-      "postedAt": "2026-12-14",
-      "jobId": "4492394700",
-      "description": "Application Developer-Google Cloud FullStack IBM Gurgaon, Haryana, India 4 hours ago 46 applicants See who IBM has hired for this role Apply Join or sign in to find your next job Join to apply for the Application Developer-Google Cloud FullStack role at IBM Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. Your Role And Responsibilities As an Application Developer: Google Cloud FullStack, you will design and develop cloud-native solutions using microservices-based modular designs and API-driven microservices. You will work in an Agile environment, focusing on continuous release and improvement cycles, and collaborate with cross-functional teams to deliver scalable and resilient applications. Your Primary Responsibilities Will Include Develop Rich UI Applications: Design and develop rich UI applications based on Single Page Applications (SPA) or microfrontends using frameworks such as ReactJS or Angular. Develop Scalable Backend Microservices: Develop scalable and resilient backend microservices based on 12-factor principles, bounded context of the business domain, and expose functionality via API and event interfaces using frameworks such as Springboot. Develop Data Models: Design and develop data models using modern SQL and No-SQL modeling techniques, and implement data storage solutions using databases such as DB2, PostgreSQL, or MongoDB. Implement Event-Driven Architectures: Develop event-driven applications using Kafka, Zookeeper, and other event-driven technologies, and implement cloud-native CI/CD pipelines for change release. Manage Cloud Services: Run and manage services on IBM Cloud, including PaaS, databases, event-driven services, observability, DevSecOps, storage, and networking. Preferred Education Master's Degree Required Technical And Professional Expertise Cloud-Native Solution Development: Experience with designing and developing cloud-native solutions using microservices-based modular designs and API-driven microservices, with a focus on continuous release and improvement cycles. Full Stack Development: Experience with developing rich UI applications based on Single Page Applications (SPA) or microfrontends using frameworks such as ReactJS or Angular, and developing scalable and resilient backend microservices using frameworks such as Springboot. Data Modeling and Storage: Experience with designing and developing data models using modern SQL and No-SQL modeling techniques, and implementing data storage solutions using databases such as DB2, PostgreSQL, or MongoDB. Event-Driven Architecture: Experience with developing event-driven applications using Kafka, Zookeeper, and other event-driven technologies, and implementing cloud-native CI/CD pipelines for change release. Cloud Service Management: Experience with running and managing services on IBM Cloud, including PaaS, databases, event-driven services, observability, DevSecOps, storage, and networking. Preferred Technical And Professional Experience Proficiency in Hyperscaler Cloud: Exposure to hyperscaler cloud services and frameworks, with ability to develop and deploy cloud-native applications. Knowledge of Test-Driven Development: Experience with test-driven development methodologies, with ability to write unit tests and integrate testing into CI/CD pipelines. Familiarity with IBM Cloud Services: Exposure to IBM Cloud services, including PaaS, databases, event-driven services, observability, DevSecOps, storage, and networking. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at IBM by 2x See who you know",
-      "score": 22,
-      "matchedSkills": [
-        "React",
-        "Microfrontend",
-        "CI/CD",
-        "SQL",
-        "MongoDB"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Software Engineer, Frontend (React)",
-      "company": "Plane",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-frontend-react-at-plane-4501978961",
-      "postedAt": "2026-12-14",
-      "jobId": "4501978961",
+      "title": "Senior Frontend Developer (React)",
+      "company": "FluteSpace",
+      "location": "New Delhi, Delhi, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-frontend-developer-react-at-flutespace-4501429426",
+      "postedAt": "2026-12-15",
+      "jobId": "4501429426",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -191,40 +110,12 @@
       "excluded": false
     },
     {
-      "title": "Frontend (React) Engineering Lead - AITDS",
-      "company": "Cognizant",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/frontend-react-engineering-lead-aitds-at-cognizant-4414469117",
-      "postedAt": "2026-12-14",
-      "jobId": "4414469117",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Tech Lead - React Job",
-      "company": "YASH Technologies",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/tech-lead-react-job-at-yash-technologies-4501252218",
-      "postedAt": "2026-12-14",
-      "jobId": "4501252218",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "React Native Developer - SDE 2",
-      "company": "Groww",
-      "location": "Bangalore Urban, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/react-native-developer-sde-2-at-groww-4501245565",
-      "postedAt": "2026-12-14",
-      "jobId": "4501245565",
+      "title": "Senior Software Engineer (ROR+React)",
+      "company": "BigStep Technologies",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-ror%2Breact-at-bigstep-technologies-4500399053",
+      "postedAt": "2026-12-15",
+      "jobId": "4500399053",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -236,9 +127,9 @@
       "title": "SDE I - Frontend (React + React Native)",
       "company": "Flexiple",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-%2B-react-native-at-flexiple-4501970297",
-      "postedAt": "2026-12-14",
-      "jobId": "4501970297",
+      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-%2B-react-native-at-flexiple-4502662386",
+      "postedAt": "2026-12-15",
+      "jobId": "4502662386",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -250,9 +141,9 @@
       "title": "SDE I - Frontend (React)",
       "company": "Flexiple",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-at-flexiple-4501957839",
-      "postedAt": "2026-12-14",
-      "jobId": "4501957839",
+      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-at-flexiple-4502666380",
+      "postedAt": "2026-12-15",
+      "jobId": "4502666380",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -261,68 +152,12 @@
       "excluded": false
     },
     {
-      "title": "React Native Developer",
-      "company": "HiroJet",
-      "location": "Greater Bengaluru Area",
-      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-hirojet-4500968566",
-      "postedAt": "2026-12-14",
-      "jobId": "4500968566",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "React Native Developer",
-      "company": "Real Jobs Consulting Services",
-      "location": "Greater Bengaluru Area",
-      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-real-jobs-consulting-services-4500940838",
-      "postedAt": "2026-12-14",
-      "jobId": "4500940838",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "React Native Developer",
-      "company": "Tech Mahindra",
-      "location": "Pune District, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-tech-mahindra-4499944198",
-      "postedAt": "2026-12-14",
-      "jobId": "4499944198",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Tech Lead - React Job",
-      "company": "YASH Technologies Middle East",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/tech-lead-react-job-at-yash-technologies-middle-east-4499978799",
-      "postedAt": "2026-12-14",
-      "jobId": "4499978799",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "TECHNICAL LEAD - ReactJS",
-      "company": "Happiest Minds Technologies",
+      "title": "Full Stack Software Developer, React + .NET",
+      "company": "Northern Trust",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/technical-lead-reactjs-at-happiest-minds-technologies-4499955361",
-      "postedAt": "2026-12-14",
-      "jobId": "4499955361",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-software-developer-react-%2B-net-at-northern-trust-4492686815",
+      "postedAt": "2026-12-15",
+      "jobId": "4492686815",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -331,19 +166,44 @@
       "excluded": false
     },
     {
-      "title": "Application Developer-Cloud FullStack",
-      "company": "IBM",
-      "location": "Gurgaon, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/application-developer-cloud-fullstack-at-ibm-4492397650",
-      "postedAt": "2026-12-14",
-      "jobId": "4492397650",
-      "description": "Application Developer-Cloud FullStack IBM Gurgaon, Haryana, India 3 hours ago 63 applicants See who IBM has hired for this role Apply Join or sign in to find your next job Join to apply for the Application Developer-Cloud FullStack role at IBM Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. Your Role And Responsibilities As an Application Developer: Cloud FullStack, you will develop and deploy cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components. You will utilize expertise in multiple layers of application development to deliver efficient and secure cloud-based solutions. Your Primary Responsibilities Will Include Design and Develop Applications: Develop and deploy cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components, and persisting data in NoSQL or RDBMS databases. Apply DevOps Methodologies: Utilize DevOps methodologies and tools to ensure efficient development, testing, and deployment of cloud-based applications. Collaborate on Cloud Environments: Work with senior level practitioners to design, build, and maintain cloud environments, focusing on uptime, access, control, and network security using automation and configuration management tools. Integrate Multiple Technologies: Integrate multiple technologies, including Angular, React, CSS3, HTML5, Java, JEE, Spring, Hibernate, Groovy, REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases, to deliver comprehensive cloud-based solutions. Preferred Education Master's Degree Required Technical And Professional Expertise Cloud Application Development: Exposure to developing and deploying cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components, and persisting data in NoSQL or RDBMS databases. Multi-Layered Application Development: Experience working with multiple layers of application development, including front-end technologies such as Angular, React, CSS3, and HTML5, and back-end technologies such as Java, JEE, Spring, Hibernate, and Groovy. DevOps Methodologies: Exposure to utilizing DevOps methodologies and tools to ensure efficient development, testing, and deployment of cloud-based applications. Cloud Environment Maintenance: Experience working with cloud environments, focusing on uptime, access, control, and network security using automation and configuration management tools. Technology Integration: Exposure to integrating multiple technologies, including REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases, to deliver comprehensive cloud-based solutions. Preferred Technical And Professional Experience Cloud Security Knowledge: Exposure to implementing cloud security measures, including network security and access control, to ensure the integrity of cloud-based applications. Advanced DevOps Tools: Experience working with advanced DevOps tools and methodologies to optimize the development, testing, and deployment of cloud-based applications. Multi-Cloud Environments: Exposure to designing, building, and maintaining multi-cloud environments, focusing on uptime, scalability, and automation. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at IBM by 2x See who you know",
-      "score": 19,
+      "title": "Full Stack Developer - WordPress / PHP / Next.js",
+      "company": "FLAME University",
+      "location": "Pune District, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-wordpress-php-next-js-at-flame-university-4502624738",
+      "postedAt": "2026-12-15",
+      "jobId": "4502624738",
+      "description": "",
+      "score": 20,
       "matchedSkills": [
-        "React",
-        "HTML",
-        "REST",
-        "SQL"
+        "Next.js"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Tech SandT-Full Stack-React and .Net-Manager-RT-GD02",
+      "company": "EY",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/tech-sandt-full-stack-react-and-net-manager-rt-gd02-at-ey-4484348316",
+      "postedAt": "2026-12-15",
+      "jobId": "4484348316",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Software Engineer with .Net, React, Azure and AI",
+      "company": "Optum India",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-with-net-react-azure-and-ai-at-optum-india-4501547857",
+      "postedAt": "2026-12-15",
+      "jobId": "4501547857",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
       ],
       "excluded": false
     }
