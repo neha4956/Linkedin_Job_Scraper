@@ -1,26 +1,20 @@
 {
-  "generatedAt": "2026-12-16T14:54:23.596Z",
-  "totalScraped": 376,
-  "totalMatched": 23,
+  "generatedAt": "2026-12-17T10:27:57.418Z",
+  "totalScraped": 408,
+  "totalMatched": 25,
   "jobs": [
     {
-      "title": "Full Stack Developer (.NET Core + React / Angular)",
-      "company": "Philodesign Technologies Inc",
-      "location": "Delhi, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-net-core-%2B-react-angular-at-philodesign-technologies-inc-4501156430",
-      "postedAt": "2026-12-16",
-      "jobId": "4501156430",
-      "description": "Full Stack Developer (.NET Core + React / Angular) Philodesign Technologies Inc Delhi, India 4 hours ago 156 applicants See who Philodesign Technologies Inc has hired for this role Apply Save Report this job Direct message the job poster from Philodesign Technologies Inc Nikkhil V. Nikkhil V. 🚀 We're Hiring | Full Stack Developer (.NET Core + React / Angular) 📍 Location: Delhi (Work From Office) 💼 Experience: 4–6 Years ⏳ Notice Period: Immediate Joiners Only 🏢 Work Mode: Onsite Job Description We are looking for an experienced Full Stack Developer with strong hands-on expertise in .NET Core / ASP.NET Core and React or Angular . The ideal candidate should have solid backend development skills, frontend development experience, and the ability to build scalable, secure, and high-performance web applications. Key Responsibilities Develop and maintain web applications using .NET Core / ASP.NET Core and C#. Build responsive and user-friendly interfaces using React or Angular. Design, develop, and integrate RESTful APIs and backend services. Work with SQL Server / PostgreSQL databases and Entity Framework Core. Write clean, reusable, scalable, and maintainable code. Participate in requirement analysis, solution design, and code reviews. Implement application security, authentication, and authorization. Perform debugging, unit testing, and performance optimization. Support application deployment and production issue resolution. Work with Git, CI/CD pipelines, and Agile development practices. Mandatory Technical Skills Strong hands-on experience with .NET Core / ASP.NET Core and C# . Frontend development experience with React or Angular . Good knowledge of JavaScript / TypeScript, HTML5, and CSS3. Experience in REST API development and integration. Hands-on experience with SQL Server or PostgreSQL. Working knowledge of Entity Framework Core and Git. Understanding of OOP, software design principles, and clean coding practices. Good to Have Azure / AWS cloud exposure. Microservices architecture. Docker and containerization. CI/CD pipelines and Azure DevOps / GitHub Actions. Redis, caching, and message queues. Unit testing frameworks. Experience with AI-assisted development tools. Preferred Candidate Profile Ability to independently understand requirements and deliver end-to-end features. Strong debugging and problem-solving skills. Ability to work across frontend and backend technologies. Good communication and collaboration skills. Comfortable working in an onsite development environment. 📩 Interested candidates can share their updated resumes Note: Immediate joiners who are comfortable working onsite in Delhi will be preferred. #Hiring #FullStackDeveloper #DotNetDeveloper #DotNetCore #ReactDeveloper #AngularDeveloper #CSharp #ASPNetCore #SoftwareDeveloper #ITJobs #DelhiJobs #ImmediateJoiners #WorkFromOffice Show more Show less Seniority level Director Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Philodesign Technologies Inc by 2x See who you know",
-      "score": 41,
+      "title": "Frontend Engineer (React & Next.js)",
+      "company": "AppsForBharat",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/frontend-engineer-react-next-js-at-appsforbharat-4503434929",
+      "postedAt": "2026-12-17",
+      "jobId": "4503434929",
+      "description": "",
+      "score": 40,
       "matchedSkills": [
         "React",
-        "JavaScript",
-        "TypeScript",
-        "HTML",
-        "REST",
-        "Docker",
-        "CI/CD",
-        "SQL"
+        "Next.js"
       ],
       "excluded": false
     },
@@ -31,15 +25,26 @@
       "url": "https://in.linkedin.com/jobs/view/node-react-senior-software-engineer-at-sopra-steria-4503063764",
       "postedAt": "2026-12-16",
       "jobId": "4503063764",
-      "description": "Node/React Senior Software Engineer Sopra Steria Noida, Uttar Pradesh, India 3 hours ago 146 applicants See who Sopra Steria has hired for this role Apply Join or sign in to find your next job Join to apply for the Node/React Senior Software Engineer role at Sopra Steria Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Company Description About Sopra Steria Sopra Steria, a major Tech player in Europe with 51,000 employees in nearly 30 countries, is recognised for its consulting, digital services and solutions. It helps its clients drive their digital transformation and obtain tangible and sustainable benefits. The Group provides end-to-end solutions to make large companies and organisations more competitive by combining in-depth knowledge of a wide range of business sectors and innovative technologies with a collaborative approach. Sopra Steria places people at the heart of everything it does and is committed to putting digital to work for its clients in order to build a positive future for all. In 2025, the Group generated revenues of €5.6 billion. Job Description The world is how we shape it. Key Skills &amp; Responsibilities: Strong hands-on experience in Node.js, Angular, React, and TypeScript. Good understanding of AWS services and cloud-based application development. Knowledge of relational databases (PostgreSQL/MySQL) and SQL queries. Experience in developing and integrating REST APIs. Ability to troubleshoot and resolve Jenkins/CI-CD pipeline and deployment issues independently. Good debugging, analytical, and problem-solving skills. Ability to interact and coordinate effectively with Product Owners and business stakeholders. Good understanding of Agile/Scrum and SAFe methodologies. Strong team collaboration, communication, and ownership skills. Looking for someone who can take ownership of development activities, resolve technical challenges, and contribute effectively to team goals. Total Experience Expected: 02-04 years Qualifications We are looking for a Full Stack Developer with hands-on experience in Node.js, Angular, React, and AWS to join team. Additional Information At our organization, we are committed to fighting against all forms of discrimination. We foster a work environment that is inclusive and respectful of all differences. All of our positions are open to people with disabilities. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development, IT Services and IT Consulting, and Business Consulting and Services Referrals increase your chances of interviewing at Sopra Steria by 2x See who you know",
-      "score": 38,
+      "description": "",
+      "score": 26,
       "matchedSkills": [
         "React",
-        "TypeScript",
-        "Node",
-        "REST",
-        "Jenkins",
-        "SQL"
+        "Node"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React/Nodejs Developer",
+      "company": "HTC Global Services",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/react-nodejs-developer-at-htc-global-services-4503293687",
+      "postedAt": "2026-12-17",
+      "jobId": "4503293687",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "Node"
       ],
       "excluded": false
     },
@@ -50,53 +55,11 @@
       "url": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-node-js-react-aws-tieto-tech-consulting-m-f-d-at-tieto-4503077098",
       "postedAt": "2026-12-16",
       "jobId": "4503077098",
-      "description": "Senior Full Stack Engineer (Node.js, React &amp; AWS) - Tieto Tech Consulting (m/f/d) Tieto Bengaluru, Karnataka, India 4 hours ago 30 applicants See who Tieto has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Full Stack Engineer (Node.js, React &amp; AWS) - Tieto Tech Consulting (m/f/d) role at Tieto Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Job Description Do you have a strong full stack development background, passion for problem-solving, and want to join one of the largest tech companies in the Nordics? Then this is the role for you! We are looking for a Senior Full Stack Engineer who wants to be part of Tieto Tech Consulting. Tieto Tech Consulting works as a true partner, solving clients’ toughest technology challenges and delivering reliable outcomes that drive measurable results. By merging data, cloud, AI and design with deep industry expertise, we create impactful yet intuitive digital solutions that empower people and move businesses forward. Our team focuses on developing scalable, reliable, and user-centric digital healthcare solutions using modern technologies. You will work closely with cross-functional and globally distributed teams, contributing across the full software development lifecycle, with a strong emphasis on code quality, automated testing, maintainability, and Agile delivery practices. When joining Tieto Tech Consulting as a Senior Full Stack Engineer You join a skilled team of software engineers, Product Owners, Business Analysts, designers, and QA engineers where you learn new things with your colleagues. Develop and enhance frontend functionality for modern healthcare-focused web applications using React and TypeScript. Build and maintain backend-for-frontend (BFF) services using Node.js and NestJS. Work with AWS using Infrastructure-as-Code (IaC), preferably AWS CDK. Collaborate with cross-functional teams to deliver high-quality features and solutions. Participate in feature refinement, technical discussions, sprint planning, and Agile ceremonies. Contribute to building scalable, maintainable, and well-tested solutions following engineering best practices. Write and maintain unit and automated tests to ensure product quality and reliability. Investigate and resolve application issues in collaboration with support and QA teams. Support continuous improvement initiatives across development processes, tooling, and team collaboration. Who We Are Looking For 8+ years of professional software development experience. Strong hands-on experience building modern web applications using React and TypeScript. Solid backend development experience with Node.js and NestJS. Experience with AWS using Infrastructure-as-Code (AWS CDK preferred; Pulumi or Terraform acceptable). Experience working on large-scale frontend projects and within distributed development teams. Strong understanding of modern frontend architecture and component-based development. Hands-on experience with automated testing frameworks such as Vitest, Jest, Cypress, or Playwright. Experience applying Test-Driven Development (TDD) and writing maintainable, well-tested code. Proficiency with Git and collaborative development workflows. Experience with styling solutions such as Tailwind CSS, Styled Components, or Emotion. Strong understanding of software engineering best practices, code quality, and maintainability. Strong communication and collaboration skills. You are fluent in English, both verbally and in writing. As a person, we believe you are a team player who takes action and demonstrates responsibility to organize your work and solve your tasks. With our agile end-to-end development process, you will continue to both learn from, and coach your colleagues, so communication is important for us. Technology is developing fast, so learning new innovative technologies is something you strive to do. We also believe you have Experience with UI component libraries such as Material UI. Familiarity with messaging and event-streaming platforms such as Kafka. Understanding of web accessibility standards and best practices. Exposure to CI/CD workflows and tools such as GitHub Actions. Experience collaborating with designers using tools like Figma. Familiarity with design systems and reusable component libraries. Experience working in healthcare, regulated, or enterprise environments. Familiarity with agentic coding practices and AI-assisted development tools. We offer We offer you professional growth, meaningful projects, open culture, and an outstanding work-life balance! We offer you an opportunity to create the future of a growing, fast-developing, and important sector. We believe that our organizational culture is an important part of enabling you to be successful. We provide a flexible hybrid work model as part of our culture and way of working. Finally, we also believe in curiosity and learning as a lifestyle where you need to unlearn and relearn every day as new possibilities emerge. Did we get you inspired? We look forward to your application!, Please attach your CV or LinkedIn-profile and we will reach out to you. Interviews will be held on a continuous basis, so we encourage you to apply today. Additional Information At Tieto, we believe in the power of diversity, equity, and inclusion. We encourage applicants of all backgrounds, genders (m/f/d), and walks of life to join our team, as we believe that this fosters an inspiring workplace and fuels innovation. Our commitment to openness, trust, and diversity is at the heart of our mission to create digital futures that benefit businesses, societies, and humanity. Diversity, equity and inclusion | Sustainability | Tieto Stay alert to recruitment scams: Tieto only communicates via @tieto.com email addresses. We never ask candidates to pay fees or share financial details during recruitment. If you receive a suspicious message claiming to be from Tieto, don't respond — verify it via our official careers site. For more information visit Important Advisory Regarding Recruitment Fraud | Tieto Blog Show more Show less Seniority level Not Applicable Employment type Full-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at Tieto by 2x See who you know",
-      "score": 38,
+      "description": "",
+      "score": 26,
       "matchedSkills": [
         "React",
-        "TypeScript",
-        "Tailwind",
-        "Node",
-        "CI/CD",
-        "Jest"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Frontend Developer (Vue.js)",
-      "company": "emagine",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/frontend-developer-vue-js-at-emagine-4502102957",
-      "postedAt": "2026-12-16",
-      "jobId": "4502102957",
-      "description": "Frontend Developer (Vue.js) emagine Bengaluru, Karnataka, India 4 hours ago 111 applicants See who emagine has hired for this role Apply Join or sign in to find your next job Join to apply for the Frontend Developer (Vue.js) role at emagine Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Role Summary You'll build fast, accessible and easy-to-use web interfaces, mainly in Vue.js . You'll also work in React where projects need it. You'll partner with designers, backend developers and product owners to turn ideas into features people enjoy using. Key Responsibilities Build and maintain responsive web applications using Vue.js. Develop and support features in React as a secondary stack. Turn designs and requirements into clean, reusable components. Integrate front-end screens with REST APIs and backend services. Manage application state and keep performance high. Write unit and component tests, and fix bugs quickly. Take part in code reviews and share good practice. Work with designers, QA and backend teams to deliver on time. Keep code and technical documentation clear and up to date. Mandatory Skills Strong hands-on experience in Vue.js (Vue 3 and Composition API preferred) Working experience in React (hooks and functional components) Solid JavaScript (ES6+), HTML5 and CSS3 State management with Vuex or Pinia (Vue) and Redux or Context API (React) Consuming REST APIs Version control with Git Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at emagine by 2x See who you know",
-      "score": 29,
-      "matchedSkills": [
-        "React",
-        "Redux",
-        "JavaScript",
-        "HTML",
-        "REST"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Staff Software Engineer - DEX",
-      "company": "TeamViewer",
-      "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-dex-at-teamviewer-4486840885",
-      "postedAt": "2026-12-16",
-      "jobId": "4486840885",
-      "description": "Staff Software Engineer - DEX TeamViewer Noida, Uttar Pradesh, India 2 hours ago 163 applicants See who TeamViewer has hired for this role Apply Join or sign in to find your next job Join to apply for the Staff Software Engineer - DEX role at TeamViewer Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job TeamViewer provides a leading Digital Workplace platform that connects people with technology—enabling, improving and automating digital processes to make work better. Our software solutions harness the power of AI and shape the future of digitalization. We believe that our diverse teams and strong company culture are key to the success of our products and technologies, that hundreds of millions of users around the world and around 645,000 customers across all industries rely on. With more than 1,900 employees worldwide, we celebrate the unique perspectives and talents that each individual brings to the table and foster a dynamic work environment where new ideas thrive. Are you ready to join our team and make an impact? Responsibilities The TeamViewer Digital Employee Experience (DEX) platform finds and resolves IT issues before they affect users. Over the past several years we have successfully built and released products which makes IT administrators' day-to-day life easier. Our vision is to become THE unified endpoint management solution for our customers. We are looking for a Staff Full‑Stack Software Engineer to play a key role in evolving and scaling our DEX platform, trusted by large enterprise customers. In this role, you will contribute across the backend and front‑end stack, building scalable cloud services in C#/.NET and delivering modern, accessible user interfaces using React and TypeScript. You Will Also Be Expected To Effectively Leverage AI‑assisted Development Tools (such As GitHub Copilot) To Increase Productivity, Code Quality, And Development Velocity, While Applying Strong Engineering Judgment And Maintaining High Standards. Your Primary Responsibilities Will Include: Backend &amp; Platform Ensure backend solutions are secure, stable, scalable, and efficient Build, enhance, and scale core platform capabilities in C#/.NET Define architecture, design, and develop new backend features and services Design and implement common APIs following architecture guidelines and best practices Design and build high‑availability, high‑quality database systems Optimize performance, reliability, and scalability using modern tooling and techniques Monitor core platform performance and proactively propose improvements Front End &amp; UI Develop responsive, accessible, and high‑performing user interfaces using React and TypeScript Collaborate closely with UX/UI designers to translate designs into production‑ready implementation Integrate front‑end applications with REST/GraphQL APIs, collaborating on API contract design Maintain front‑end quality through testing, reviews, and best practices Cross - Cutting &amp; Teams Work independently on solutions and be accountable for time and quality commitments Participate actively in sprint planning, technical design discussions, and continuous improvement initiatives Coach and mentor junior engineers across backend and front‑end disciplines Act as an advisor to product owners on technical feasibility and delivery estimates Communicate with customers to analyze and resolve product defects or support major implementations Stay up to date with developments across cloud, backend, front‑end, and AI‑assisted engineering Requirements 14+ years of professional software development experience Strong expertise in .NET (C#) and SQL, with a focus on backend/API development Commercial experience with modern UI frameworks, such as React, Angular and VueJs Solid knowledge of TypeScript and modern JavaScript (ES6+) Experience designing and consuming REST and/or GraphQL APIs Experience writing and maintaining automated tests (unit, integration, and/or UI) Strong understanding of Clean Code, SOLID principles, and design patterns Experience working on distributed, cloud‑based systems Excellent debugging skills and strong root‑cause analysis capabilities Understanding of secure coding principles and best practices Fluency in English Experience with cloud native technologies Experience delivering containerized solutions (Docker) TeamViewer is an equal opportunities employer and is committed to building an inclusive culture where everyone feels welcome and supported. We C-A-R-E and understand that our diverse, values-driven culture makes us stronger. As we continue to grow as a company, we also focus on enabling our employees to grow both personally and professionally. We are proud to have an open and embracing workplace environment that will empower you to be your best no matter your gender, civil or family status, sexual orientation, religion, age, disability, education level, or race. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at TeamViewer by 2x See who you know",
-      "score": 28,
-      "matchedSkills": [
-        "React",
-        "JavaScript",
-        "TypeScript",
-        "REST",
-        "GraphQL",
-        "Docker",
-        "SQL"
+        "Node"
       ],
       "excluded": false
     },
@@ -116,86 +79,60 @@
       "excluded": false
     },
     {
-      "title": "AI Full Stack Developer – Remote",
-      "company": "Oxydata Software Sdn Bhd",
-      "location": "Pune District, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/ai-full-stack-developer-%E2%80%93-remote-at-oxydata-software-sdn-bhd-4501874256",
-      "postedAt": "2026-12-16",
-      "jobId": "4501874256",
-      "description": "AI Full Stack Developer – Remote Oxydata Software Sdn Bhd Pune District, Maharashtra, India 10 hours ago Over 200 applicants See who Oxydata Software Sdn Bhd has hired for this role Apply Save Report this job Oxydata Software Sdn Bhd, headquartered in Malaysia and established in 2012, helps regional enterprises drive digital transformation through Agentic AI Services, AI Automation &amp; Integration, Data Engineering, AI Training, and IT Managed Services.&nbsp;We are a lean, high-impact team where engineers work directly on cutting-edge AI products serving enterprise clients across Malaysia and the region. We are seeking a Full Stack Developer to build new AI applications and enterprise workflows across business domains. Working with guidance from our technical lead, you will develop, integrate, test, and deploy production features. We value attention to detail, adaptability, and the ability to deliver quickly while validating quality. &nbsp; Responsibilities Develop and maintain user interfaces for business users using React.js, including dashboards, filters, and insights. Build and manage FastAPI services and REST APIs to expose AI and agent capabilities. Build and maintain AI agents using LangGraph or an equivalent agent framework, including tool selection, state and memory management, multi-step orchestration, error recovery, and human approval where required. Design and deploy automation pipelines, including cron and scheduler jobs. Develop and enhance RAG pipelines, including chunking, embeddings, vector search, and retrieval grounding. Integrate Claude and/or OpenAI APIs using effective prompt engineering techniques. Build voice-enabled applications using speech-to-text and text-to-speech, with attention to transcription quality, response latency, and conversational flow; add OCR, image analysis, and multimodal capabilities where required. Work with PostgreSQL and pgvector for hybrid search, data management, and reporting. Integrate AI applications and workflows with enterprise systems such as SAP, Workday, Oracle, or similar platforms using APIs and REST APIs, with secure authentication, data mapping, and robust error handling. Trace, debug, and evaluate AI workflows using LangSmith or equivalent tools, supported by structured logging, metrics, and OpenTelemetry where required. Deploy and operate services on VPS/cloud environments using Git, Docker, basic Linux administration, and reliable async/cron workflows. Work with the technical lead and stakeholders to clarify requirements, incorporate feedback, and deliver reliable features promptly. Apply practical MLOps/LLMOps practices to version, evaluate, deploy, monitor, and maintain AI models and pipelines. &nbsp; Requirements Eligibility requirements Bachelor's degree in Computer Science, Software Engineering, AI, or a related field, or equivalent practical experience. 1–5 years of hands-on production experience in full-stack or AI/ML engineering, including GenAI, RAG, or agentic/LLM systems. Hands-on experience using either Cursor or Claude Code to build, debug, and test applications, with review and validation of AI-generated code. This experience is mandatory. &nbsp; Technical and delivery requirements — Must-have Ability to deliver application features across the UI, backend, data store, and AI pipeline with guidance from a technical lead. Strong Python skills and working React.js and JavaScript skills. Experience with FastAPI or an equivalent framework for production APIs. &nbsp;Hands-on production experience building agents using LangGraph or an equivalent framework. You should be able to demonstrate tool use, state management, and multi-step execution beyond basic chatbots or prompt chains. Hands-on workflow design and deployment experience. Experience with Claude and/or OpenAI APIs, function calling/tool use, and structured outputs. Real-world RAG experience with embeddings, vector search, and retrieval grounding. Prompt engineering skills, including system instructions, tool-use design, structured output formatting, and validation. Working knowledge of MLOps/LLMOps, including model and prompt versioning, evaluation, deployment, monitoring, and rollback. Proficiency with Git, REST API design, error handling, cron/async workflows, and VPS/cloud deployment. Hands-on experience delivering enterprise application integrations using APIs or REST APIs with systems such as SAP, Workday, Oracle, or similar platforms, including authentication, data mapping, and error handling. Hands-on experience integrating speech-to-text and text-to-speech into working applications. Voice processing is a key priority; practical image processing experience, such as OCR, image analysis, or computer vision, is also required. Strong attention to detail, adaptability, and delivery speed: validate outputs and edge cases, respond quickly to feedback, and complete agreed work under technical guidance. &nbsp; Nice-to-have: Experience with LangSmith or equivalent tools for agent tracing, debugging, and evaluation. Experience with Supabase using PostgreSQL / pgvector. MCP (Model Context Protocol) client/server work. Experience with LangChain or LlamaIndex. Experience with real-time voice conversations, including streaming, turn-taking, and interruption handling. Pydantic or Instructor experience for structured output validation. Experience with Docker and CI/CD. &nbsp; Why Join Us Join a fast-moving team building next-generation Agentic AI products and services. Work on impactful projects and collaborate with experienced founders. Contribute to innovative solutions that shape the future of AI-driven workflows. Fully remote work arrangement. &nbsp; 📩 Apply: https://www.careers-page.com/oxy/job/63854VRR ✉️ Email: careers@oxydata.ai 🌐 Jobs: oxydata.ai/careers Show more Show less Seniority level Entry level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Oxydata Software Sdn Bhd by 2x See who you know",
-      "score": 25,
+      "title": "Lead Node JS Developer with React",
+      "company": "Populace World Solutions",
+      "location": "Pune City, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-node-js-developer-with-react-at-populace-world-solutions-4503441544",
+      "postedAt": "2026-12-17",
+      "jobId": "4503441544",
+      "description": "",
+      "score": 26,
       "matchedSkills": [
         "React",
-        "JavaScript",
-        "REST",
-        "Docker",
-        "CI/CD",
-        "SQL"
+        "Node"
       ],
       "excluded": false
     },
     {
-      "title": "Senior Full stack Developer",
-      "company": "Nextpower",
-      "location": "Greater Hyderabad Area",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-developer-at-nextpower-4414727096",
+      "title": "(IND) STAFF, SOFTWARE ENGINEER",
+      "company": "Walmart Global Tech India",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/ind-staff-software-engineer-at-walmart-global-tech-india-4485047986",
       "postedAt": "2026-12-16",
-      "jobId": "4414727096",
-      "description": "Senior Full stack Developer Nextpower Greater Hyderabad Area 4 hours ago Over 200 applicants See who Nextpower has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Full stack Developer role at Nextpower Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Job Description: Sr Full Stack Software Engineer Job Description: Here is a glimpse of what you’ll do… End-to-End Software Development: Design, develop, and optimize frontend and backend applications using Angular and Golang to deliver seamless, robust solutions. Write clean, efficient, and well-documented code. Design, implement, and maintain database schemas and queries for efficient data storage and retrieval, ensuring data security and integrity in all database-related tasks. Develop and execute comprehensive unit tests and integration tests for software components. Perform code reviews and provide constructive feedback to team members. Test Automation: Develop and maintain automated test frameworks, leveraging Selenium and Java to ensure comprehensive UI testing and software quality. Technical Mentorship: Provide guidance to junior engineers, fostering skill development and encouraging high engineering standards. Collaboration: Partner with cross-functional teams, including product and QA, to align development with user needs and business objectives. Continuous Improvement: Lead efforts to enhance application performance, scalability, and maintainability, championing best practices across the team Here Is Some Of What You’ll Need (required)… Education: Bachelor’s or Master’s degree in Computer Science, Engineering, or related field. Experience: 6+ years in full-stack development, with a track record of delivering scalable solutions ideally using Angular and Golang. Technical Skills: Deep understanding of full-stack development principles, backend/frontend frameworks, and database design. Experience in integrating test automation within CI/CD pipelines. Expertise in UI automation using Selenium and Java. Proficiency in programming languages such as Go, Java or C/C++, and web development technologies (HTML, CSS, React, Angular, etc.). Strong problem-solving skills and the ability to work independently and in a team Excellent communication and collaboration skills. Demonstrated ability to work in a fast-paced, dynamic environment and adapt to changing priorities. Here Are a Few Of Our Preferred Experiences… Experience with DevOps tools, such as Docker and Kubernetes Experience with cloud computing platforms, such as AWS, Azure, or GCP Experience with microservices architecture Experience with security best practices At Nextpower, we are driving the global energy transition with an integrated clean energy technology platform that combines intelligent structural, electrical, and digital solutions for utility-scale power plants. Our comprehensive portfolio enables faster project delivery, higher performance, and greater reliability, helping our customers capture the full value of solar power. Our talented worldwide teams are redefining how solar power plants are designed, built, and operated every day with smart technology, data-driven insights, and advanced automation. Together, we’re building the foundation for the world’s next generation of clean energy infrastructure. We are Nextpower Show more Show less Seniority level Not Applicable Employment type Full-time Industries Energy Technology Referrals increase your chances of interviewing at Nextpower by 2x See who you know",
+      "jobId": "4485047986",
+      "description": "(IND) STAFF, SOFTWARE ENGINEER Walmart Global Tech India Bengaluru, Karnataka, India 1 day ago 196 applicants See who Walmart Global Tech India has hired for this role Apply Join or sign in to find your next job Join to apply for the (IND) STAFF, SOFTWARE ENGINEER role at Walmart Global Tech India Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Job Description Summary We are looking for a Staff Full Stack Engineer who combines deep hands-on engineering expertise with strong architectural and technical leadership. In this role, you will design and build scalable, reliable systems while working across the frontend, backend, and data platforms. This is a hands-on individual contributor role. You will spend significant time writing production-quality code, reviewing code, solving complex technical problems, and partnering with engineers and product teams to deliver high-impact solutions. You will also play a key role in defining technical direction, reviewing architecture, and driving engineering best practices across the team. About Team Our team collaborates with Walmart International, which has over 5,900 retail units operating outside of the United States under 55 banners in 26 countries including Africa, Argentina, Canada, Central America, Chile, China, India, Japan, and Mexico, to name a few. What You'll Do Design, develop, and maintain scalable full-stack applications using React and Java/Spring Boot. Build robust backend services, APIs, and distributed systems with a strong focus on performance, scalability, reliability, and security. Develop and maintain real-time and event-driven systems using Apache Kafka. Design and implement large-scale data processing and analytics pipelines using Apache Spark. Work across the entire technology stack—from frontend user experiences to backend services, data processing, and distributed systems. Take ownership of complex technical problems and drive them from design through implementation, testing, deployment, and production support. Define and review system architecture, technical designs, APIs, data models, and integration patterns. Conduct detailed code reviews and ensure high standards of code quality, maintainability, testability, and engineering excellence. Establish and promote best practices around design patterns, coding standards, testing, observability, and CI/CD. Identify technical debt and drive initiatives to improve system quality, performance, reliability, and developer productivity. Mentor engineers through technical guidance, design reviews, code reviews, and hands-on collaboration. Collaborate with product managers, architects, and engineering teams to translate business requirements into scalable technical solutions. Evaluate new technologies and approaches and drive adoption where they provide meaningful technical or business value. What You'll Bring 10+ years of software engineering experience, with significant experience building and operating large-scale production systems. Strong hands-on experience with Java and Spring Boot. Strong experience building modern web applications using React, JavaScript/TypeScript, HTML, and CSS. Strong experience with Apache Kafka and event-driven/distributed architectures. Hands-on experience with Apache Spark and large-scale data processing. Strong understanding of distributed systems, microservices, APIs, data modeling, and system design. Experience designing and implementing highly scalable and reliable systems. Strong understanding of object-oriented design, design patterns, concurrency, data structures, and algorithms. Strong focus on code quality, automated testing, maintainability, and engineering best practices. Experience conducting architecture and code reviews and driving technical standards across engineering teams. Excellent debugging and problem-solving skills. Strong communication skills and the ability to influence technical decisions across teams. Hands-on technical leader: You should be comfortable writing production code rather than being limited to architecture or technical oversight. Strong system thinker: Able to reason about scalability, reliability, performance, security, and operational characteristics of complex systems. Quality-focused engineer: Passionate about clean, maintainable, well-tested code and engineering excellence. Architecture leader: Able to define technical direction while balancing short-term delivery needs with long-term system evolution. Collaborative mentor: Able to raise the engineering bar through design discussions, code reviews, mentoring, and technical leadership. End-to-end ownership: Comfortable taking a problem from requirements and architecture through implementation, deployment, and production operations. About Walmart Global Tech Imagine working in an environment where one line of code can make life easier for hundreds of millions of people. That’s what we do at Walmart Global Tech. We’re a team of software engineers, data scientists, cybersecurity expert's and service professionals within the world’s leading retailer who make an epic impact and are at the forefront of the next retail disruption. People are why we innovate, and people power our innovations. We are people-led and tech-empowered. We train our team in the skillsets of the future and bring in experts like you to help us grow. We have roles for those chasing their first opportunity as well as those looking for the opportunity that will define their career. Here, you can kickstart a great career in tech, gain new skills and experience for virtually every industry, or leverage your expertise to innovate at scale, impact millions and reimagine the future of retail. Work Walmart’s culture sets us apart, and we know being together helps us innovate, learn and grow great careers. This role is based in our Bangalore office for daily work, with the flexibility for associates to manage their personal lives Benefits Beyond our great compensation package, you can receive incentive awards for your performance. Other great perks include a host of best-in-class benefits maternity and parental leave, PTO, health benefits, and much more. Belonging We aim to create a culture where every associate feels valued for who they are, rooted in respect for the individual. Our goal is to foster a sense of belonging, to create opportunities for all our associates, customers and suppliers, and to be a Walmart for everyone. At Walmart, our vision is \"everyone included.\" By fostering a workplace culture where everyone is—and feels—included, everyone wins. Our associates and customers reflect the makeup of all 19 countries where we operate. By making Walmart a welcoming place where all people feel like they belong, we’re able to engage associates, strengthen our business, improve our ability to serve customers, and support the communities where we operate. Equal Opportunity Employer Walmart, Inc., is an Equal Opportunities Employer – By Choice. We believe we are best equipped to help our associates, customers and the communities we serve live better when we really know them. That means understanding, respecting and valuing unique styles, experiences, identities, ideas and opinions – while being inclusive of all people. Minimum Qualifications...Outlined below are the required minimum qualifications for this position. If none are listed, there are no minimum qualifications. Minimum Qualifications:Option 1: Bachelor's degree in computer science, computer engineering, computer information systems, software engineering, or related area and 4 years’ experience in software engineering or related area.Option 2: 6 years’ experience in software engineering or related area. Preferred Qualifications...Outlined below are the optional preferred qualifications for this position. If none are listed, there are no preferred qualifications. Master’s degree in Computer Science, Computer Engineering, Computer Information Systems, Software Engineering, or related area and 2 years' experience in software engineering or related area Primary Location...Block- 1, Prestige Tech Pacific Park, Sy No. 38/1, Outer Ring Rd Kadubeesanahalli , India Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at Walmart Global Tech India by 2x See who you know",
       "score": 25,
       "matchedSkills": [
         "React",
+        "JavaScript",
+        "TypeScript",
         "HTML",
-        "Docker",
-        "Kubernetes",
-        "GCP",
+        "REST",
         "CI/CD"
       ],
       "excluded": false
     },
     {
-      "title": "Sr. Staff Software Development Engineer",
-      "company": "Zscaler",
-      "location": "Bengaluru East, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/sr-staff-software-development-engineer-at-zscaler-4494166365",
-      "postedAt": "2026-12-16",
-      "jobId": "4494166365",
-      "description": "Sr. Staff Software Development Engineer Zscaler Bengaluru East, Karnataka, India 4 hours ago 85 applicants See who Zscaler has hired for this role Apply Join or sign in to find your next job Join to apply for the Sr. Staff Software Development Engineer role at Zscaler Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. Role We are looking for a Senior Staff Software Engineer to join our team. This is a Hybrid role, reporting to the Senior Director, Engineering in the IAM department. Identity has become the new security perimeter, and in this role, you will develop workflows and application integrations in collaboration with the broader IAM team, Product Management, and Business teams. You will be responsible for the design and development of enterprise-grade Identity Management Products for Zscaler, helping organizations worldwide harness speed and agility with a cloud-first strategy. What You’ll Do (Role Expectations) Design and develop enterprise-grade Identity Management Products for Zscaler Participate in the design and implementation of core product functionality and key technical initiatives Mentor junior engineers with software development best practices Help maintain our positive culture as a collaborative and supportive teammate Collaborate across teams to deliver projects from inception to production Who You Are (Success Profile) You thrive in ambiguity. You are comfortable building the path as you walk it, viewing dynamic environments as opportunities to construct meaningful solutions. You act like an owner. You operate with a strong sense of ownership, bringing passion for the mission, high integrity, and the capability to navigate between high-level strategy and hands-on execution. You are a proactive problem-solver. You run toward challenges and remain laser-focused on finding solutions that deliver high-impact outcomes. You build high-trust collaboration. You prioritize team success, welcome feedback, and practice clear, respectful candor to establish strong partnerships. You maintain a continuous growth mindset. You actively seek feedback and development opportunities to grow as a partner, teammate, and purpose-driven leader. What We’re Looking For (Minimum Qualifications) Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain 8+ years of hands-on experience in application architecture and development Expert-level technical knowledge of Enterprise Java, OOP, OOA, systems architecture, RESTful APIs, and related frameworks such as Hibernate and Spring Strong knowledge of Identity and Access Management protocols, specifically SAML, OAuth, and OpenID Connect Experience developing enterprise-grade Security or Networking products What Will Make You Stand Out (Preferred Qualifications) Proven ability to leverage AI technologies and workflows to drive measurable operational efficiency Knowledge of Docker, Kubernetes, and container infrastructure Experience with Java reactive programming At Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and belonging. Join us in our mission to make doing business seamless and secure. Benefits Our Benefits program is one of the most important ways we support our employees. Zscaler proudly offers comprehensive and inclusive benefits to meet the diverse needs of our employees and their families throughout their life stages, including: Various health plans Time off plans for vacation and sick time Parental leave options Retirement options Education reimbursement In-office perks, and more! Learn more about Zscaler's hybrid working model and benefits here. By applying for this role, you adhere to applicable laws, regulations, and Zscaler policies, including those related to security and privacy standards and guidelines. Zscaler is committed to providing equal employment opportunities to all individuals. We strive to create a workplace where employees are treated with respect and have the chance to succeed. All qualified applicants will be considered for employment without regard to race, color, religion, sex (including pregnancy or related medical conditions), age, national origin, sexual orientation, gender identity or expression, genetic information, disability status, protected veteran status, or any other characteristic protected by federal, state, or local laws. See more information by clicking on the Know Your Rights: Workplace Discrimination is Illegal link. Pay Transparency Zscaler complies with all applicable federal, state, and local pay transparency rules. Zscaler is committed to providing reasonable support (called accommodations or adjustments) in our recruiting processes for candidates who are differently abled, have long term conditions, mental health conditions or sincerely held religious beliefs, or who are neurodivergent or require pregnancy-related support. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Computer and Network Security Referrals increase your chances of interviewing at Zscaler by 2x See who you know",
-      "score": 22,
-      "matchedSkills": [
-        "React",
-        "Express",
-        "REST",
-        "Docker",
-        "Kubernetes"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Software Engineer (Mobility)",
-      "company": "Flexiple",
+      "title": ".NET FullStack Developer(.NET+React.Js)",
+      "company": "Rapsys Tech Solutions",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-mobility-at-flexiple-4502701086",
-      "postedAt": "2026-12-15",
-      "jobId": "4502701086",
-      "description": "Senior Software Engineer (Mobility) Flexiple Bengaluru, Karnataka, India 23 hours ago Be among the first 25 applicants See who Flexiple has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Software Engineer (Mobility) role at Flexiple Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Direct message the job poster from Flexiple Suvansh Bansal Suvansh Bansal Hiring for BRAHMA AI — via Flexiple, the recruiting partner on this role. About the Company BRAHMA AI builds an enterprise AI content platform for media, entertainment and brand content teams. Its BRAHMA AI Core (BAIC) platform grew out of the CLEAR media asset management system and helps organisations ingest, manage, search and localise large libraries of video and media, while BRAHMA AI Studio adds generative AI for content creation. The engineering team in Bengaluru is modernising the core platform and adding AI capabilities across it, and this hire strengthens that work. About the Role As a Senior Software Engineer (Mobility) at BRAHMA AI in Bengaluru, you'll build services and APIs for the BAIC platform in Go, Python and .NET, including the APIs that mobile and client apps rely on, along with React micro-frontends. This is a full-time, on-site role working directly with BRAHMA AI. What you'll do Design and build backend services and APIs for the BAIC platform in Go, Python and .NET, including APIs consumed by mobile and client apps. Keep those APIs fast, versioned and reliable for clients on varied networks and devices. Build React micro-frontends on top of the services you deliver. Model data in PostgreSQL and MongoDB and build search with Elasticsearch or OpenSearch. Deploy on AWS and Azure with CI/CD in Jenkins, GitHub Actions or Azure DevOps. Review code, contribute to architecture and documentation, and help modernise the platform. What you bring 5+ years of software engineering experience, with a Bachelor's or Master's degree in Computer Science or Engineering. Strong production backend development in at least one of Go, Python or .NET (C#/ASP.NET). Strength in one is enough; willingness to work across the others is expected. Hands-on React experience, ideally with microservices and micro-frontend architectures. Working knowledge of PostgreSQL/SQL and MongoDB, and of a search engine such as Elasticsearch or OpenSearch. Has deployed and run services on AWS or Azure, with CI/CD in Jenkins, GitHub Actions or Azure DevOps. Experience building an enterprise SaaS or media-tech product, in an agile team. Has built backends or APIs that serve mobile apps, or worked on a mobility product, at production scale. Nice to have Experience with media asset management, OTT, video or content platforms. Exposure to integrating AI/ML models into product workflows. React Native or mobile client experience. Originally posted on: 7 Nov 2026 Show more Show less Seniority level Associate Employment type Full-time Industries Staffing and Recruiting Referrals increase your chances of interviewing at Flexiple by 2x See who you know",
-      "score": 22,
+      "url": "https://in.linkedin.com/jobs/view/net-fullstack-developer-net%2Breact-js-at-rapsys-tech-solutions-4502129918",
+      "postedAt": "2026-12-16",
+      "jobId": "4502129918",
+      "description": "",
+      "score": 20,
       "matchedSkills": [
-        "React",
-        "Jenkins",
-        "CI/CD",
-        "SQL",
-        "MongoDB"
+        "React"
       ],
       "excluded": false
     },
     {
-      "title": "React.js Developer (3–4 Years)",
-      "company": "Krenai",
-      "location": "Gurugram, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/react-js-developer-3%E2%80%934-years-at-krenai-4503073247",
+      "title": ".NET FullStack Developer(.NET+React.Js)",
+      "company": "Tap Growth ai",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/net-fullstack-developer-net%2Breact-js-at-tap-growth-ai-4502120027",
       "postedAt": "2026-12-16",
-      "jobId": "4503073247",
+      "jobId": "4502120027",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -218,12 +155,40 @@
       "excluded": false
     },
     {
+      "title": "Senior Full Stack .NET Developer (.NET + React)",
+      "company": "Rapsys Tech Solutions",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-net-developer-net-%2B-react-at-rapsys-tech-solutions-4502140462",
+      "postedAt": "2026-12-16",
+      "jobId": "4502140462",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
       "title": "Software Engineer II (Full Stack Developer - C# and React)",
       "company": "Cytel",
       "location": "Pune Division, Maharashtra, India",
       "url": "https://in.linkedin.com/jobs/view/software-engineer-ii-full-stack-developer-c%23-and-react-at-cytel-4502127104",
       "postedAt": "2026-12-16",
       "jobId": "4502127104",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "IT Analyst Applications - ReAct AI Engineer",
+      "company": "Foundrings LLP",
+      "location": "Bengaluru East, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/it-analyst-applications-react-ai-engineer-at-foundrings-llp-4503454467",
+      "postedAt": "2026-12-17",
+      "jobId": "4503454467",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -274,54 +239,12 @@
       "excluded": false
     },
     {
-      "title": ".NET FullStack Developer(.NET+React.Js)",
-      "company": "Tap Growth ai",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/net-fullstack-developer-net%2Breact-js-at-tap-growth-ai-4502120027",
-      "postedAt": "2026-12-16",
-      "jobId": "4502120027",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "AES - DE - FED - React",
-      "company": "Zensar Technologies",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/aes-de-fed-react-at-zensar-technologies-4502117732",
-      "postedAt": "2026-12-16",
-      "jobId": "4502117732",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Full Stack Software Developer, React + .NET",
-      "company": "Northern Trust",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-software-developer-react-%2B-net-at-northern-trust-4492686815",
-      "postedAt": "2026-12-15",
-      "jobId": "4492686815",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
       "title": "React Native Developer",
-      "company": "Natural Hege",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-natural-hege-4501174122",
-      "postedAt": "2026-12-16",
-      "jobId": "4501174122",
+      "company": "Real Jobs Consulting Services",
+      "location": "Greater Bengaluru Area",
+      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-real-jobs-consulting-services-4502335648",
+      "postedAt": "2026-12-17",
+      "jobId": "4502335648",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -330,12 +253,12 @@
       "excluded": false
     },
     {
-      "title": "React Native Developer",
-      "company": "Paisabazaar",
-      "location": "Gurugram, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-paisabazaar-4490426461",
+      "title": "React Native Developer - Wissen",
+      "company": "Wissen Technology",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/react-native-developer-wissen-at-wissen-technology-4502150650",
       "postedAt": "2026-12-16",
-      "jobId": "4490426461",
+      "jobId": "4502150650",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -358,16 +281,91 @@
       "excluded": false
     },
     {
-      "title": "Tech SandT-Full Stack-React and .Net-Manager-RT-GD02",
-      "company": "EY",
+      "title": "React Full Stack Developer- Healthcare",
+      "company": "True Blue HR Consultants",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/tech-sandt-full-stack-react-and-net-manager-rt-gd02-at-ey-4484348316",
-      "postedAt": "2026-12-15",
-      "jobId": "4484348316",
+      "url": "https://in.linkedin.com/jobs/view/react-full-stack-developer-healthcare-at-true-blue-hr-consultants-4501643598",
+      "postedAt": "2026-12-17",
+      "jobId": "4501643598",
       "description": "",
       "score": 20,
       "matchedSkills": [
         "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "UI Lead - React Job",
+      "company": "YASH Technologies",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/ui-lead-react-job-at-yash-technologies-4502351967",
+      "postedAt": "2026-12-17",
+      "jobId": "4502351967",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Technical Consultant - Full Stack (.NET , React) , D&M",
+      "company": "Autodesk",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-technical-consultant-full-stack-net-react-d-m-at-autodesk-4478123246",
+      "postedAt": "2026-12-17",
+      "jobId": "4478123246",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Native Developer",
+      "company": "Paisabazaar",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-paisabazaar-4490426461",
+      "postedAt": "2026-12-16",
+      "jobId": "4490426461",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Application Developer-Cloud FullStack",
+      "company": "IBM",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/application-developer-cloud-fullstack-at-ibm-4493092407",
+      "postedAt": "2026-12-16",
+      "jobId": "4493092407",
+      "description": "Application Developer-Cloud FullStack IBM Bengaluru, Karnataka, India 17 hours ago 27 applicants See who IBM has hired for this role Apply Join or sign in to find your next job Join to apply for the Application Developer-Cloud FullStack role at IBM Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. Your Role And Responsibilities As an Application Developer: Cloud FullStack, you will develop and deploy cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components. You will utilize expertise in multiple layers of application development to deliver efficient and secure cloud-based solutions. Your Primary Responsibilities Will Include Design and Develop Applications: Develop and deploy cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components, and persisting data in NoSQL or RDBMS databases. Apply DevOps Methodologies: Utilize DevOps methodologies and tools to ensure efficient development, testing, and deployment of cloud-based applications. Collaborate on Cloud Environments: Work with senior level practitioners to design, build, and maintain cloud environments, focusing on uptime, access, control, and network security using automation and configuration management tools. Integrate Multiple Technologies: Integrate multiple technologies, including Angular, React, CSS3, HTML5, Java, JEE, Spring, Hibernate, Groovy, REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases, to deliver comprehensive cloud-based solutions. Preferred Education Master's Degree Required Technical And Professional Expertise Cloud Application Development: Exposure to developing and deploying cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components, and persisting data in NoSQL or RDBMS databases. Multi-Layered Application Development: Experience working with multiple layers of application development, including front-end technologies such as Angular, React, CSS3, and HTML5, and back-end technologies such as Java, JEE, Spring, Hibernate, and Groovy. DevOps Methodologies: Exposure to utilizing DevOps methodologies and tools to ensure efficient development, testing, and deployment of cloud-based applications. Cloud Environment Maintenance: Experience working with cloud environments, focusing on uptime, access, control, and network security using automation and configuration management tools. Technology Integration: Exposure to integrating multiple technologies, including REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases, to deliver comprehensive cloud-based solutions. Preferred Technical And Professional Experience Cloud Security Knowledge: Exposure to implementing cloud security measures, including network security and access control, to ensure the integrity of cloud-based applications. Advanced DevOps Tools: Experience working with advanced DevOps tools and methodologies to optimize the development, testing, and deployment of cloud-based applications. Multi-Cloud Environments: Exposure to designing, building, and maintaining multi-cloud environments, focusing on uptime, scalability, and automation. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at IBM by 2x See who you know",
+      "score": 19,
+      "matchedSkills": [
+        "React",
+        "HTML",
+        "REST",
+        "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Frontend Developer Intern",
+      "company": "Wyrd Media Labs",
+      "location": "New Delhi, Delhi, India",
+      "url": "https://in.linkedin.com/jobs/view/frontend-developer-intern-at-wyrd-media-labs-4502123761",
+      "postedAt": "2026-12-16",
+      "jobId": "4502123761",
+      "description": "Frontend Developer Intern Wyrd Media Labs New Delhi, Delhi, India 21 hours ago Over 200 applicants See who Wyrd Media Labs has hired for this role Apply Join or sign in to find your next job Join to apply for the Frontend Developer Intern role at Wyrd Media Labs Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Direct message the job poster from Wyrd Media Labs shivi sharma shivi sharma Monday To Friday || On-Site || Performance-based PPO About The Role Help design and build the screens our teams use every day, turning data-heavy pages into interfaces that are clear, consistent and quick to act on. Responsibilities - Build UI for our in-house tools, from first layout to working code - Redesign busy, data-heavy screens so the important information stands out - Make screens responsive and consistent across light and dark themes - Follow and help grow our shared styles for spacing, type and colour - Work with our developers on how the data reaches your screens - Ship your work through GitHub and take part in code reviews - Improve screens based on how our team actually uses them Required skills - Good HTML, CSS and JavaScript - A clear eye for layout, spacing and visual hierarchy - At least one project you've designed and built, live or on GitHub, that you can walk us through - Working knowledge of Git and GitHub Good to have - React or another component framework - Building responsive layouts - Projects that show a lot of data clearly: tables, dashboards, lists - Using AI coding tools, and checking what they produce Show more Show less Seniority level Internship Employment type Full-time Industries Technology, Information and Media Referrals increase your chances of interviewing at Wyrd Media Labs by 2x See who you know",
+      "score": 16,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "HTML"
       ],
       "excluded": false
     }
