@@ -1,86 +1,57 @@
 {
-  "generatedAt": "2026-12-20T09:50:23.781Z",
-  "totalScraped": 303,
-  "totalMatched": 9,
+  "generatedAt": "2026-12-21T11:11:15.743Z",
+  "totalScraped": 317,
+  "totalMatched": 8,
   "jobs": [
     {
-      "title": "Lead Software Engineer - Fullstack(ReactJS, AWS, Javascript, Typescript, CI/CD)",
-      "company": "Ellucian",
+      "title": "Full Stack Engineer",
+      "company": "Akrys AI Healthcare Pvt Ltd.",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-software-engineer-fullstack-reactjs-aws-javascript-typescript-ci-cd-at-ellucian-4443112534",
-      "postedAt": "2026-12-20",
-      "jobId": "4443112534",
-      "description": "",
-      "score": 38,
+      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-akrys-ai-healthcare-pvt-ltd-4503642916",
+      "postedAt": "2026-12-21",
+      "jobId": "4503642916",
+      "description": "Full Stack Engineer Akrys AI Healthcare Pvt Ltd. Bengaluru, Karnataka, India 3 hours ago Over 200 applicants See who Akrys AI Healthcare Pvt Ltd. has hired for this role Apply Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Company Description Akrys is an AI-driven healthcare startup building intelligent platforms that enhance clinical workflows and improve patient outcomes. Our mission is to bring trustworthy, efficient, and accessible healthcare technology to clinicians and organizations. We are seeking a Full stack Engineer who is skilled in building strong robust webapp and who is eager to work on AI-driven healthcare products. Role Description This is a full-time, on-site Full Stack Engineer role based in Bengaluru. The Full Stack Engineer will design, develop, test, and maintain end-to-end web applications that power Qortexa, including user-facing interfaces and backend services. Day-to-day responsibilities include implementing scalable APIs, integrating front-end components with backend logic, ensuring responsive UI/UX, and optimizing performance and reliability. The role involves collaborating closely with clinicians, product managers, and data teams to translate clinical workflows into robust software features, as well as participating in code reviews, documentation, and continuous deployment practices. The engineer will contribute to architectural decisions and help improve engineering standards and best practices. Develop and maintain frontend features using React and Redux. Build and optimize backend APIs and services using Python and Fast API. Design and manage database schemas and queries in PostgreSQL. Deploy, scale, and monitor applications using Kubernetes. Ensure secure, robust, and maintainable system architecture. Work cross-functionally with Product, UX, and Data teams. Participate in code reviews, architecture planning, and CI/CD workflows. Required skills Candidates should possess strong skills in Full-Stack Development and Software Development, with experience building and maintaining production-grade web applications. 3 - 5 years of professional full stack development experience. Candidates should possess skills in Back-End Web Development, including designing APIs, working with databases, and implementing secure, scalable server-side logic. Build and optimize backend API s and services using Python and FastAPI. Candidates should possess skills in Front-End Development and Cascading Style Sheets (CSS), with the ability to create responsive, accessible, and intuitive user interfaces. Experience with modern web technologies and frameworks (e.g., JavaScript/TypeScript, React or similar, Node.js or comparable backend frameworks, relational and/or NoSQL databases) is beneficial. Design and manage database schemas and queries in PostgreSQL. A solid understanding of software architecture, testing practices, version control (Git), and CI/CD pipelines is beneficial. Ability to work closely with clinical stakeholders, translate complex requirements into technical solutions, and communicate clearly in a multidisciplinary team is beneficial. At least 2 years of working experience in building software product. Bachelor’s degree in computer science, Engineering, or a related field, or equivalent practical experience, is beneficial. Desired Skills Cloud deployment experience (AWS / GCP / Azure). Experience in healthcare or data-sensitive applications. Understanding of authentication frameworks (OAuth, JWT, SSO) Show more Show less Seniority level Entry level Employment type Full-time Industries Artificial Intelligence Referrals increase your chances of interviewing at Akrys AI Healthcare Pvt Ltd. by 2x See who you know",
+      "score": 41,
       "matchedSkills": [
         "React",
+        "Redux",
         "JavaScript",
         "TypeScript",
-        "CI/CD"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Full-Stack Engineer - Remote",
-      "company": "Sprinto",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-remote-at-sprinto-4503611032",
-      "postedAt": "2026-12-20",
-      "jobId": "4503611032",
-      "description": "Full-Stack Engineer - Remote Sprinto Bengaluru, Karnataka, India 2 hours ago Over 200 applicants See who Sprinto has hired for this role Apply Save Join or sign in to save this job Join to save Full-Stack Engineer - Remote at Sprinto Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Sprinto is a leading platform that automates information security compliance. By raising the bar on information security, Sprinto ensures compliance, healthy operational practices, and the ability for businesses to grow and scale with unwavering confidence. We are a team of 330+ employees &amp; helping 2000+ Customers across 75+ Countries . We are funded by top investment partners Accel, ELEVATION &amp; Blume Ventures and have raised 32 Million USD in funding including our latest Series B round The Role As a Full Stack Engineer at Sprinto, you will play a pivotal role in our dynamic and collaborative team. You are not just a coder; you are a problem solver and a versatile programmer who thrives in a cross-functional environment. The role requires hands-on experience and a willingness to contribute across various aspects of the development process. Responsibilities Actively engage in coding tasks, demonstrating proficiency in building web applications Utilize strong problem-solving skills to address challenges effectively, ensuring seamless project progression Demonstrate excellent verbal and written communication skills to convey ideas and collaborate with team members Exhibit a knack for rapidly acquiring new tools and languages as required, adapting to the evolving needs of projects Draw from experiences to recognize the implications of programming choices, avoiding premature over-engineering that may hinder project timelines Analyze situations to identify potential pitfalls and distinguish between fast/easy solutions and those with long-term consequences Understand that code is a means to solve business and customer problems, and make informed trade-offs to efficiently address these challenges JavaScript, Java, MongoDB, Python Requirements Minimum of 2 years of hands-on programming experience, preferably in web application development -Tech Stack - Frontend - Next.js, React. Backend- Node.js, API - GraphQL, DB- MongoDB and Postgres SQL -Demonstrated ability to approach problems analytically and devise effective solutions Strong verbal and written communication skills to facilitate collaboration within the team Quick learner with a preference for picking up new tools and languages as needed for optimal problem-solving Experience in recognizing and mitigating the consequences of programming choices, both positive and negative Understanding that code serves as a tool to solve business and customer problems, and the ability to make informed trade-offs Benefits Remote First Policy 5 Days Working With FLEXI Hours Group Medical Insurance (Parents, Spouse, Children) Group Accident Cover Company Sponsored Device Education Reimbursement Policy Moreover, the Sprinto product has an NPS of 60+ . To know what our customers have to say about us, you can read more here. To learn more about us:www.youtube.com/@ask_vc_partnership Customers - Sprinto Learn how Sprinto helps fast-growing cloud companies implement security compliance programs and complete compliance audits without slowing down. We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at Sprinto by 2x See who you know",
-      "score": 35,
-      "matchedSkills": [
-        "React",
-        "Next.js",
-        "JavaScript",
         "Node",
-        "GraphQL",
-        "SQL",
-        "MongoDB"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Software Engineer - (C#/.NET & React) Job",
-      "company": "YASH Technologies Middle East",
-      "location": "Bangalore Rural, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-c%23-net-react-job-at-yash-technologies-middle-east-4502598612",
-      "postedAt": "2026-12-20",
-      "jobId": "4502598612",
-      "description": "Software Engineer - (C#/.NET &amp; React) Job YASH Technologies Middle East Bangalore Rural, Karnataka, India 8 hours ago 71 applicants See who YASH Technologies Middle East has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer - (C#/.NET &amp; React) Job role at YASH Technologies Middle East Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Engineer - (C#/.NET &amp; React) Job at YASH Technologies Middle East Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies. Skip to main content Home Page Home Page Life At YASH Core Values Careers Business Consulting Jobs Digital Jobs ERP IT Infrastructure Jobs Sales &amp; Marketing Jobs Software Development Jobs Solution Architects Jobs Join Our Talent Community Social Media LinkedIn Twitter Instagram Facebook Search by Keyword Search by Location Home Page Home Page Life At YASH Core Values Careers Business Consulting Jobs Digital Jobs ERP IT Infrastructure Jobs Sales &amp; Marketing Jobs Software Development Jobs Solution Architects Jobs Join Our Talent Community Social Media LinkedIn Twitter Instagram Facebook View Profile Employee Login Search by Keyword Search by Location Show More Options Loading... Requisition ID All Skills All Select How Often (in Days) To Receive An Alert: Create Alert Select How Often (in Days) To Receive An Alert: Apply now » Apply Now Start apply with LinkedIn Please wait... Software Engineer - (C#/.NET &amp; React) Job Date: Nov 21, 2026 Job Requisition Id: 64995 Location: Bangalore, KA, IN IN Bangalore, KA, IN YASH Technologies is a leading technology integrator specializing in helping clients reimagine operating models, enhance competitiveness, optimize costs, foster exceptional stakeholder experiences, and drive business transformation. At YASH, we’re a cluster of the brightest stars working with cutting-edge technologies. Our purpose is anchored in a single truth – bringing real positive changes in an increasingly virtual world and it drives us beyond generational gaps and disruptions of the future. We are looking forward to hire .NET C# Professionals in the following areas : Full Stack Developer (C#/.NET &amp; React) Experience Required 3–5 years of hands-on experience in full stack development Key Responsibilities Design, develop, and maintain scalable web applications using .NET (C#) and React Build and integrate RESTful APIs and backend services Collaborate with cross-functional teams to define, design, and deliver new features Ensure application performance, responsiveness, and security Participate in code reviews and adhere to best coding practices Troubleshoot and resolve technical issues in development and production environments Leverage prompt engineering techniques to effectively use AI tools for development, debugging, and optimization Required Skills &amp; Qualifications Proficiency in: C#, .NET Framework / .NET Core React.js Good understanding of: Object-Oriented Programming (OOP) Software Development Lifecycle (SDLC) Database concepts (SQL/NoSQL) Experience with APIs and microservices architecture Familiarity with version control systems (Git) Exposure to AI-assisted development, including: Prompt engineering Using AI tools to improve efficiency and output quality Strong analytical, problem-solving, and communication skills Work Location - Chennai or Bangalore At YASH, you are empowered to create a career that will take you to where you want to go while working in an inclusive team environment. We leverage career-oriented skilling models and optimize our collective intelligence aided with technology for continuous learning, unlearning, and relearning at a rapid pace and scale. Our Hyperlearning workplace is grounded upon four principles Flexible work arrangements, Free spirit, and emotional positivity Agile self-determination, trust, transparency, and open collaboration All Support needed for the realization of business goals, Stable employment with a great atmosphere and ethical corporate culture Apply now » Apply Now Start apply with LinkedIn Please wait... Find Similar Jobs: Careers Home View All Jobs Top Jobs Opens in a new tab. Opens in a new tab. Opens in a new tab. Opens in a new tab. Quick Links Blogs Events Webinars Media Contact Contact Us Copyright © 2020. YASH Technologies. All Rights Reserved. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at YASH Technologies Middle East by 2x See who you know",
-      "score": 26,
-      "matchedSkills": [
-        "React",
-        "REST",
+        "Kubernetes",
+        "GCP",
+        "CI/CD",
         "SQL"
       ],
       "excluded": false
     },
     {
-      "title": "Software Engineer III - React Developer",
-      "company": "Archer",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-react-developer-at-archer-4503600398",
-      "postedAt": "2026-12-20",
-      "jobId": "4503600398",
+      "title": "Lead Node JS Developer with React",
+      "company": "Populace World Solutions",
+      "location": "Pune City, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-node-js-developer-with-react-at-populace-world-solutions-4503975468",
+      "postedAt": "2026-12-21",
+      "jobId": "4503975468",
       "description": "",
-      "score": 20,
+      "score": 26,
       "matchedSkills": [
-        "React"
+        "React",
+        "Node"
       ],
       "excluded": false
     },
     {
-      "title": "Associate/Senior Associate, Application Developer(Fullstack with Angular/ReactJS), Consumer Banking Group Technology",
-      "company": "DBS Bank",
-      "location": "Greater Hyderabad Area",
-      "url": "https://in.linkedin.com/jobs/view/associate-senior-associate-application-developer-fullstack-with-angular-reactjs-consumer-banking-group-technology-at-dbs-bank-4480359002",
-      "postedAt": "2026-12-19",
-      "jobId": "4480359002",
+      "title": "Technical Architect | Node & React & AWS | Hybrid",
+      "company": "Bandhan Technologies",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/technical-architect-node-react-aws-hybrid-at-bandhan-technologies-4503616245",
+      "postedAt": "2026-12-20",
+      "jobId": "4503616245",
       "description": "",
-      "score": 20,
+      "score": 26,
       "matchedSkills": [
-        "React"
+        "React",
+        "Node"
       ],
       "excluded": false
     },
@@ -88,9 +59,9 @@
       "title": "SDE I - Frontend (React + React Native)",
       "company": "Flexiple",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-%2B-react-native-at-flexiple-4504502324",
-      "postedAt": "2026-12-20",
-      "jobId": "4504502324",
+      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-%2B-react-native-at-flexiple-4504562648",
+      "postedAt": "2026-12-21",
+      "jobId": "4504562648",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -102,9 +73,9 @@
       "title": "SDE I - Frontend (React)",
       "company": "Flexiple",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-at-flexiple-4504398456",
-      "postedAt": "2026-12-20",
-      "jobId": "4504398456",
+      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-at-flexiple-4504565486",
+      "postedAt": "2026-12-21",
+      "jobId": "4504565486",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -113,12 +84,12 @@
       "excluded": false
     },
     {
-      "title": "Senior Technical Consultant – Full Stack (.NET, React), AEC / D&M",
-      "company": "Autodesk",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-technical-consultant-%E2%80%93-full-stack-net-react-aec-d-m-at-autodesk-4469668973",
-      "postedAt": "2026-12-19",
-      "jobId": "4469668973",
+      "title": "React Native Developer",
+      "company": "Real Jobs Consulting Services",
+      "location": "Greater Bengaluru Area",
+      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-real-jobs-consulting-services-4503657199",
+      "postedAt": "2026-12-21",
+      "jobId": "4503657199",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -127,12 +98,26 @@
       "excluded": false
     },
     {
-      "title": "Senior Technical Consultant – Full Stack (.NET, React), AEC / D&M",
-      "company": "Autodesk",
+      "title": "React Native Developer",
+      "company": "Skild AI",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-technical-consultant-%E2%80%93-full-stack-net-react-aec-d-m-at-autodesk-4469692027",
+      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-skild-ai-4374946439",
       "postedAt": "2026-12-20",
-      "jobId": "4469692027",
+      "jobId": "4374946439",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior React Native Developer",
+      "company": "Real Jobs Consulting Services",
+      "location": "Greater Bengaluru Area",
+      "url": "https://in.linkedin.com/jobs/view/senior-react-native-developer-at-real-jobs-consulting-services-4503662085",
+      "postedAt": "2026-12-21",
+      "jobId": "4503662085",
       "description": "",
       "score": 20,
       "matchedSkills": [
