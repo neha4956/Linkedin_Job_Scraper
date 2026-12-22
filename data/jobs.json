@@ -1,23 +1,75 @@
 {
-  "generatedAt": "2026-12-21T11:11:15.743Z",
-  "totalScraped": 317,
-  "totalMatched": 8,
+  "generatedAt": "2026-12-22T10:49:08.434Z",
+  "totalScraped": 400,
+  "totalMatched": 21,
   "jobs": [
     {
-      "title": "Full Stack Engineer",
-      "company": "Akrys AI Healthcare Pvt Ltd.",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-akrys-ai-healthcare-pvt-ltd-4503642916",
+      "title": "Associate consultant -Forward Deployed Engineers with Go, Next.js 16, React 19 and PostgreSQL",
+      "company": "CGI",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/associate-consultant-forward-deployed-engineers-with-go-next-js-16-react-19-and-postgresql-at-cgi-4504832278",
       "postedAt": "2026-12-21",
-      "jobId": "4503642916",
-      "description": "Full Stack Engineer Akrys AI Healthcare Pvt Ltd. Bengaluru, Karnataka, India 3 hours ago Over 200 applicants See who Akrys AI Healthcare Pvt Ltd. has hired for this role Apply Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Company Description Akrys is an AI-driven healthcare startup building intelligent platforms that enhance clinical workflows and improve patient outcomes. Our mission is to bring trustworthy, efficient, and accessible healthcare technology to clinicians and organizations. We are seeking a Full stack Engineer who is skilled in building strong robust webapp and who is eager to work on AI-driven healthcare products. Role Description This is a full-time, on-site Full Stack Engineer role based in Bengaluru. The Full Stack Engineer will design, develop, test, and maintain end-to-end web applications that power Qortexa, including user-facing interfaces and backend services. Day-to-day responsibilities include implementing scalable APIs, integrating front-end components with backend logic, ensuring responsive UI/UX, and optimizing performance and reliability. The role involves collaborating closely with clinicians, product managers, and data teams to translate clinical workflows into robust software features, as well as participating in code reviews, documentation, and continuous deployment practices. The engineer will contribute to architectural decisions and help improve engineering standards and best practices. Develop and maintain frontend features using React and Redux. Build and optimize backend APIs and services using Python and Fast API. Design and manage database schemas and queries in PostgreSQL. Deploy, scale, and monitor applications using Kubernetes. Ensure secure, robust, and maintainable system architecture. Work cross-functionally with Product, UX, and Data teams. Participate in code reviews, architecture planning, and CI/CD workflows. Required skills Candidates should possess strong skills in Full-Stack Development and Software Development, with experience building and maintaining production-grade web applications. 3 - 5 years of professional full stack development experience. Candidates should possess skills in Back-End Web Development, including designing APIs, working with databases, and implementing secure, scalable server-side logic. Build and optimize backend API s and services using Python and FastAPI. Candidates should possess skills in Front-End Development and Cascading Style Sheets (CSS), with the ability to create responsive, accessible, and intuitive user interfaces. Experience with modern web technologies and frameworks (e.g., JavaScript/TypeScript, React or similar, Node.js or comparable backend frameworks, relational and/or NoSQL databases) is beneficial. Design and manage database schemas and queries in PostgreSQL. A solid understanding of software architecture, testing practices, version control (Git), and CI/CD pipelines is beneficial. Ability to work closely with clinical stakeholders, translate complex requirements into technical solutions, and communicate clearly in a multidisciplinary team is beneficial. At least 2 years of working experience in building software product. Bachelor’s degree in computer science, Engineering, or a related field, or equivalent practical experience, is beneficial. Desired Skills Cloud deployment experience (AWS / GCP / Azure). Experience in healthcare or data-sensitive applications. Understanding of authentication frameworks (OAuth, JWT, SSO) Show more Show less Seniority level Entry level Employment type Full-time Industries Artificial Intelligence Referrals increase your chances of interviewing at Akrys AI Healthcare Pvt Ltd. by 2x See who you know",
-      "score": 41,
+      "jobId": "4504832278",
+      "description": "",
+      "score": 46,
       "matchedSkills": [
         "React",
-        "Redux",
-        "JavaScript",
+        "Next.js",
+        "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Frontend Developer (React / Next.js | AI-Enabled & Team Lead)",
+      "company": "LoansJagat",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/frontend-developer-react-next-js-ai-enabled-team-lead-at-loansjagat-4500567385",
+      "postedAt": "2026-12-21",
+      "jobId": "4500567385",
+      "description": "",
+      "score": 40,
+      "matchedSkills": [
+        "React",
+        "Next.js"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Tech Lead (AI Products) (Hyderabad, onsite)",
+      "company": "Aauti",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/tech-lead-ai-products-hyderabad-onsite-at-aauti-4504401779",
+      "postedAt": "2026-12-22",
+      "jobId": "4504401779",
+      "description": "Tech Lead (AI Products) (Hyderabad, onsite) Aauti Hyderabad, Telangana, India 6 hours ago 88 applicants See who Aauti has hired for this role Apply Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . We are building an AI content platform for brands and marketing agencies. A customer gives us a product list, a topic or a brand, and the platform creates the finished content: multi-page sale flyers, social media carousels, newsletters and blogs, then publishes it to their channels. Our measure of success is simple: customers finish their job without needing our help. We are hiring a Tech Lead to own how the platform is built, shipped and run, and to lead a small in-house engineering team in Hyderabad. What you will do - Lead a team of three engineers: plan the work, review code and keep quality high. - Own the architecture of our monorepo and keep the architecture docs in step with the code. - Run production: deployments, configuration, secrets, monitoring (dashboards and alerts in Grafana) and incidents. - Look after our Postgres databases: SQL and query performance, connection pooling and keeping them healthy under load. - Own AI cost: compute and report what each feature and customer costs, with per-call logging, model choice, spend limits, alerts, retries and step limits for agent loops. - Lead the design of our AI layer: agents, AI connectors and MCP servers that let models use our services and data safely. - Work with the business analyst and the customer-facing marketing teams to turn customer needs into clear, testable work. - Write down how the system runs so any new engineer can become productive quickly. - Hire and mentor engineers as the team grows. Our stack - Web: TypeScript, React 19, Next.js 15 - Backend: Node.js and Express services in a pnpm monorepo (gateway, content, brand, social publishing, video, email) - Data and queues: Postgres (SQL, connection pooling with PgBouncer or similar), Prisma, Redis, BullMQ, Kafka - AI: OpenAI, Anthropic and Gemini models (text and image), agent loops, MCP servers and AI connectors - Video and media: Remotion and similar video and AI media tools - Infrastructure: Docker, Kubernetes with Helm, Azure DevOps, Grafana for monitoring What we are looking for - 6+ years in software, with at least 2 years leading engineers or owning a production system. - Strong TypeScript and Node.js, and comfort with React or Next.js. - Experience running services in production: Postgres, queues, Kubernetes or similar, with monitoring in Grafana or a similar tool. - Strong SQL on Postgres, and experience with connection pooling (PgBouncer or similar). - Hands-on experience with LLM APIs in a shipped product: prompts, structured output, tool use, evaluation, cost and latency. - Experience with multiple model providers (OpenAI, Anthropic, Gemini) and familiarity with Remotion or similar programmatic video and AI media tools. - Experience building agents, MCP servers or AI connectors, and computing and controlling AI cost in production. - Experience mentoring a small team and explaining technical trade-offs clearly. - Clear written communication. You will document decisions. Nice to have - Experience with image generation models, or with content, marketing or social media products. - Experience with Azure DevOps, Helm and Kafka. - Experience taking over an existing codebase and making it your own. Details - Location: Hyderabad, onsite 5 days a week - Type: Full-time - Experience: 6+ years - Compensation: ₹30–45 lakh per year (CTC) Please include a short note on an LLM feature or production system you owned and how you kept it reliable and its cost under control. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Education Referrals increase your chances of interviewing at Aauti by 2x See who you know",
+      "score": 38,
+      "matchedSkills": [
+        "React",
+        "Next.js",
         "TypeScript",
         "Node",
+        "Express",
+        "Docker",
+        "Kubernetes",
+        "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "PMTS, Software Engineering",
+      "company": "Salesforce",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/pmts-software-engineering-at-salesforce-4505168620",
+      "postedAt": "2026-12-22",
+      "jobId": "4505168620",
+      "description": "PMTS, Software Engineering Salesforce Bengaluru, Karnataka, India 20 minutes ago Be among the first 25 applicants See who Salesforce has hired for this role Apply Join or sign in to find your next job Join to apply for the PMTS, Software Engineering role at Salesforce Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Software Engineering Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all. Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce. What You’ll Be Doing &amp; Why It Matters We’re looking for a Principal Member of Technical Staff to design and build scalable, secure, and highly available services and user experiences. You’ll set technical direction, mentor engineers, and drive complex, cross-team initiatives from design through production. Core Responsibilities &amp; Scope Architect and deliver distributed, cloud-native backend services and APIs at scale, and build performant front-end experiences with modern frameworks where needed Lead design reviews, set engineering standards, and partner with product, UX, and other engineering teams to define roadmaps Drive operational excellence: observability, reliability, performance, and security Mentor engineers and evaluate emerging technologies, including AI/LLM-enabled capabilities Minimum Requirements 10+ years of software engineering experience building production systems Strong proficiency in Java (or Go/Python/C++) and deep experience with distributed systems, microservices, and RESTful/gRPC APIs Experience with relational and NoSQL data stores; proficiency with React/TypeScript/JavaScript for full-stack roles Track record of technical leadership across multiple teams, with strong communication skills Preferred Qualifications Experience with public cloud (AWS, GCP, Azure), Kubernetes, and CI/CD Experience with multi-tenant SaaS platforms and large-scale data processing Experience integrating AI/ML or agentic systems into products BS/MS in Computer Science or equivalent experience Unleash Your Potential When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and be your best , and our AI agents accelerate your impact so you can do your best . Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world. Accommodations If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this Accommodations Request Form. Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our Candidate Privacy Statement for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options. Posting Statement Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. Know your rights: workplace discrimination is illegal. Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development, IT Services and IT Consulting, and Technology, Information and Internet Referrals increase your chances of interviewing at Salesforce by 2x See who you know",
+      "score": 34,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "Express",
+        "REST",
         "Kubernetes",
         "GCP",
         "CI/CD",
@@ -26,32 +78,109 @@
       "excluded": false
     },
     {
-      "title": "Lead Node JS Developer with React",
-      "company": "Populace World Solutions",
-      "location": "Pune City, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-node-js-developer-with-react-at-populace-world-solutions-4503975468",
+      "title": "Senior Software Engineer -Fullstack",
+      "company": "Onit",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-fullstack-at-onit-4504580496",
       "postedAt": "2026-12-21",
-      "jobId": "4503975468",
+      "jobId": "4504580496",
+      "description": "Senior Software Engineer -Fullstack Onit Pune Division, Maharashtra, India 1 day ago Over 200 applicants See who Onit has hired for this role Apply Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . About Onit We're redefining the future of legal operations through the power of AI. Our cutting-edge platform streamlines enterprise legal management, matter management, spend management and contract lifecycle processes, transforming manual workflows into intelligent, automated solutions. We’re a team of innovators using AI at the core to help legal departments become faster, smarter, and more strategic. As we continue to grow and expand the capabilities of our new AI-centric platform, we’re looking for bold thinkers and builders who are excited to shape the next chapter of legal tech. If you're energized by meaningful work, love solving complex problems, and want to help modernize how legal teams operate, we’d love to meet you. Position Summary The Senior Software Engineer, Full-Stack designs, builds and maintains web applications across the full stack inside Onit's enterprise legal operations platform. Working in PHP on the backend, VueJS or React on the frontend and MySQL, Postgres for data, this individual contributor takes ownership of features from design through to production. The role partners closely with design, product and QA, and expects 6-12 years of professional experience. Key Responsibilities Design, develop and maintain backend services and APIs in PHP and Python. Build responsive, maintainable user interfaces in React and VueJS. Design MySQL schemas, write efficient queries and manage migrations. Write clean, tested, well-documented code and review the code of others. Diagnose and fix performance, reliability and security issues in production. Estimate and plan work, break down requirements and deliver on commitments. Mentor junior and mid-level engineers and contribute to technical decisions. Required Skills 6–12 years of professional software development, building production web applications. PHP: 6+ years of production PHP; modern PHP (7.4 and 8.x), object-oriented design, Composer, error handling, a framework such as Laravel, Symfony or CodeIgniter, and unit testing with PHPUnit. React / VueJS: 3+ years building production UIs; hooks and component design, state management, routing, API integration, performance and accessibility basics; comfortable with TypeScript. MySQL: schema design and normalisation, indexing, query optimisation, transactions, joins, stored procedures and safe migrations, multi-tenancy. Python: 3+ years of Python 3; APIs, scripts and background jobs with a framework such as FastAPI, Flask or Django, and testing with pytest. REST API design and integration, and JSON-based data exchange. Git workflows, code review and CI practices. Ownership of features from requirements to production, with sound design judgement and clear written proactive communication. Strong collaboration with designers and product managers; asks clarifying questions before building. Good To Have Skills Hands-on experience with CI/CD pipelines (GitHub Actions, Jenkins or GitLab CI) to build, test and release your own services. Containerisation with Docker and comfort working in Linux environments. Some experience on Ruby on rails. Preferred Qualifications Bachelor's degree in Computer Science, Engineering or equivalent practical experience. Benefits &amp; Perks That Support You Onit offers a comprehensive total rewards package designed to support the whole employee at work and beyond: Health Coverage: Employee and immediate family members. Time Away: Flexible paid time off and 10 company paid holidays annually. Family Support: Exceptional paid leave for birth parents, non-birth parents, and caregivers. Onit also offers surrogacy and adoption reimbursement. Income Protection: 100% employer-paid life and disability insurance. Additional Coverage Options: Voluntary benefits including hospital indemnity, critical illness, accident . Tax-Advantaged Accounts: Flexi, NPS . Community Engagement: One paid volunteer day each year to give back to the community. Our Commitment to Applicants We know that not everyone will check every box in a job description. At Onit, we value diversity, inclusion, and authenticity. If you’re excited about this role but your experience doesn’t align perfectly with every qualification, we encourage you to apply. You may be exactly who we’re looking for. Onit Values Customer First - Customer success is our success. We deliver value, listen, and act on customer needs. Purposeful Innovation - Innovation fuels our growth. We harness creativity to solve problems and lead with the intentions and expertise. Win as One - Teamwork is how we win. We are accountable, act with integrity, and communicate openly. Intentional Growth - Our people are the difference. We create an environment with compelling work, impactful contributions, and career growth. We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at Onit by 2x See who you know",
+      "score": 28,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "REST",
+        "Docker",
+        "Jenkins",
+        "CI/CD",
+        "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Front-End Developer (React / TypeScript)",
+      "company": "Tesslogs IT Solutions",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/front-end-developer-react-typescript-at-tesslogs-it-solutions-4503166799",
+      "postedAt": "2026-12-22",
+      "jobId": "4503166799",
       "description": "",
       "score": 26,
       "matchedSkills": [
         "React",
+        "TypeScript"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Solution Architect and Engineering Lead",
+      "company": "MTechZilla",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/solution-architect-and-engineering-lead-at-mtechzilla-4504432963",
+      "postedAt": "2026-12-21",
+      "jobId": "4504432963",
+      "description": "Solution Architect and Engineering Lead MTechZilla Pune Division, Maharashtra, India 16 hours ago Be among the first 25 applicants See who MTechZilla has hired for this role Apply Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . MTechZilla is a software and AI engineering company for connected products. Hardware makers and software companies that build for hardware bring us in to build the cloud platforms, web and mobile apps, device integrations, and AI features around their products. We are a team of 30+ in India, working mainly with global clients. We have delivered 40+ products. We are an AWS Select Tier partner, GDPR compliant, SOC 2 Type 2 compliant, and a member of the Open Charge Alliance, the OPC Foundation, and the OpenADR Alliance. We are moving to outcome-based engagements. We commit to a result, a timeline, and a price, not to a number of hours. That only works when the person who scopes the work also answers for how it is delivered. This role is that person. You will join client conversations as our solution architect and engineering lead, turn a business problem into a solution and an estimate, and defend that solution to the client’s CTO. Once the work is won, you will lead the tech leads and team who deliver it. Who this role fits This role fits you if: You are a technical architect, engineering manager, or senior tech lead at an agency, startup, or product company of 20 to 200 people. You wrote production code within the last four years. You already design solutions, size the work, and talk to clients yourself. You want to own a result from the first client call to the final release. It does not fit you if: You have spent your whole career in large IT services companies. You manage through layers of leads or a project management office. Your work is mostly tracking, reporting, and running ceremonies. You want to write code for most of the week. Requirements What you will be responsible forDesign solutions and win the work (about 40% of your time) Every quotation we send depends on this part of the role. Join discovery calls with our growth team as the technical lead. Turn a business problem into a clear scope, phases, a timeline, and an estimate. Many buyers know their problem well but not the technology. Write the PRD for each qualified lead: functional and non-functional requirements, assumptions, and open questions for the client. Defend the solution to the client’s CTO: architecture, tech stack, integrations, security, and hosting. Write the technical section of each quotation: scope, assumptions, exclusions, team, milestones, and risks. Own the estimates: effort, timeline, and AWS and third-party costs. Set the price together with our BDM. Write the SOW: scope, deliverables, milestones, and assumptions. Lead the engineering team (about 35%) Our tech leads run each project day to day. You are accountable for the outcome. Manage the tech leads and set their priorities. Own delivery outcomes on every project: scope, timeline, budget and quality. Review each project weekly: hours against estimate, risks and blockers. Review the user stories your tech leads write from the PRD before work starts. Make architecture decisions and unblock the team when a tech lead cannot. Handle client technical escalations. Join client calls at kickoff, milestone reviews, and escalations. Tech leads run the routine status calls. Approve change orders and changes to scope. Decide the team for each new project and own engineering hiring. Grow accounts and make us faster (about 15%) Spot follow-on work in existing accounts and propose it to the client. Build our solution playbook and an estimation model from past projects, so quotes get faster and more accurate. Build reusable components, skills, and accelerators for the kinds of work we do often. Write and represent MTechZilla (about 10%) Learn the new technology emerging in our industries, write about it, and bring it into the solutions you propose to clients. Write technical resources and case studies from our project work. Travel to industry events, meet prospects at our stand, and talk through their problems. Technical skills you need You do not need to write production code every day. You do need to design a system, judge whether an estimate is realistic, and hold a technical conversation with a client’s CTO. At least 5 years as a hands-on software engineer. Our stack, deep enough to design, challenge, and explain a solution: React and Next.js, React Native, Node.js, .NET, and AWS. System design: APIs, databases, authentication, scaling, and third-party integrations. Working knowledge of AI and data work: LLM features, data pipelines, and integration with ERPs and other business systems. Security and data protection basics, including GDPR for European clients. Daily use of Claude or other AI tools in your own work. Experience and qualificationsRequired 8 to 10 years of total experience, including at least 5 as a hands-on software engineer. In the last two years, you have run discovery with a client and written the solution and estimate yourself. One example you can walk us through of an estimate compared with what the project actually took. Experience leading a team of at least four engineers, including hiring. Experience working directly with clients in the US, Europe, or the Middle East. Clear written English, with a writing sample you can share, such as a PRD or a proposal. Bachelor’s degree in Computer Science, Engineering, IT, or a related field, or equivalent experience. Preferred You have shipped software for a connected product: IoT devices, EV charging, energy systems, industrial equipment, or fleets. Familiarity with protocols such as OCPP, MQTT, OpenADR, OCA, or OPC UA. Experience with fixed-price or outcome-based projects. Published technical writing or conference talks. What success looks like in your first 6 months Quotations go out without the CEO designing the solution or filling in the estimate. Every qualified lead gets a scope, a PRD, and an estimate from you. The CEO joins discovery calls only for the largest deals. Projects are delivered within 15% of their estimated effort and timeline. Tech leads bring escalations to you, and escalations to the CEO are the exception. A first version of the solution playbook and estimation model is in use. You have published two technical resources or case studies. Benefits Flexible schedule Health insurance Leave encashment Paid sick time Paid time off Provident Fund Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at MTechZilla by 2x See who you know",
+      "score": 23,
+      "matchedSkills": [
+        "React",
+        "Next.js",
         "Node"
       ],
       "excluded": false
     },
     {
-      "title": "Technical Architect | Node & React & AWS | Hybrid",
-      "company": "Bandhan Technologies",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/technical-architect-node-react-aws-hybrid-at-bandhan-technologies-4503616245",
-      "postedAt": "2026-12-20",
-      "jobId": "4503616245",
+      "title": "Sr. Full Stack Developer (.NET Core & Azure with Angular/ReactJS)",
+      "company": "Fint Solutions",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/sr-full-stack-developer-net-core-azure-with-angular-reactjs-at-fint-solutions-4503676310",
+      "postedAt": "2026-12-21",
+      "jobId": "4503676310",
       "description": "",
-      "score": 26,
+      "score": 20,
       "matchedSkills": [
-        "React",
-        "Node"
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Frontend Developer",
+      "company": "Accelon Consulting",
+      "location": "Pune District, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/react-frontend-developer-at-accelon-consulting-4505143825",
+      "postedAt": "2026-12-22",
+      "jobId": "4505143825",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "UI Lead - React Job",
+      "company": "YASH Technologies",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/ui-lead-react-job-at-yash-technologies-4504035461",
+      "postedAt": "2026-12-21",
+      "jobId": "4504035461",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Software Engineer - FE (React Native)",
+      "company": "Skillz",
+      "location": "Greater Bengaluru Area",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-fe-react-native-at-skillz-4496318918",
+      "postedAt": "2026-12-21",
+      "jobId": "4496318918",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
       ],
       "excluded": false
     },
@@ -59,9 +188,23 @@
       "title": "SDE I - Frontend (React + React Native)",
       "company": "Flexiple",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-%2B-react-native-at-flexiple-4504562648",
+      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-%2B-react-native-at-flexiple-4505155646",
+      "postedAt": "2026-12-22",
+      "jobId": "4505155646",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Software Engineer - FE (React Native)",
+      "company": "FIRY",
+      "location": "Greater Bengaluru Area",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-fe-react-native-at-firy-4496338237",
       "postedAt": "2026-12-21",
-      "jobId": "4504562648",
+      "jobId": "4496338237",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -73,9 +216,9 @@
       "title": "SDE I - Frontend (React)",
       "company": "Flexiple",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-at-flexiple-4504565486",
-      "postedAt": "2026-12-21",
-      "jobId": "4504565486",
+      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-at-flexiple-4505159429",
+      "postedAt": "2026-12-22",
+      "jobId": "4505159429",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -84,26 +227,12 @@
       "excluded": false
     },
     {
-      "title": "React Native Developer",
-      "company": "Real Jobs Consulting Services",
-      "location": "Greater Bengaluru Area",
-      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-real-jobs-consulting-services-4503657199",
-      "postedAt": "2026-12-21",
-      "jobId": "4503657199",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "React Native Developer",
-      "company": "Skild AI",
+      "title": "React Full Stack Developer",
+      "company": "Genpact",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-skild-ai-4374946439",
-      "postedAt": "2026-12-20",
-      "jobId": "4374946439",
+      "url": "https://in.linkedin.com/jobs/view/react-full-stack-developer-at-genpact-4504431323",
+      "postedAt": "2026-12-22",
+      "jobId": "4504431323",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -120,6 +249,78 @@
       "jobId": "4503662085",
       "description": "",
       "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "UI React Senior Developer- Assistant Vice President",
+      "company": "Citi",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/ui-react-senior-developer-assistant-vice-president-at-citi-4504044689",
+      "postedAt": "2026-12-21",
+      "jobId": "4504044689",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Full Stack Developer – React.js & Azure",
+      "company": "Arohana Tech Solutions Private Limited",
+      "location": "Greater Bengaluru Area",
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-developer-%E2%80%93-react-js-azure-at-arohana-tech-solutions-private-limited-4504433148",
+      "postedAt": "2026-12-22",
+      "jobId": "4504433148",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "TECHNICAL LEAD - React JS",
+      "company": "Happiest Minds Technologies",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/technical-lead-react-js-at-happiest-minds-technologies-4504855368",
+      "postedAt": "2026-12-21",
+      "jobId": "4504855368",
+      "description": "TECHNICAL LEAD - React JS Happiest Minds Technologies Pune Division, Maharashtra, India 16 hours ago Be among the first 25 applicants See who Happiest Minds Technologies has hired for this role Apply Join or sign in to find your next job Join to apply for the TECHNICAL LEAD - React JS role at Happiest Minds Technologies Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Senior Project Manager - Software Development Location: SMILES 6, Pune, India Years of Experience: 8-10 Years Job Summary: We are seeking an experienced Senior Project Manager to lead and manage software development projects from inception to completion. The ideal candidate will have a strong background in Agile methodologies and a proven track record of delivering high-quality software solutions. You will collaborate with cross-functional teams, including product owners and developers, to ensure project objectives are met on time and within scope. Responsibilities Lead and manage software development projects from inception to completion. Collaborate with product owners, developers, and other stakeholders to define project scope and objectives. Develop detailed project plans, including timelines, resource allocation, and risk management strategies. Monitor project progress and performance, making adjustments as necessary to ensure successful delivery. Facilitate regular project meetings and provide updates to stakeholders on project status. Ensure adherence to best practices in software development and project management methodologies. Identify and mitigate project risks and issues proactively. Foster a collaborative team environment and promote continuous improvement. Mandatory Skills Proficiency in React JS is a deal breaker. Strong experience with Fast API and Python. Excellent project management skills with a focus on Agile methodologies. Strong analytical and problem-solving abilities. Exceptional communication and interpersonal skills. Preferred Skills Experience with additional programming languages or frameworks. Knowledge of DevOps practices and tools. Familiarity with cloud platforms (e.g., AWS, Azure). Qualifications Bachelor's degree in Computer Science, Information Technology, or a related field. Project Management Professional (PMP) certification is a plus. Proven experience in managing software development projects in a fast-paced environment. React JS, Python Show more Show less Seniority level Not Applicable Employment type Full-time Industries Information Technology &amp; Services Referrals increase your chances of interviewing at Happiest Minds Technologies by 2x See who you know",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Intern-Technology",
+      "company": "Emerson",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/intern-technology-at-emerson-4505156164",
+      "postedAt": "2026-12-22",
+      "jobId": "4505156164",
+      "description": "Intern-Technology Emerson Noida, Uttar Pradesh, India 4 hours ago 172 applicants See who Emerson has hired for this role Apply Join or sign in to find your next job Join to apply for the Intern-Technology role at Emerson Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Job Description In This Role, Your Responsibilities Will Be: Product Development of Ovation DCS and its applications, Ovation Green SCADA, Productivity Tool, Protocol Simulator, Virtualization Installation, Configuration and Maintenance of test systems Continuous development of skill on DCS product components Coordination with product development team Maintain product quality testing within agreed schedule Who You Are: You promote high visibility of shared contributions to goals. You quickly and significantly take action in constantly evolving, unexpected situations. You actively seek input from pertinent sources to make timely and well-informed decisions. You handle the risk that comes with moving forward when the outcome is not certain. For This Role, You Will Need: Knowledge of Distributed Control System (DCS) or SCADA applications Knowledge of networking and its tools Basic Knowledge of Security Basic knowledge on virtualization Software Testing Lifecycle Programming languages (C#, C and C++) , Java, Blazor, React, WPF Scripting languages (Python, Batch file, VB, PowerShell, Html-CSS-JavaScript etc.) Computer system architecture Windows operating systems Preferred Qualifications That Set You Apart: Bachelor’s degree in Computer/IT/ Electronics/Electrical/Instrumentation/Power Engineering Basic knowledge of Development life cycle Able to work in a team Communicates Effectively Nimble Learning Creative and analytical approach to apply academic knowledge in product testing Our Culture &amp; Commitment to You: At Emerson, we prioritize a workplace where every employee is valued, respected, and empowered to grow. We foster an environment that encourages innovation, collaboration, and diverse perspectives—because we know that great ideas come from great teams. Our commitment to ongoing career development and growing an inclusive culture ensures you have the support to thrive. Whether through mentorship, training, or leadership opportunities, we invest in your success so you can make a lasting impact. We believe diverse teams, working together are key to driving growth and delivering business results. We recognize the importance of employee wellbeing. We prioritize providing competitive benefits plans, a variety of medical insurance plans, Employee Assistance Program, employee resource groups, recognition, and much more. Our culture offers flexible time off plans, including paid parental leave (maternal and paternal), vacation and holiday leave. About Us WHY EMERSON Our Commitment to Our People At Emerson, we are motivated by a spirit of collaboration that helps our diverse, multicultural teams across the world drive innovation that makes the world healthier, safer, smarter, and more sustainable. And we want you to join us in our bold aspiration. We have built an engaged community of inquisitive, dedicated people who thrive knowing they are welcomed, trusted, celebrated, and empowered to solve the world’s most complex problems — for our customers, our communities, and the planet. You’ll contribute to this vital work while further developing your skills through our award-winning employee development programs. We are a proud corporate citizen in every city where we operate and are committed to our people, our communities, and the world at large. We take this responsibility seriously and strive to make a positive impact through every endeavor. At Emerson, you’ll see firsthand that our people are at the center of everything we do. So, let’s go. Let’s think differently. Learn, collaborate, and grow. Seek opportunity. Push boundaries. Be empowered to make things better. Speed up to break through. Let’s go, together. Accessibility Assistance or Accommodation If you have a disability and are having difficulty accessing or using this website to apply for a position, please contact: idisability.administrator@emerson.com . About Emerson Emerson is a global leader in automation technology and software. Through our deep domain expertise and legacy of flawless execution, Emerson helps customers in critical industries like life sciences, energy, power and renewables, chemical and advanced factory automation operate more sustainably while improving productivity, energy security and reliability. With global operations and a comprehensive portfolio of software and technology, we are helping companies implement digital transformation to measurably improve their operations, conserve valuable resources and enhance their safety. We offer equitable opportunities, celebrate diversity, and embrace challenges with confidence that, together, we can make an impact across a broad spectrum of countries and industries. Whether you’re an established professional looking for a career change, an undergraduate student exploring possibilities, or a recent graduate with an advanced degree, you’ll find your chance to make a difference with Emerson. Join our team – let’s go! No calls or agencies please. Show more Show less Seniority level Not Applicable Employment type Part-time Industries Automation Machinery Manufacturing Referrals increase your chances of interviewing at Emerson by 2x See who you know",
+      "score": 16,
+      "matchedSkills": [
+        "React",
+        "JavaScript",
+        "HTML"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "MERN Stack Developer Internship in Noida",
+      "company": "MeeTri Infotech",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/mern-stack-developer-internship-in-noida-at-meetri-infotech-4505123397",
+      "postedAt": "2026-12-22",
+      "jobId": "4505123397",
+      "description": "MERN Stack Developer Internship in Noida MeeTri Infotech Noida, Uttar Pradesh, India 10 hours ago Over 200 applicants See who MeeTri Infotech has hired for this role Apply Join or sign in to find your next job Join to apply for the MERN Stack Developer Internship in Noida role at MeeTri Infotech Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Selected Intern's Day-to-day Responsibilities Include Develop new user-facing features using React.js. Build reusable components and front-end libraries for future use. Translate designs and wireframes into high-quality code. Optimize components for maximum performance across a vast array of web-capable devices and browsers. About Company: Meetri is a software services company that is diversifying globally, and a provider of information technology services and business solutions. We leverage deep industry and functional expertise and leading technology practices to help clients transform their highest-value business processes and improve their business performance. Meetri is led by a team of seasoned executives with extensive experience, industry knowledge, and technology expertise. Our management team is committed to excellence in customer satisfaction, technical innovation, and partnering with best-of-breed technology and distribution partners. Our vision is to achieve global IT services leadership in providing value-added high-quality IT solutions to our clients in selected horizontal and vertical segments by combining technology skills, domain expertise, process focus, and a commitment to long-term client relationships. Show more Show less Seniority level Internship Employment type Internship Industries Software Development and Higher Education Referrals increase your chances of interviewing at MeeTri Infotech by 2x See who you know",
+      "score": 10,
       "matchedSkills": [
         "React"
       ],
