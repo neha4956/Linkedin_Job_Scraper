@@ -1,147 +1,78 @@
 {
-  "generatedAt": "2026-12-25T11:07:59.127Z",
-  "totalScraped": 347,
-  "totalMatched": 10,
+  "generatedAt": "2026-12-26T10:38:55.597Z",
+  "totalScraped": 305,
+  "totalMatched": 7,
   "jobs": [
     {
-      "title": "Senior Fullstack Engineer (ReactJS & .NetCore)",
-      "company": "3Pillar",
-      "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-fullstack-engineer-reactjs-netcore-at-3pillar-4506178142",
-      "postedAt": "2026-12-24",
-      "jobId": "4506178142",
-      "description": "Senior Fullstack Engineer (ReactJS &amp; .NetCore) 3Pillar Noida, Uttar Pradesh, India 23 hours ago 61 applicants See who 3Pillar has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Fullstack Engineer (ReactJS &amp; .NetCore) role at 3Pillar Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Senior Fullstack Engineer (ReactJS &amp; .NetCore) at 3Pillar Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Embark on an exciting journey into the realm of software development with 3Pillar! We extend an invitation for you to join our team and gear up for a thrilling adventure. At 3Pillar, our focus is on crafting cutting-edge technologies that revolutionize industries. As a Software Engineer, you'll play a vital role in our dynamic team, contributing to exciting projects that redefine urban living, establish new media channels for enterprise companies, or drive innovation in healthcare. This opportunity goes beyond code – it's about creating epic solutions that leave a lasting impression in the market. If your passion for programming fuels your drive to make a real-world impact, consider this your pass to the captivating world of Product Development! Key Responsibilities Craft client code that is not just efficient but also performant, testable, scalable, secure, and of the highest quality. Provide accurate status tracking, reporting, and estimation using project methods and tools. Gather requirements, validate their understanding amongst the team, and create and maintain relevant documentation. Execute activities within the current methodology and uphold the highest quality standards. Foster collaboration with fellow engineers, designers, and managers to comprehend user pain points and iterate on solutions that drive client success. Take ownership of projects, from technical design to a successful launch. Minimum Qualifications Demonstrated expertise with specified technologies. Frontend ReactJS/NextJS, Redux (minimum 5+ years) Typescript (minimum 3+ years) Material UI, Tailwind CSS (minimum 3+ years) Unit Testing - Jest, React Testing Library (Good to have) Backend .NET Core API (minimum 2+ years) SQL (minimum 2+ years) Unit Testing - NUnit Good to have - Docker, MongoDB, Microservices architecture Experience in engineering software systems of medium-to-large scope and complexity. Familiarity with Agile software development methodologies. Experience in building frontend/backend applications at scale. Proficiency in the English language. Additional Experience Desired Knowledge of source control tools. Understanding of Software Development Life Cycle (SDLC). Proficiency in Object-Oriented Programming (inheritance, polymorphism, classes, instances, properties). Knowledge of protocols like HTTP, and serialization formats like JSON and XML. Knowledge of document databases. Experience with Unit testing. What is it like working for 3Pillar Global? At 3Pillar, We Offer a World Of Opportunity Imagine a flexible work environment – whether it's the office, your home, or a blend of both. From interviews to onboarding, we embody a remote-first approach. You will be part of a global team , learning from top talent around the world and across cultures, speaking English everyday. Our global workforce enables our team to leverage global resources to accomplish our work in efficient and effective teams. We’re big on your well-being – as a company, we spend a whole trimester in our annual cycle focused on wellbeing. Whether it is taking advantage of fitness offerings, mental health plans (country-dependent), or simply leveraging generous time off, we want all of our team members operating at their best. Our professional services model enables us to accelerate career growth and development opportunities - across projects, offerings, and industries. We are an equal opportunity employer. It goes without saying that we live by values like Intrinsic Dignity and Open Collaboration to create cutting-edge technology AND reinforce our commitment to diversity - globally and locally. Join us and be a part of a global tech community! 🌍💼 Check out our Linkedin site and Careers page to learn more about what it’s like to be part of our #oneteam! Thank you! Talent Acquisition Team Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at 3Pillar by 2x See who you know",
-      "score": 51,
+      "title": "Full Stack Software Engineer, Staff",
+      "company": "Qualcomm",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-software-engineer-staff-at-qualcomm-4481348984",
+      "postedAt": "2026-12-25",
+      "jobId": "4481348984",
+      "description": "Full Stack Software Engineer, Staff Qualcomm Bengaluru, Karnataka, India 22 hours ago Over 200 applicants See who Qualcomm has hired for this role Apply Join or sign in to find your next job Join to apply for the Full Stack Software Engineer, Staff role at Qualcomm Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Company Qualcomm India Private Limited Job Area Engineering Group, Engineering Group &gt; Hardware Engineering General Summary Job Description Qualcomm's CAD Infrastructure team develops and operates mission-critical engineering platforms used by thousands of engineers across CPU, DSP, AI, SoC, Physical Design, Verification, and Software organizations. We are seeking a Senior Full Stack Software Engineer to design, build, and scale modern web applications, automation platforms, data services, and AI-enabled solutions that improve engineering productivity across the company. This role is ideal for an experienced engineer who enjoys working across the full technology stack—from intuitive front-end user experiences to highly scalable backend services, cloud-native infrastructure, data platforms, and AI-driven workflows. You will collaborate closely with engineering teams, technical program managers, DevOps engineers, and infrastructure architects to deliver tools that are used daily by Qualcomm's engineering community. Minimum Qualifications Bachelor's degree in Computer Science, Electrical/Electronics Engineering, Engineering, or related field and 4+ years of Hardware Engineering or related work experience. OR Master's degree in Computer Science, Electrical/Electronics Engineering, Engineering, or related field and 3+ years of Hardware Engineering or related work experience. OR PhD in Computer Science, Electrical/Electronics Engineering, Engineering, or related field and 2+ years of Hardware Engineering or related work experience. Responsibilities Design, develop, and maintain enterprise-grade full stack applications used across engineering organizations. Build modern web UIs using React, TypeScript, and modern frontend frameworks. Develop scalable backend services and APIs using Python, Node.js, FastAPI, Express, or similar technologies. Design and implement RESTful and GraphQL APIs. Build and optimize large-scale data platforms leveraging SQL and NoSQL databases. Develop automation workflows for engineering productivity, infrastructure management, analytics, and reporting. Partner with infrastructure teams to deploy and operate applications in Kubernetes and containerized environments. Build dashboards, reporting platforms, and data visualization tools. Integrate AI/ML and LLM technologies into internal engineering workflows where applicable. Drive software architecture discussions, technical design reviews, and best practices. Mentor junior engineers and contribute to engineering excellence across the team. Troubleshoot performance, scalability, reliability, and security issues in production environments. Collaborate with cross-functional teams to translate business and engineering requirements into technical solutions. Required Qualifications Bachelor's, Master's, or PhD in Computer Science, Computer Engineering, or related field. 8+ years of professional software development experience. Strong experience building and deploying full stack web applications. Expert-level programming skills in Python. Strong experience with JavaScript/TypeScript and Node.js. Experience developing modern front-end applications using React. Experience building REST APIs and microservices. Strong understanding of software design patterns, object-oriented programming, and distributed systems. Experience with relational databases such as PostgreSQL, MySQL, or SQL Server. Experience with NoSQL databases such as MongoDB. Experience with Git-based development workflows. Experience working in Linux environments. Strong debugging, performance tuning, and problem-solving skills. Excellent communication and collaboration skills. Preferred Qualifications Experience supporting EDA, CAD, semiconductor design, verification, or high-performance computing environments. Experience with Kubernetes, Docker, Rancher, or cloud-native platforms. Experience with CI/CD pipelines and DevOps practices. Experience with message brokers such as RabbitMQ, Kafka, or similar technologies. Experience building data analytics and reporting solutions. Experience with Elasticsearch, Kibana, Splunk, or observability platforms. Experience with LSF, Slurm, or distributed job scheduling systems. Experience developing AI/LLM-powered applications and integrations. Experience with authentication frameworks such as OAuth2, SAML, LDAP, or Active Directory. Experience leading technical projects and mentoring engineers. Technical Skills Front End React TypeScript JavaScript (ES6+) Redux / Zustand HTML5 CSS3 Material UI / AG Grid Modern UI/UX design principles Back End Python FastAPI Node.js Express.js REST APIs GraphQL Databases MongoDB PostgreSQL MySQL Redis Infrastructure &amp; DevOps Kubernetes Docker Git CI/CD Pipelines Linux Terraform (preferred) Data &amp; Analytics SQL Elasticsearch Kibana Splunk Data Pipelines AI &amp; Emerging Technologies LLM Integration RAG Architectures Agentic AI Systems Vector Databases What Success Looks Like Deliver highly scalable platforms used by thousands of engineers. Increase engineering productivity through automation and self-service solutions. Improve reliability, performance, and observability of critical infrastructure services. Lead architectural decisions for next-generation CAD infrastructure platforms. Mentor engineers and elevate engineering standards across the organization. Why Qualcomm CAD Infrastructure? Join a team responsible for building the platforms that enable Qualcomm's world-class semiconductor and AI products. Your work will directly impact engineering efficiency, design productivity, and innovation across multiple generations of Snapdragon and other leading technologies. Applicants : Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here. Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries). Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. To all Staffing and Recruiting Agencies : Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. If you would like more information about this role, please contact Qualcomm Careers. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Semiconductor Manufacturing Referrals increase your chances of interviewing at Qualcomm by 2x See who you know",
+      "score": 56,
       "matchedSkills": [
         "React",
         "Redux",
+        "JavaScript",
         "TypeScript",
-        "Tailwind",
+        "HTML",
+        "Node",
+        "Express",
+        "REST",
+        "GraphQL",
         "Docker",
+        "Kubernetes",
+        "CI/CD",
         "SQL",
-        "MongoDB",
-        "Jest",
-        "Testing Library"
+        "MongoDB"
       ],
       "excluded": false
     },
     {
-      "title": "Senior Software Engineer",
-      "company": "Thales",
-      "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-thales-4506340186",
+      "title": "Senior Full Stack Software Engineer – Node.js, TypeScript & React/Angular | 8+ Years | Bengaluru",
+      "company": "YMinds.AI",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-software-engineer-%E2%80%93-node-js-typescript-react-angular-8%2B-years-bengaluru-at-yminds-ai-4506399242",
+      "postedAt": "2026-12-26",
+      "jobId": "4506399242",
+      "description": "",
+      "score": 32,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Node"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Developer II - Software Engineering(FullStack Developer)",
+      "company": "UST",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/developer-ii-software-engineering-fullstack-developer-at-ust-4433957443",
       "postedAt": "2026-12-25",
-      "jobId": "4506340186",
-      "description": "Senior Software Engineer Thales Noida, Uttar Pradesh, India 5 hours ago 120 applicants See who Thales has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Software Engineer role at Thales Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Senior Software Engineer at Thales Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Location: Noida Berger Tower, India Thales is a global technology leader trusted by governments, institutions, and enterprises to tackle their most demanding challenges. From quantum applications and artificial intelligence to cybersecurity and 6G innovation, our solutions empower critical decisions rooted in human intelligence. Operating at the forefront of aerospace and space, cybersecurity and digital identity, we’re driven by a mission to build a future we can all trust. Present in India since 1953, Thales is headquartered in Noida and has other operational offices and sites spread across Delhi, Gurugram, Bengaluru and Mumbai, among others. Over 2200 employees are working with Thales and its joint ventures in India. Since the beginning, Thales has been playing an essential role in India’s growth story by sharing its technologies and expertise in Defence, Aerospace and Cyber &amp; Digital sectors. Thales has two engineering competence centres in India - one in Noida focused on Cyber &amp; Digital business, while the one in Bengaluru focuses on hardware, software and systems engineering capabilities for both the civil and defence sectors, serving global needs. The Group has also established an MRO (Maintenance, Repair &amp; Overhaul) facility in Gurugram to provide comprehensive avionics maintenance and repair services to Indian airlines and support the growth of the local aviation industry. Job Summary As a Java Full Stack - SSE , you will be expected to work as a self-driven individual contributor with strong ownership of end-to-end design, development, and delivery of product features across both backend and frontend layers. You should be hands-on in Java-based backend services, REST APIs, microservices, cloud-native deployments, and modern frontend development using frameworks such as React or Angular. Along with independent technical contribution, the role requires mentoring junior engineers in the team, guiding implementation decisions, reviewing code, ensuring secure and high-quality delivery, supporting customer escalations, and driving innovation through PoCs and continuous improvements. Job Requirement And Responsibilities The Java Full Stack Technical - SSE will be responsible for independently leading product feature development across backend and frontend layers, including design, implementation, validation, and delivery of scalable software applications and systems. The candidate should be hands-on and technically strong enough to contribute as an individual contributor while also providing technical leadership, design direction, code reviews, and guidance to the team. Mandatory experience is required in both backend engineering using Java, Spring Boot, REST APIs, microservices, databases, and cloud-native patterns, as well as frontend engineering using React or Angular, TypeScript/JavaScript, UI integration, and responsive web application development. You need to follow development processes and security processes, and will ensure the technical quality of the solution with UTs coverage and handle/identify security vulnerabilities. You will work on Customers escalated issues. You will get exposure to working on cutting-edge technologies and innovation events. Drive innovation by proposing, prototyping, and evaluating new technical solutions (PoCs), and contribute to continuous improvements in performance, scalability, and developer productivity. Contribute innovative ideas for technical improvements and processes. Technologies should not be a constraint for the right person; however, strong hands-on exposure to Java full stack development is mandatory. The role involves Java, Spring Boot, REST APIs, microservices, React or Angular, TypeScript/JavaScript, Kubernetes, and ownership of deployments and chart definitions for our applications. Job Knowledge, Skill And Qualifications Bachelor’s degree in Computer Science, Computer Engineering, Electronics and Communication, or a related discipline, with 3+ years of application development experience, including strong hands-on Java full stack development across backend and frontend technologies. Strong hands-on experience in designing and implementing REST API based backend applications using Java, Spring, and Spring Boot frameworks. Strong exposure to frontend technologies such as React or Angular is mandatory, with the ability to collaborate on UI architecture, review frontend implementation, and ensure seamless integration with backend services. Core knowledge in Data Structures, OOPS, Solid design principles, and common Design Patterns is must. Working exposure to any cloud stack (GCP, AWS) is must. Leveraging AI in routine work or personal POCs will be an added advantage. Exposure to Cloud and Kubernetes-based applications will be an important factor. The ideal candidate should be technology-agnostic, adaptable, and comfortable learning and working across different languages, frameworks, and platforms as required. Hands-on experience with a modern cloud-friendly programming language such as Python or Node.js. will be an added advantage. Experience in Unit Testing and any automation (BDD) framework will be nice to have. Good exposure to any relational database MSSQL or MySql. Exposure in Micro Services architecture and Docker based application will be an added advantage. What do we offer? At Thales we provide CAREERS and not only jobs. With Thales employing 80,000 employees in 68 countries our mobility policy enables thousands of employees each year to develop their careers at home and abroad, in their existing areas of expertise or by branching out into new fields. Together we believe that embracing flexibility is a smarter way of working. Great journeys start here, apply now! At Thales, we’re committed to fostering a workplace where respect, trust, collaboration, and passion drive everything we do. Here, you’ll feel empowered to bring your best self, thrive in a supportive culture, and love the work you do. Join us, and be part of a team reimagining technology to create solutions that truly make a difference – for a safer, greener, and more inclusive world. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Aviation and Aerospace Component Manufacturing and Defense and Space Manufacturing Referrals increase your chances of interviewing at Thales by 2x See who you know",
-      "score": 34,
+      "jobId": "4433957443",
+      "description": "Developer II - Software Engineering(FullStack Developer) UST Bengaluru, Karnataka, India 1 day ago Over 200 applicants See who UST has hired for this role Apply Join or sign in to find your next job Join to apply for the Developer II - Software Engineering(FullStack Developer) role at UST Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Role Description Developer II - Software Engineering Who We Are At UST, we help the world’s best organizations grow and succeed through transformation. Bringing together the right talent, tools, and ideas, we work with our client to co-create lasting change. Together, with over 26,000 employees in 25 countries, we build for boundless impact—touching billions of lives in the process. Visit us at . Job Responsibilities Bachelor's degree in Computer Science, Computer Engineering, Computer Science or related degree field 6 plus years of coding experience in Node JS, knowledge of NestJS and Jest frameworks is a plus Experience in designing and building APIs and microservices for large volumes applications Good knowledge of SQL databases (Postgres) and NoSQL databases (MongoDB) Experience in working with Gitlab Working knowledge of AWS cloud services (EKS, S3, RDS, DocumentDB, SQS, Kinesis) Experience with client-side UI technologies like NextJS, React JS, VueJS or similar frameworks is a plus Demonstrated knowledge of data structures and algorithms. Experience in designing foundations of Operational excellence and implementing. Provide on-call support for the platform and troubleshooting any issues that arise. Curiosity and passion to learn with a strong bias to action. What We Believe We’re proud to embrace the same values that have shaped UST since the beginning. Since day one, we’ve been building enduring relationships and a culture of integrity. And today, it's those same values that are inspiring us to encourage innovation from everyone, to champion diversity and inclusion and to place people at the center of everything we do. Humility We will listen, learn, be empathetic and help selflessly in our interactions with everyone. Humanity Through business, we will better the lives of those less fortunate than ourselves. Integrity We honor our commitments and act with responsibility in all our relationships. Equal Employment Opportunity Statement UST is an Equal Opportunity Employer. We believe that no one should be discriminated against because of their differences, such as age, disability, ethnicity, gender, gender identity and expression, religion or sexual orientation All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, veteran status, sexual orientation, gender identity or expression, genetic information, marital status, citizenship status or any other basis as protected by federal, state, or local law. UST reserves the right to periodically redefine your roles and responsibilities based on the requirements of the organization and/or your performance. To support and promote the values of UST. Comply with all Company policies and procedures Skills nodejs,api development,javascript,asynchronous programming,database management,json Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at UST by 2x See who you know",
+      "score": 28,
       "matchedSkills": [
         "React",
         "JavaScript",
-        "TypeScript",
         "Node",
-        "REST",
-        "Docker",
-        "Kubernetes",
-        "GCP",
-        "SQL"
+        "Express",
+        "SQL",
+        "MongoDB",
+        "Jest"
       ],
       "excluded": false
     },
     {
-      "title": "Full Stack Engineer (node.js & react.js)",
-      "company": "Bandhan Technologies",
-      "location": "Greater Bengaluru Area",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-node-js-react-js-at-bandhan-technologies-4504993498",
-      "postedAt": "2026-12-24",
-      "jobId": "4504993498",
-      "description": "",
-      "score": 26,
-      "matchedSkills": [
-        "React",
-        "Node"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Auth0 CIAM Developer – Terraform / React / GCP (Contract) | JR 1509081",
-      "company": "Spydra",
+      "title": "Full Stack Engineer(React)",
+      "company": "algoleap",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/auth0-ciam-developer-%E2%80%93-terraform-react-gcp-contract-jr-1509081-at-spydra-4504245834",
-      "postedAt": "2026-12-25",
-      "jobId": "4504245834",
-      "description": "",
-      "score": 26,
-      "matchedSkills": [
-        "React",
-        "GCP"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Software Engineer (Full Stack)",
-      "company": "Flexiple",
-      "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-full-stack-at-flexiple-4506199712",
-      "postedAt": "2026-12-24",
-      "jobId": "4506199712",
-      "description": "Software Engineer (Full Stack) Flexiple Noida, Uttar Pradesh, India 16 hours ago 120 applicants See who Flexiple has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer (Full Stack) role at Flexiple Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Engineer (Full Stack) at Flexiple Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Direct message the job poster from Flexiple Suvansh Bansal Suvansh Bansal Hiring for a fintech company — via Flexiple, the recruiting partner on this role. Job Roles &amp; Responsibilities Build and ship end-to-end features across frontend and backend for the company's web products and internal tools Design APIs, data models and integrations that support content, community and event experiences Own features from spec to production: implementation, testing, deployment and monitoring Work directly with founders, content and design teams to turn ideas into shipped product quickly Improve performance, reliability and developer workflows as the engineering function grows Ideal Candidate Profile 2-4 years of hands-on software engineering experience at a product company Strong fundamentals in one modern frontend stack (e.g. React, Next.js, Angular, Vue) and one backend stack (e.g. Node.js, Python, Java, Go) Shipped full-stack features to real users, with clear ownership of outcomes Comfortable in a small, fast-moving team where you wear multiple hats Startup experience (angel/seed through late-stage funded) is a strong plus Based in or willing to work from Noida (Delhi NCR) Originally posted on: 28 Sept 2026 Show more Show less Seniority level Associate Employment type Full-time Industries Staffing and Recruiting Referrals increase your chances of interviewing at Flexiple by 2x See who you know",
-      "score": 23,
-      "matchedSkills": [
-        "React",
-        "Next.js",
-        "Node"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Mega WalkIn Drive - PHP, Drupal with ReactJs",
-      "company": "HCLTech",
-      "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/mega-walkin-drive-php-drupal-with-reactjs-at-hcltech-4504219170",
-      "postedAt": "2026-12-24",
-      "jobId": "4504219170",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "SDE I - Frontend (React)",
-      "company": "Flexiple",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-at-flexiple-4506350158",
-      "postedAt": "2026-12-25",
-      "jobId": "4506350158",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "React + Developer | 8+ Years",
-      "company": "Innova ESI",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/react-%2B-developer-8%2B-years-at-innova-esi-4506180046",
-      "postedAt": "2026-12-24",
-      "jobId": "4506180046",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Engineer, Frontend Full-stack - .NET / React [T500-31797]",
-      "company": "Talent500",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-engineer-frontend-full-stack-net-react-t500-31797-at-talent500-4506175524",
-      "postedAt": "2026-12-24",
-      "jobId": "4506175524",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-react-at-algoleap-4504279838",
+      "postedAt": "2026-12-26",
+      "jobId": "4504279838",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -160,6 +91,37 @@
       "score": 20,
       "matchedSkills": [
         "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "SDE I - Frontend (React)",
+      "company": "Flexiple",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-at-flexiple-4506389531",
+      "postedAt": "2026-12-26",
+      "jobId": "4506389531",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "GE HealthCare",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-ge-healthcare-4489962679",
+      "postedAt": "2026-12-25",
+      "jobId": "4489962679",
+      "description": "Senior Software Engineer GE HealthCare Bengaluru, Karnataka, India 22 hours ago Over 200 applicants See who GE HealthCare has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Software Engineer role at GE HealthCare Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Job Description Summary As a Full Stack Software Engineer, you will be responsible for implementation of one or more modules, subsystems, or services for Ultrasound Digital. In addition, you will focus on activities to improve software quality and development methodologies. In this role, you will be part of a digital group focusing on cloud application development that derives value from machine and clinical data coming from our medical devices. AIS Digital is an exciting group that works on cutting edge digital technologies like ML, IoT, Cloud infrastructure and Device Software. GE Healthcare is a leading global medical technology and digital solutions innovator. Our mission is to improve lives in the moments that matter. Unlock your ambition, turn ideas into world-changing realities, and join an organization where every voice makes a difference, and every difference builds a healthier world. Job Description Key Responsibilities: As a Full Stack Software Engineer, You Will Analyze, design and develop a high quality modules/user stories supporting multiple browsers like chrome, safari, Mozilla, Edge, IE11 etc and supporting Web and mobile applications Creating a website and application design mock-ups with enhanced UI features Presenting updated front-end designs for final sign-off. Full stack development for the UI and backend Debugging code errors and troubleshooting software issues. Conducting live application tests and tweaks. Updating web applications in line with user trends. Qualification/ Requirement Bachelor’s Degree in Computer Science or in “STEM” Majors (Science, Technology, Engineering and Math). 4+ years of experience in software development. Must Have Skills In-depth knowledge of user interface models, application design, website functionality, Java 4+ years of exp in building UI applications in VUE.JS, React JS, Java script, JQuery, HTML5, CSS3, etc Experience in Vue.js framework and its core principles such as components, reactivity, and the virtual DOM Vue.js ecosystem including Vue CLI, Vuex, Vue Router, and Nuxtjs Experience in Micro-frontend, Experience using CSS tools and frameworks such as Bootstrap and Semantic UI Experience in development of applications based on Java, Spring Boot platform Good knowledge in delivering standard, compliant (W3C, XHTML) and accessible (WCAG, 508) websites. Preferred Skills Exp in other UI technologies like AngularJS Experience and best practices for designing, publishing, documenting, analysing, and managing APIs to drive consumption, collaboration, and internal/external reuse. Understanding of CI/CD build environment Experience with Automated unit test (i.e., JUnit, Mocking frameworks), Test Driven Development (TDD), and Behaviour-driven development (BDD) (i.e., Cucumber). Understanding of Data Analytics and Visualization Tools (i.e., Tableau, Spotfire) will be an added value Experience in health care domain and healthcare protocols and standards (i.e., DICOM, Hl7, FHIR) will be of added value Inclusion and Diversity GE Healthcare is an Equal Opportunity Employer where inclusion matters. Employment decisions are made without regard to race, color, religion, national or ethnic origin, sex, sexual orientation, gender identity or expression, age, disability, protected veteran status or other characteristics protected by law. We expect all employees to live and breathe our behaviors: to act with humility and build trust; lead with transparency; deliver with focus, and drive ownership – always with unyielding integrity. Our total rewards are designed to unlock your ambition by giving you the boost and flexibility you need to turn your ideas into world-changing realities. Our salary and benefits are everything you’d expect from an organization with global strength and scale, and you’ll be surrounded by career opportunities in a culture that fosters care, collaboration and support. #Everyroleisvital Additional Information Relocation Assistance Provided: Yes Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Hospitals and Health Care Referrals increase your chances of interviewing at GE HealthCare by 2x See who you know",
+      "score": 19,
+      "matchedSkills": [
+        "React",
+        "HTML",
+        "Express",
+        "CI/CD"
       ],
       "excluded": false
     }
