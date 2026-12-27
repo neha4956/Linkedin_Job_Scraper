@@ -1,127 +1,80 @@
 {
-  "generatedAt": "2026-12-26T10:38:55.597Z",
-  "totalScraped": 305,
-  "totalMatched": 7,
+  "generatedAt": "2026-12-27T10:48:33.411Z",
+  "totalScraped": 290,
+  "totalMatched": 5,
   "jobs": [
     {
-      "title": "Full Stack Software Engineer, Staff",
-      "company": "Qualcomm",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-software-engineer-staff-at-qualcomm-4481348984",
-      "postedAt": "2026-12-25",
-      "jobId": "4481348984",
-      "description": "Full Stack Software Engineer, Staff Qualcomm Bengaluru, Karnataka, India 22 hours ago Over 200 applicants See who Qualcomm has hired for this role Apply Join or sign in to find your next job Join to apply for the Full Stack Software Engineer, Staff role at Qualcomm Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Company Qualcomm India Private Limited Job Area Engineering Group, Engineering Group &gt; Hardware Engineering General Summary Job Description Qualcomm's CAD Infrastructure team develops and operates mission-critical engineering platforms used by thousands of engineers across CPU, DSP, AI, SoC, Physical Design, Verification, and Software organizations. We are seeking a Senior Full Stack Software Engineer to design, build, and scale modern web applications, automation platforms, data services, and AI-enabled solutions that improve engineering productivity across the company. This role is ideal for an experienced engineer who enjoys working across the full technology stack—from intuitive front-end user experiences to highly scalable backend services, cloud-native infrastructure, data platforms, and AI-driven workflows. You will collaborate closely with engineering teams, technical program managers, DevOps engineers, and infrastructure architects to deliver tools that are used daily by Qualcomm's engineering community. Minimum Qualifications Bachelor's degree in Computer Science, Electrical/Electronics Engineering, Engineering, or related field and 4+ years of Hardware Engineering or related work experience. OR Master's degree in Computer Science, Electrical/Electronics Engineering, Engineering, or related field and 3+ years of Hardware Engineering or related work experience. OR PhD in Computer Science, Electrical/Electronics Engineering, Engineering, or related field and 2+ years of Hardware Engineering or related work experience. Responsibilities Design, develop, and maintain enterprise-grade full stack applications used across engineering organizations. Build modern web UIs using React, TypeScript, and modern frontend frameworks. Develop scalable backend services and APIs using Python, Node.js, FastAPI, Express, or similar technologies. Design and implement RESTful and GraphQL APIs. Build and optimize large-scale data platforms leveraging SQL and NoSQL databases. Develop automation workflows for engineering productivity, infrastructure management, analytics, and reporting. Partner with infrastructure teams to deploy and operate applications in Kubernetes and containerized environments. Build dashboards, reporting platforms, and data visualization tools. Integrate AI/ML and LLM technologies into internal engineering workflows where applicable. Drive software architecture discussions, technical design reviews, and best practices. Mentor junior engineers and contribute to engineering excellence across the team. Troubleshoot performance, scalability, reliability, and security issues in production environments. Collaborate with cross-functional teams to translate business and engineering requirements into technical solutions. Required Qualifications Bachelor's, Master's, or PhD in Computer Science, Computer Engineering, or related field. 8+ years of professional software development experience. Strong experience building and deploying full stack web applications. Expert-level programming skills in Python. Strong experience with JavaScript/TypeScript and Node.js. Experience developing modern front-end applications using React. Experience building REST APIs and microservices. Strong understanding of software design patterns, object-oriented programming, and distributed systems. Experience with relational databases such as PostgreSQL, MySQL, or SQL Server. Experience with NoSQL databases such as MongoDB. Experience with Git-based development workflows. Experience working in Linux environments. Strong debugging, performance tuning, and problem-solving skills. Excellent communication and collaboration skills. Preferred Qualifications Experience supporting EDA, CAD, semiconductor design, verification, or high-performance computing environments. Experience with Kubernetes, Docker, Rancher, or cloud-native platforms. Experience with CI/CD pipelines and DevOps practices. Experience with message brokers such as RabbitMQ, Kafka, or similar technologies. Experience building data analytics and reporting solutions. Experience with Elasticsearch, Kibana, Splunk, or observability platforms. Experience with LSF, Slurm, or distributed job scheduling systems. Experience developing AI/LLM-powered applications and integrations. Experience with authentication frameworks such as OAuth2, SAML, LDAP, or Active Directory. Experience leading technical projects and mentoring engineers. Technical Skills Front End React TypeScript JavaScript (ES6+) Redux / Zustand HTML5 CSS3 Material UI / AG Grid Modern UI/UX design principles Back End Python FastAPI Node.js Express.js REST APIs GraphQL Databases MongoDB PostgreSQL MySQL Redis Infrastructure &amp; DevOps Kubernetes Docker Git CI/CD Pipelines Linux Terraform (preferred) Data &amp; Analytics SQL Elasticsearch Kibana Splunk Data Pipelines AI &amp; Emerging Technologies LLM Integration RAG Architectures Agentic AI Systems Vector Databases What Success Looks Like Deliver highly scalable platforms used by thousands of engineers. Increase engineering productivity through automation and self-service solutions. Improve reliability, performance, and observability of critical infrastructure services. Lead architectural decisions for next-generation CAD infrastructure platforms. Mentor engineers and elevate engineering standards across the organization. Why Qualcomm CAD Infrastructure? Join a team responsible for building the platforms that enable Qualcomm's world-class semiconductor and AI products. Your work will directly impact engineering efficiency, design productivity, and innovation across multiple generations of Snapdragon and other leading technologies. Applicants : Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here. Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries). Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. To all Staffing and Recruiting Agencies : Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. If you would like more information about this role, please contact Qualcomm Careers. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Semiconductor Manufacturing Referrals increase your chances of interviewing at Qualcomm by 2x See who you know",
-      "score": 56,
+      "title": "Senior Frontend Developer with experience in Next.js, React.js, TypeScript, REST API, CI/CD, AWS",
+      "company": "Quest Global",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-frontend-developer-with-experience-in-next-js-react-js-typescript-rest-api-ci-cd-aws-at-quest-global-4505295592",
+      "postedAt": "2026-12-26",
+      "jobId": "4505295592",
+      "description": "",
+      "score": 58,
       "matchedSkills": [
         "React",
-        "Redux",
-        "JavaScript",
+        "Next.js",
         "TypeScript",
-        "HTML",
-        "Node",
-        "Express",
         "REST",
-        "GraphQL",
-        "Docker",
-        "Kubernetes",
-        "CI/CD",
-        "SQL",
-        "MongoDB"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Full Stack Software Engineer – Node.js, TypeScript & React/Angular | 8+ Years | Bengaluru",
-      "company": "YMinds.AI",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-software-engineer-%E2%80%93-node-js-typescript-react-angular-8%2B-years-bengaluru-at-yminds-ai-4506399242",
-      "postedAt": "2026-12-26",
-      "jobId": "4506399242",
-      "description": "",
-      "score": 32,
-      "matchedSkills": [
-        "React",
-        "TypeScript",
-        "Node"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Developer II - Software Engineering(FullStack Developer)",
-      "company": "UST",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/developer-ii-software-engineering-fullstack-developer-at-ust-4433957443",
-      "postedAt": "2026-12-25",
-      "jobId": "4433957443",
-      "description": "Developer II - Software Engineering(FullStack Developer) UST Bengaluru, Karnataka, India 1 day ago Over 200 applicants See who UST has hired for this role Apply Join or sign in to find your next job Join to apply for the Developer II - Software Engineering(FullStack Developer) role at UST Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Role Description Developer II - Software Engineering Who We Are At UST, we help the world’s best organizations grow and succeed through transformation. Bringing together the right talent, tools, and ideas, we work with our client to co-create lasting change. Together, with over 26,000 employees in 25 countries, we build for boundless impact—touching billions of lives in the process. Visit us at . Job Responsibilities Bachelor's degree in Computer Science, Computer Engineering, Computer Science or related degree field 6 plus years of coding experience in Node JS, knowledge of NestJS and Jest frameworks is a plus Experience in designing and building APIs and microservices for large volumes applications Good knowledge of SQL databases (Postgres) and NoSQL databases (MongoDB) Experience in working with Gitlab Working knowledge of AWS cloud services (EKS, S3, RDS, DocumentDB, SQS, Kinesis) Experience with client-side UI technologies like NextJS, React JS, VueJS or similar frameworks is a plus Demonstrated knowledge of data structures and algorithms. Experience in designing foundations of Operational excellence and implementing. Provide on-call support for the platform and troubleshooting any issues that arise. Curiosity and passion to learn with a strong bias to action. What We Believe We’re proud to embrace the same values that have shaped UST since the beginning. Since day one, we’ve been building enduring relationships and a culture of integrity. And today, it's those same values that are inspiring us to encourage innovation from everyone, to champion diversity and inclusion and to place people at the center of everything we do. Humility We will listen, learn, be empathetic and help selflessly in our interactions with everyone. Humanity Through business, we will better the lives of those less fortunate than ourselves. Integrity We honor our commitments and act with responsibility in all our relationships. Equal Employment Opportunity Statement UST is an Equal Opportunity Employer. We believe that no one should be discriminated against because of their differences, such as age, disability, ethnicity, gender, gender identity and expression, religion or sexual orientation All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, veteran status, sexual orientation, gender identity or expression, genetic information, marital status, citizenship status or any other basis as protected by federal, state, or local law. UST reserves the right to periodically redefine your roles and responsibilities based on the requirements of the organization and/or your performance. To support and promote the values of UST. Comply with all Company policies and procedures Skills nodejs,api development,javascript,asynchronous programming,database management,json Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at UST by 2x See who you know",
-      "score": 28,
-      "matchedSkills": [
-        "React",
-        "JavaScript",
-        "Node",
-        "Express",
-        "SQL",
-        "MongoDB",
-        "Jest"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Full Stack Engineer(React)",
-      "company": "algoleap",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-react-at-algoleap-4504279838",
-      "postedAt": "2026-12-26",
-      "jobId": "4504279838",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Software Engineer II (Full Stack Developer - C# and React)",
-      "company": "Cytel",
-      "location": "Pune City, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-ii-full-stack-developer-c%23-and-react-at-cytel-4506349332",
-      "postedAt": "2026-12-25",
-      "jobId": "4506349332",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "SDE I - Frontend (React)",
-      "company": "Flexiple",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-at-flexiple-4506389531",
-      "postedAt": "2026-12-26",
-      "jobId": "4506389531",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Software Engineer",
-      "company": "GE HealthCare",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-ge-healthcare-4489962679",
-      "postedAt": "2026-12-25",
-      "jobId": "4489962679",
-      "description": "Senior Software Engineer GE HealthCare Bengaluru, Karnataka, India 22 hours ago Over 200 applicants See who GE HealthCare has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Software Engineer role at GE HealthCare Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Job Description Summary As a Full Stack Software Engineer, you will be responsible for implementation of one or more modules, subsystems, or services for Ultrasound Digital. In addition, you will focus on activities to improve software quality and development methodologies. In this role, you will be part of a digital group focusing on cloud application development that derives value from machine and clinical data coming from our medical devices. AIS Digital is an exciting group that works on cutting edge digital technologies like ML, IoT, Cloud infrastructure and Device Software. GE Healthcare is a leading global medical technology and digital solutions innovator. Our mission is to improve lives in the moments that matter. Unlock your ambition, turn ideas into world-changing realities, and join an organization where every voice makes a difference, and every difference builds a healthier world. Job Description Key Responsibilities: As a Full Stack Software Engineer, You Will Analyze, design and develop a high quality modules/user stories supporting multiple browsers like chrome, safari, Mozilla, Edge, IE11 etc and supporting Web and mobile applications Creating a website and application design mock-ups with enhanced UI features Presenting updated front-end designs for final sign-off. Full stack development for the UI and backend Debugging code errors and troubleshooting software issues. Conducting live application tests and tweaks. Updating web applications in line with user trends. Qualification/ Requirement Bachelor’s Degree in Computer Science or in “STEM” Majors (Science, Technology, Engineering and Math). 4+ years of experience in software development. Must Have Skills In-depth knowledge of user interface models, application design, website functionality, Java 4+ years of exp in building UI applications in VUE.JS, React JS, Java script, JQuery, HTML5, CSS3, etc Experience in Vue.js framework and its core principles such as components, reactivity, and the virtual DOM Vue.js ecosystem including Vue CLI, Vuex, Vue Router, and Nuxtjs Experience in Micro-frontend, Experience using CSS tools and frameworks such as Bootstrap and Semantic UI Experience in development of applications based on Java, Spring Boot platform Good knowledge in delivering standard, compliant (W3C, XHTML) and accessible (WCAG, 508) websites. Preferred Skills Exp in other UI technologies like AngularJS Experience and best practices for designing, publishing, documenting, analysing, and managing APIs to drive consumption, collaboration, and internal/external reuse. Understanding of CI/CD build environment Experience with Automated unit test (i.e., JUnit, Mocking frameworks), Test Driven Development (TDD), and Behaviour-driven development (BDD) (i.e., Cucumber). Understanding of Data Analytics and Visualization Tools (i.e., Tableau, Spotfire) will be an added value Experience in health care domain and healthcare protocols and standards (i.e., DICOM, Hl7, FHIR) will be of added value Inclusion and Diversity GE Healthcare is an Equal Opportunity Employer where inclusion matters. Employment decisions are made without regard to race, color, religion, national or ethnic origin, sex, sexual orientation, gender identity or expression, age, disability, protected veteran status or other characteristics protected by law. We expect all employees to live and breathe our behaviors: to act with humility and build trust; lead with transparency; deliver with focus, and drive ownership – always with unyielding integrity. Our total rewards are designed to unlock your ambition by giving you the boost and flexibility you need to turn your ideas into world-changing realities. Our salary and benefits are everything you’d expect from an organization with global strength and scale, and you’ll be surrounded by career opportunities in a culture that fosters care, collaboration and support. #Everyroleisvital Additional Information Relocation Assistance Provided: Yes Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Hospitals and Health Care Referrals increase your chances of interviewing at GE HealthCare by 2x See who you know",
-      "score": 19,
-      "matchedSkills": [
-        "React",
-        "HTML",
-        "Express",
         "CI/CD"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Software Engineer - Frontend (React/TypeScript)",
+      "company": "Applied Materials India",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-frontend-react-typescript-at-applied-materials-india-4484381505",
+      "postedAt": "2026-12-26",
+      "jobId": "4484381505",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Software Engineer - React Native",
+      "company": "PhonePe",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-react-native-at-phonepe-4463008081",
+      "postedAt": "2026-12-26",
+      "jobId": "4463008081",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Software Engineer – .NET / React",
+      "company": "MegaNucleus",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-net-react-at-meganucleus-4504700426",
+      "postedAt": "2026-12-26",
+      "jobId": "4504700426",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Dot Net with React Full-Stack - Developer II - Software Engineering",
+      "company": "UST",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/dot-net-with-react-full-stack-developer-ii-software-engineering-at-ust-4488916668",
+      "postedAt": "2026-12-27",
+      "jobId": "4488916668",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
       ],
       "excluded": false
     }
