@@ -1,48 +1,47 @@
 {
-  "generatedAt": "2026-12-27T10:48:33.411Z",
-  "totalScraped": 290,
-  "totalMatched": 5,
+  "generatedAt": "2026-12-28T12:14:10.958Z",
+  "totalScraped": 294,
+  "totalMatched": 14,
   "jobs": [
     {
-      "title": "Senior Frontend Developer with experience in Next.js, React.js, TypeScript, REST API, CI/CD, AWS",
-      "company": "Quest Global",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-frontend-developer-with-experience-in-next-js-react-js-typescript-rest-api-ci-cd-aws-at-quest-global-4505295592",
-      "postedAt": "2026-12-26",
-      "jobId": "4505295592",
+      "title": "Frontend Engineer (Next.js | React | TypeScript |TailwindCSS)",
+      "company": "dentsu",
+      "location": "Bengaluru North, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/frontend-engineer-next-js-react-typescript-tailwindcss-at-dentsu-4503672578",
+      "postedAt": "2026-12-28",
+      "jobId": "4503672578",
       "description": "",
-      "score": 58,
+      "score": 52,
       "matchedSkills": [
         "React",
         "Next.js",
         "TypeScript",
-        "REST",
-        "CI/CD"
+        "Tailwind"
       ],
       "excluded": false
     },
     {
-      "title": "Senior Software Engineer - Frontend (React/TypeScript)",
-      "company": "Applied Materials India",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-frontend-react-typescript-at-applied-materials-india-4484381505",
-      "postedAt": "2026-12-26",
-      "jobId": "4484381505",
+      "title": "Frontend Developer – Next.js / React.js",
+      "company": "AiLogic Neural Network Pvt Ltd",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/frontend-developer-%E2%80%93-next-js-react-js-at-ailogic-neural-network-pvt-ltd-4506676805",
+      "postedAt": "2026-12-28",
+      "jobId": "4506676805",
       "description": "",
-      "score": 26,
+      "score": 40,
       "matchedSkills": [
         "React",
-        "TypeScript"
+        "Next.js"
       ],
       "excluded": false
     },
     {
-      "title": "Software Engineer - React Native",
-      "company": "PhonePe",
+      "title": "Full Stack Developer III (C# + Vue.Js/React.Js)",
+      "company": "EngRadar",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-react-native-at-phonepe-4463008081",
-      "postedAt": "2026-12-26",
-      "jobId": "4463008081",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-iii-c%23-%2B-vue-js-react-js-at-engradar-4506665988",
+      "postedAt": "2026-12-28",
+      "jobId": "4506665988",
       "description": "",
       "score": 20,
       "matchedSkills": [
@@ -51,30 +50,160 @@
       "excluded": false
     },
     {
-      "title": "Senior Software Engineer – .NET / React",
-      "company": "MegaNucleus",
-      "location": "Gurugram, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-net-react-at-meganucleus-4504700426",
-      "postedAt": "2026-12-26",
-      "jobId": "4504700426",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Dot Net with React Full-Stack - Developer II - Software Engineering",
-      "company": "UST",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/dot-net-with-react-full-stack-developer-ii-software-engineering-at-ust-4488916668",
+      "title": "Full Stack Developer III (C# + Vue.Js/React.Js)",
+      "company": "Vonage",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-iii-c%23-%2B-vue-js-react-js-at-vonage-4506639724",
       "postedAt": "2026-12-27",
-      "jobId": "4488916668",
+      "jobId": "4506639724",
       "description": "",
       "score": 20,
       "matchedSkills": [
         "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Software Engineer III - React Developer",
+      "company": "JPMorganChase",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-react-developer-at-jpmorganchase-4489919980",
+      "postedAt": "2026-12-28",
+      "jobId": "4489919980",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Manager UI – React",
+      "company": "Amgen",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/manager-ui-%E2%80%93-react-at-amgen-4490751435",
+      "postedAt": "2026-12-27",
+      "jobId": "4490751435",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Software Engineer (Frontend - React)",
+      "company": "Impact Analytics",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-frontend-react-at-impact-analytics-4482858588",
+      "postedAt": "2026-12-27",
+      "jobId": "4482858588",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Native Developer",
+      "company": "Real Jobs Consulting Services",
+      "location": "Greater Bengaluru Area",
+      "url": "https://in.linkedin.com/jobs/view/react-native-developer-at-real-jobs-consulting-services-4505551403",
+      "postedAt": "2026-12-28",
+      "jobId": "4505551403",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Developer| Location: Bangalore / Hyderabad| Immediate Joiner | Experience- 10+Year",
+      "company": "Innova ESI",
+      "location": "Bangalore Urban, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/react-developer-location-bangalore-hyderabad-immediate-joiner-experience-10%2Byear-at-innova-esi-4506680420",
+      "postedAt": "2026-12-28",
+      "jobId": "4506680420",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "React Developer || 10 year+ || Bangalore || Only immediate Joiner",
+      "company": "Innova ESI",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/react-developer-10-year%2B-bangalore-only-immediate-joiner-at-innova-esi-4506694033",
+      "postedAt": "2026-12-28",
+      "jobId": "4506694033",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior React Native Developer",
+      "company": "Real Jobs Consulting Services",
+      "location": "Greater Bengaluru Area",
+      "url": "https://in.linkedin.com/jobs/view/senior-react-native-developer-at-real-jobs-consulting-services-4505550427",
+      "postedAt": "2026-12-28",
+      "jobId": "4505550427",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Staff Software Engineer, Member Records",
+      "company": "Hinge Health",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-member-records-at-hinge-health-4480691347",
+      "postedAt": "2026-12-27",
+      "jobId": "4480691347",
+      "description": "Staff Software Engineer, Member Records Hinge Health Bengaluru, Karnataka, India 22 hours ago Over 200 applicants See who Hinge Health has hired for this role Apply Join or sign in to find your next job Join to apply for the Staff Software Engineer, Member Records role at Hinge Health Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job The Opportunity We are looking for a Staff Software Engineer to shape the systems that give Hinge Health care-team members a clear, actionable view of the people they support. Member Records is the care-team-facing context layer within CareHub: it brings together member history, clinical context, active programs, program focus, indications, device and fulfillment status, onboarding progress, and program transitions so care teams can spend less time navigating fragmented systems and more time delivering personalized care. As a hands-on technical leader, you will help define the architecture and technical direction for Member Records while continuing to build production software. You will work across the user interface, backend services, APIs, and data models, partnering with Product, Design, Clinical, Quality, and adjacent engineering teams. You will turn complex healthcare workflows into reliable, intuitive experiences and lead work from discovery and technical design through implementation, launch, and operational support. This is an opportunity to own a meaningful product area end to end, influence technical decisions beyond your immediate team, and raise the quality, reliability, and effectiveness of the systems and engineers around you. What You'll Accomplish Lead the architecture and end-to-end delivery of complex, cross-service Member Records initiatives—from discovery through production—bringing clarity to ambiguous requirements, dependencies, and trade-offs. Set and advance a multi-quarter technical direction for Member Records in partnership with engineering and product leadership. Establish durable technical patterns for APIs, domain models, integrations, testing, observability, and secure handling of member data. Mentor and support junior engineers, providing thoughtful code reviews and real-time pairing. Integrate and leverage AI technologies to automate processes and enhance product features. Raise the engineering bar through high-quality design and code reviews, pairing, mentoring, hiring participation, and coaching other engineers toward greater technical ownership. Strengthen operational ownership by defining meaningful health metrics, improving incident response, and addressing root causes rather than symptoms. Hinge Health Hybrid Model We believe that remote work and in-person work have their own advantages and disadvantages, and we want to be able to leverage the best of both worlds. Employees in hybrid roles are required to be in the office 3 days/week. This is a Bengaluru-based role that involves regular interaction and collaboration with Hinge Health colleagues in San Francisco, CA. Time zones: San Francisco is in the Pacific Time Zone, which is 12 hours and 30 minutes behind India Standard Time (e.g., 8am in San Francisco is 8:30pm in Bengaluru). Hours: Applicants should be open to meetings in the late evening following India Standard Time to align with San Francisco working hours (8am - 6pm PT). Basic Qualifications Bachelor’s Degree in Computer Science or related technical degree 9+ years of professional software engineering experience, with meaningful experience delivering production software. 3+ years hands-on experience with TypeScript and modern React application development. 3+years backend experience with Node.js, service development, API design, and integration patterns. 1+ years of experience in mentoring and leading junior team members, collaborating effectively with cross-functional teams, and contributing to project planning and decision-making Experience with using AI tools such as Github copilot or Cursor Preferred Qualifications Full stack engineer with strong experience to backend technology like NodeJS, RDBMS Exposure to microservices, distributed systems, containerization, Experience taking ownership of features from technical design through launch and ongoing production support. Strong understanding of software engineering fundamentals, including testing, observability, performance, availability, and secure development practices. Ability to communicate technical decisions clearly to both technical and non-technical partners. A collaborative, product-minded approach and the ability to work effectively in a remote, cross-functional environment. Familiarity with AI-assisted software development or integrating AI capabilities into production workflows. About Hinge Health At Hinge Health, we’re using technology to scale and automate the delivery of healthcare, starting with musculoskeletal (MSK) conditions, which affect over 1.7 billion people worldwide. Our AI-powered, human-centered care model spans MSK, pelvic health, gastrointestinal (GI) and migraine care. With over 60 partnerships with health plans, PBMs and other ecosystem partners, Hinge Health is available to over 25 million people across more than 2,900 employers. The company is headquartered in San Francisco with additional offices in Montreal and Bangalore. Learn more at hingehealth.com. What You'll Love About Us Inclusive healthcare and benefits: In addition to comprehensive medical, dental, and vision coverage, we provide employees and their family members with Group Medical Coverage (GMC), Group Term Life Insurance (GTL), and Group Personal Accident Insurance (GPA). Well-being &amp; Growth: We offer a lifestyle stipend to support your overall well-being, along with learning and development opportunities to help you grow both personally and professionally. Ownership: Grow with us through discounted company stock through our ESPP with easy payroll deductions. Culture &amp; Engagement Hinge Health is an equal opportunity employer and prohibits discrimination and harassment of any kind. We make employment decisions without regards to race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status, pregnancy, or any other basis protected by federal, state or local law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. We provide reasonable accommodations for candidates with disabilities. If you feel you need assistance or an accommodation due to a disability, let us know by reaching out to your recruiter. By submitting your application you are acknowledging we are using your personal data as outlined in the personnel and candidate privacy policy. Beware of Phishing Attempts: We've noticed an increase in phishing where fraudsters impersonate employees and send fake job offers to steal sensitive information. We'll never ask for financial details during the hiring process and only use \"@hingehealth.com\" emails. If you receive a suspicious offer, stop communication and report it to the US FBI Internet Crime Complaint Center. To verify an email from our recruiting team, forward it to security@hingehealth.com. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at Hinge Health by 2x See who you know",
+      "score": 16,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Node"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Software development Engineer II",
+      "company": "Tesco Bengaluru",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-tesco-bengaluru-4497521582",
+      "postedAt": "2026-12-28",
+      "jobId": "4497521582",
+      "description": "Software development Engineer II Tesco Bengaluru Bengaluru, Karnataka, India 2 hours ago Over 200 applicants See who Tesco Bengaluru has hired for this role Apply Join or sign in to find your next job Join to apply for the Software development Engineer II role at Tesco Bengaluru Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job About the role Programming : • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Good Understanding of Java 17/21 with proven hands-on skills • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Practitioner of clean code and SOLID principles • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Understands framework and enough of tool ecosystem to implement end to end component with minimal assistance • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Comfortable producing and refactoring code without assistance • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Able to test drive features • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Understands different major language paradigms ( object oriented / functional /reactive ) • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Can reason about complexity of algorithms (time and space) • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Can debug code at ease and ensure quality code is produced You will be responsible for Design:&nbsp;• Knowledge of design patterns&nbsp;• Comfortable with agile practices, user stories and task breakdown• Understands REST principles and Microservices• Able to identify components and design modular resilient systems Development Practice:&nbsp;• Understands BDD/TDD/Performance/Security/Smoke testing&nbsp;• Understands CI and CD, write automated functional and non-functional tests&nbsp;• Working knowledge of CI tooling&nbsp;• Understands version control &amp; branching strategies&nbsp; Infrastructure:&nbsp;• Exposure to IAC principles and cloud technologies• Good working knowledge of one relevant operating system&nbsp;• Can script (shell, curl, terraform etc) and automate within relevant environment&nbsp; Security:&nbsp;• Understands application security fundamentals and potential security risks• Can perform a tool based security scan and articulate vulnerabilities&nbsp;• Understands OAuth/Saml &amp; identity models&nbsp; Impact &amp; Value:&nbsp;• Suggests improvements to processes and methodologies to speed up the delivery&nbsp;• Participates in retrospectives, Questions requirements and challenges where necessary&nbsp;• Can identify value of tasks &amp; always works on the highest priority items&nbsp; Behaviours &amp; Collaboration:&nbsp;• Should be an inclusive team player• Comfortable in pair programming• Uses whiteboard and other materials to convey designs and principles open-mindedly• Identifies the risks proactively and proposes mitigation plans You will need Experience &amp; Skills : We are looking for Language agnostic people, however below is the end to end tech stack we use for developing our large scale retail platforms. Whats in it for you? At Tesco, we are committed to providing the best for you.&nbsp; &nbsp; As a result, our colleagues enjoy a unique, differentiated, market- competitive reward package, based on the current industry practices, for all the work they put into serving our customers, communities and planet a little better every day.&nbsp; &nbsp; Our Tesco Rewards framework consists of pillars - Fixed Pay, Incentives, and Benefits.&nbsp;&nbsp; &nbsp; Total Rewards offered at Tesco is determined by four principles -simple, fair, competitive, and sustainable.&nbsp; &nbsp; Salary - Your fixed pay is the guaranteed pay as per your contract of employment.&nbsp; &nbsp; Leave &amp; Time-off - Colleagues are entitled to 30 days of leave (18 days of Earned Leave, 12 days of Casual/Sick Leave) and 10 national and festival holidays, as per the company&rsquo;s policy.&nbsp; &nbsp; Making Retirement Tension-FreeSalary - In addition to Statutory retirement beneets, Tesco enables colleagues to participate in voluntary programmes like NPS and VPF.&nbsp; &nbsp; Health is Wealth - Tesco promotes programmes that support a culture of health and wellness including insurance for colleagues and their family. Our medical insurance provides coverage for dependents including parents or in-laws.&nbsp; &nbsp; Mental Wellbeing - We offer mental health support through self-help tools, community groups, ally networks, face-to-face counselling, and more for both colleagues and dependents.&nbsp;&nbsp; &nbsp; Financial Wellbeing - Through our financial literacy partner, we offer one-to-one financial coaching at discounted rates, as well as salary advances on earned wages upon request.&nbsp;&nbsp; &nbsp; Save As You Earn (SAYE) - Our SAYE programme allows colleagues to transition from being employees to Tesco shareholders through a structured 3-year savings plan.&nbsp;&nbsp; &nbsp; Physical Wellbeing - Our green campus promotes physical wellbeing with facilities that include a cricket pitch, football field, badminton and volleyball courts, along with indoor games, encouraging a healthier lifestyle.&nbsp; About Us At Tesco, inclusion is at the heart of everything we do. We believe in treating everyone fairly and with respect, valuing individuality and uniqueness to create a true sense of belonging. Diversity and inclusion are deeply embedded in our values—we treat people how they want to be treated. Our goal is for all colleagues to feel they can be themselves at work, and we are committed to helping them thrive. Across the Tesco group, we are building an inclusive workplace that actively celebrates the cultures, personalities, and preferences of our colleagues, who in turn contribute to the success of our business and reflect the diversity of the communities we serve. At Tesco Bengaluru, we are proud to be a Disability Confident Committed Employer, highlighting our commitment to creating a supportive environment for individuals with disabilities. We are dedicated to offering equal opportunities for all candidates and encourage applicants with disabilities to apply. Our recruitment process is fully accessible, and we are happy to provide reasonable adjustments during interviews. If you need any accommodations to participate in the recruitment process, please let us know. We are here to ensure that everyone has the chance to succeed. We also believe in fostering a work environment where you can excel both professionally and personally. Our hybrid model allows you to work flexibly—spend 60% of your week collaborating in person with colleagues at our office locations or local sites, and the rest of the time working remotely. We understand that everyone’s life journey is unique, whether you are starting your career, pursuing passions, or navigating life changes, and we are here to support you. Flexibility is a core part of our culture, and we encourage open conversations about how we can best accommodate your needs, so talk to us throughout your application process on the support required. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Retail Referrals increase your chances of interviewing at Tesco Bengaluru by 2x See who you know",
+      "score": 13,
+      "matchedSkills": [
+        "React",
+        "REST"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Software development Engineer II",
+      "company": "Tesco Technology",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-tesco-technology-4497530231",
+      "postedAt": "2026-12-28",
+      "jobId": "4497530231",
+      "description": "Software development Engineer II Tesco Technology Bengaluru, Karnataka, India 2 hours ago 164 applicants See who Tesco Technology has hired for this role Apply Join or sign in to find your next job Join to apply for the Software development Engineer II role at Tesco Technology Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job About the role Programming : • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Good Understanding of Java 17/21 with proven hands-on skills • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Practitioner of clean code and SOLID principles • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Understands framework and enough of tool ecosystem to implement end to end component with minimal assistance • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Comfortable producing and refactoring code without assistance • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Able to test drive features • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Understands different major language paradigms ( object oriented / functional /reactive ) • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Can reason about complexity of algorithms (time and space) • &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Can debug code at ease and ensure quality code is produced You will be responsible for Design:&nbsp;• Knowledge of design patterns&nbsp;• Comfortable with agile practices, user stories and task breakdown• Understands REST principles and Microservices• Able to identify components and design modular resilient systems Development Practice:&nbsp;• Understands BDD/TDD/Performance/Security/Smoke testing&nbsp;• Understands CI and CD, write automated functional and non-functional tests&nbsp;• Working knowledge of CI tooling&nbsp;• Understands version control &amp; branching strategies&nbsp; Infrastructure:&nbsp;• Exposure to IAC principles and cloud technologies• Good working knowledge of one relevant operating system&nbsp;• Can script (shell, curl, terraform etc) and automate within relevant environment&nbsp; Security:&nbsp;• Understands application security fundamentals and potential security risks• Can perform a tool based security scan and articulate vulnerabilities&nbsp;• Understands OAuth/Saml &amp; identity models&nbsp; Impact &amp; Value:&nbsp;• Suggests improvements to processes and methodologies to speed up the delivery&nbsp;• Participates in retrospectives, Questions requirements and challenges where necessary&nbsp;• Can identify value of tasks &amp; always works on the highest priority items&nbsp; Behaviours &amp; Collaboration:&nbsp;• Should be an inclusive team player• Comfortable in pair programming• Uses whiteboard and other materials to convey designs and principles open-mindedly• Identifies the risks proactively and proposes mitigation plans You will need Experience &amp; Skills : We are looking for Language agnostic people, however below is the end to end tech stack we use for developing our large scale retail platforms. Whats in it for you? At Tesco, we are committed to providing the best for you.&nbsp; &nbsp; As a result, our colleagues enjoy a unique, differentiated, market- competitive reward package, based on the current industry practices, for all the work they put into serving our customers, communities and planet a little better every day.&nbsp; &nbsp; Our Tesco Rewards framework consists of pillars - Fixed Pay, Incentives, and Benefits.&nbsp;&nbsp; &nbsp; Total Rewards offered at Tesco is determined by four principles -simple, fair, competitive, and sustainable.&nbsp; &nbsp; Salary - Your fixed pay is the guaranteed pay as per your contract of employment.&nbsp; &nbsp; Leave &amp; Time-off - Colleagues are entitled to 30 days of leave (18 days of Earned Leave, 12 days of Casual/Sick Leave) and 10 national and festival holidays, as per the company&rsquo;s policy.&nbsp; &nbsp; Making Retirement Tension-FreeSalary - In addition to Statutory retirement beneets, Tesco enables colleagues to participate in voluntary programmes like NPS and VPF.&nbsp; &nbsp; Health is Wealth - Tesco promotes programmes that support a culture of health and wellness including insurance for colleagues and their family. Our medical insurance provides coverage for dependents including parents or in-laws.&nbsp; &nbsp; Mental Wellbeing - We offer mental health support through self-help tools, community groups, ally networks, face-to-face counselling, and more for both colleagues and dependents.&nbsp;&nbsp; &nbsp; Financial Wellbeing - Through our financial literacy partner, we offer one-to-one financial coaching at discounted rates, as well as salary advances on earned wages upon request.&nbsp;&nbsp; &nbsp; Save As You Earn (SAYE) - Our SAYE programme allows colleagues to transition from being employees to Tesco shareholders through a structured 3-year savings plan.&nbsp;&nbsp; &nbsp; Physical Wellbeing - Our green campus promotes physical wellbeing with facilities that include a cricket pitch, football field, badminton and volleyball courts, along with indoor games, encouraging a healthier lifestyle.&nbsp; About Us At Tesco, inclusion is at the heart of everything we do. We believe in treating everyone fairly and with respect, valuing individuality and uniqueness to create a true sense of belonging. Diversity and inclusion are deeply embedded in our values—we treat people how they want to be treated. Our goal is for all colleagues to feel they can be themselves at work, and we are committed to helping them thrive. Across the Tesco group, we are building an inclusive workplace that actively celebrates the cultures, personalities, and preferences of our colleagues, who in turn contribute to the success of our business and reflect the diversity of the communities we serve. At Tesco Bengaluru, we are proud to be a Disability Confident Committed Employer, highlighting our commitment to creating a supportive environment for individuals with disabilities. We are dedicated to offering equal opportunities for all candidates and encourage applicants with disabilities to apply. Our recruitment process is fully accessible, and we are happy to provide reasonable adjustments during interviews. If you need any accommodations to participate in the recruitment process, please let us know. We are here to ensure that everyone has the chance to succeed. We also believe in fostering a work environment where you can excel both professionally and personally. Our hybrid model allows you to work flexibly—spend 60% of your week collaborating in person with colleagues at our office locations or local sites, and the rest of the time working remotely. We understand that everyone’s life journey is unique, whether you are starting your career, pursuing passions, or navigating life changes, and we are here to support you. Flexibility is a core part of our culture, and we encourage open conversations about how we can best accommodate your needs, so talk to us throughout your application process on the support required. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Retail Referrals increase your chances of interviewing at Tesco Technology by 2x See who you know",
+      "score": 13,
+      "matchedSkills": [
+        "React",
+        "REST"
       ],
       "excluded": false
     }
