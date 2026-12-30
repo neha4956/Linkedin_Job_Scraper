@@ -1,111 +1,60 @@
 {
-  "generatedAt": "2026-12-29T11:38:37.385Z",
-  "totalScraped": 351,
-  "totalMatched": 12,
+  "generatedAt": "2026-12-30T11:13:37.955Z",
+  "totalScraped": 391,
+  "totalMatched": 10,
   "jobs": [
     {
-      "title": "Frontend Engineer (Next.js | React | TypeScript |TailwindCSS)",
-      "company": "dentsu",
-      "location": "Bengaluru North, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/frontend-engineer-next-js-react-typescript-tailwindcss-at-dentsu-4503672578",
-      "postedAt": "2026-12-28",
-      "jobId": "4503672578",
-      "description": "",
-      "score": 52,
-      "matchedSkills": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Tailwind"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Software Engineer",
-      "company": "Pearson",
-      "location": "Bengaluru East, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-pearson-4490934844",
+      "title": "Frontend Developer (React / Next.js | AI-Enabled & Team Lead)",
+      "company": "LoansJagat",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/frontend-developer-react-next-js-ai-enabled-team-lead-at-loansjagat-4506219298",
       "postedAt": "2026-12-29",
-      "jobId": "4490934844",
-      "description": "Senior Software Engineer Pearson Bengaluru East, Karnataka, India 1 hour ago Over 200 applicants See who Pearson has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Software Engineer role at Pearson Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Role: Full‑Stack Developer – Credly Location: Bangalore Description: Credly are growing platforms with increasing customer demand and evolving product priorities. We’re seeking a Full‑Stack Developer to build and operate end‑to‑end features across our web applications—delivering excellent user experiences while ensuring backend services, APIs, and data layers are performant, reliable, and scalable. You’ll collaborate closely with Product, Design, and Engineering to deliver customer-facing value quickly and safely, and you’ll help raise engineering standards through mentorship and technical leadership. Key Responsibilities Build and maintain full-stack features across front-end applications and supporting services/APIs. Architect and develop scalable UI solutions using React.js and modern front-end patterns; create reusable components and libraries. Integrate RESTful services and third-party APIs (e.g., authentication, LMS) and optimize end-to-end performance. Partner with stakeholders to clarify requirements, estimate work, and deliver features on schedule. Ensure quality and operational readiness by meeting usability, accessibility, and performance standards. Mentor and guide engineers on technical best practices and maintainable, scalable design. Minimum Qualifications 5+ years of professional software development experience with strong full-stack delivery ownership. Strong proficiency in JavaScript (ES6), TypeScript, React.js, Redux, Node.js , plus solid HTML/CSS fundamentals. Experience with modular, maintainable, scalable architectures and performance optimization . Hands-on experience integrating RESTful services and modern JavaScript design patterns; familiarity with micro frontends . Familiarity with PostgreSQL and ElasticSearch . Nice to Have Experience with Progressive Web Apps (PWAs) . Experience with Ruby on Rails . Who we are: At Pearson, our purpose is simple: to help people realize the life they imagine through learning. We believe that every learning opportunity is a chance for a personal breakthrough. We are the world's lifelong learning company. For us, learning isn't just what we do. It's who we are. To learn more: We are Pearson. Pearson is an Equal Opportunity Employer and a member of E-Verify. Employment decisions are based on qualifications, merit and business need. Qualified applicants will receive consideration for employment without regard to race, ethnicity, color, religion, sex, sexual orientation, gender identity, gender expression, age, national origin, protected veteran status, disability status or any other group protected by law. We actively seek qualified candidates who are protected veterans and individuals with disabilities as defined under VEVRAA and Section 503 of the Rehabilitation Act. If you are an individual with a disability and are unable or limited in your ability to use or access our career site as a result of your disability, you may request reasonable accommodations by emailing TalentExperienceGlobalTeam@grp.pearson.com. Job: Engineering Job Family: TECHNOLOGY Organization: Enterprise Learning &amp; Skills Schedule: FULL_TIME Workplace Type: Req ID: 26474 Show more Show less Seniority level Not Applicable Employment type Full-time Industries Education Administration Programs and E-Learning Providers Referrals increase your chances of interviewing at Pearson by 2x See who you know",
-      "score": 41,
-      "matchedSkills": [
-        "React",
-        "Redux",
-        "JavaScript",
-        "TypeScript",
-        "HTML",
-        "Node",
-        "Express",
-        "REST",
-        "SQL"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Full Stack Software Engineer – Node.js, TypeScript & React/Angular | 8+ Years | Bengaluru",
-      "company": "YMinds.AI",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-software-engineer-%E2%80%93-node-js-typescript-react-angular-8%2B-years-bengaluru-at-yminds-ai-4507012890",
-      "postedAt": "2026-12-29",
-      "jobId": "4507012890",
+      "jobId": "4506219298",
       "description": "",
-      "score": 32,
+      "score": 40,
       "matchedSkills": [
         "React",
-        "TypeScript",
-        "Node"
+        "Next.js"
       ],
       "excluded": false
     },
     {
-      "title": "Software Engineer- Dot Net Developer",
-      "company": "HARMAN India",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-dot-net-developer-at-harman-india-4496454637",
-      "postedAt": "2026-12-28",
-      "jobId": "4496454637",
-      "description": "Software Engineer- Dot Net Developer HARMAN India Bengaluru, Karnataka, India 17 hours ago Over 200 applicants See who HARMAN India has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer- Dot Net Developer role at HARMAN India Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Introduction: A Career at HARMAN Automotive We’re a global, multi-disciplinary team that’s putting the innovative power of technology to work and transforming tomorrow. At HARMAN Automotive, we give you the keys to fast-track your career. Engineer audio systems and integrated technology platforms that augment the driving experience Combine ingenuity, in-depth research, and a spirit of collaboration with design and engineering excellence Advance in-vehicle infotainment, safety, efficiency, and enjoyment About The Role We are looking for an experienced .NET Developer with 3–6 years of software development experience to design, develop, and maintain scalable enterprise applications. The candidate should have strong hands-on expertise in C#, .NET Core/.NET, ASP.NET Core Web API, SQL , and modern software development practices. The role requires strong programming fundamentals, problem-solving skills, and the ability to work effectively with cross-functional teams in an Agile development environment. What You Will Do Design, develop, test, and maintain applications using C# and .NET Core/.NET. Develop and maintain RESTful APIs using ASP.NET Core Web API. Design and implement scalable backend services and application components. Work with SQL Server for database development, queries, stored procedures, and performance optimization. Apply Object-Oriented Programming (OOP) and SOLID design principles. Troubleshoot application issues and perform root-cause analysis. Write clean, maintainable, reusable, and testable code. Perform code reviews and ensure adherence to coding standards and development best practices. Develop unit tests and support integration and functional testing. Work with source-control and CI/CD tools such as Git, Azure DevOps, or Jenkins. Participate in requirement analysis, technical discussions, estimation, sprint planning, and Agile ceremonies. Collaborate with architects, developers, QA engineers, and other stakeholders for successful delivery. Support application deployment, production troubleshooting, bug fixes, and continuous improvement activities. What You Need To Be Successful 3–6 years of professional software development experience. Strong hands-on programming experience in C#. Strong experience with .NET Core / .NET 6 or later. Good experience with ASP.NET Core and Web API development. Strong understanding of OOP, SOLID principles, design patterns, and clean coding practices. Experience working with REST APIs, JSON, authentication, and authorization. Good knowledge of SQL Server, including complex queries, joins, stored procedures, and database concepts. Experience with Entity Framework Core or similar ORM frameworks. Hands-on experience with Git and software configuration management. Working knowledge of unit-testing frameworks such as xUnit, NUnit, or MSTest. Understanding of microservices architecture and distributed application concepts. Experience working in an Agile/Scrum development environment. Strong debugging, analytical, and problem-solving skills. Good written and verbal communication skills. Bonus Points If You Have Experience with Microsoft Azure and cloud-native application development. Experience with Docker and Kubernetes. Knowledge of messaging technologies such as Kafka, RabbitMQ, or Azure Service Bus. Exposure to CI/CD pipelines using Azure DevOps or Jenkins. Experience with Redis or other caching technologies. Knowledge of frontend technologies such as Angular or React. Experience developing applications based on microservices and event-driven architectures. Familiarity with application monitoring, logging, and performance optimization. What Makes You Eligible Bachelor’s or Master’s degree in Computer Science, Information Technology, Electronics, Engineering, or a related technical discipline. 3–6 years of relevant hands-on experience in .NET application development. Demonstrated experience delivering production-quality software using C#, .NET Core/.NET, Web API, and SQL. Ability to independently handle development activities while collaborating effectively within a technical team. What We Offer Competitive salary and benefits package Opportunities for professional growth and development Collaborative and dynamic work environment Access to cutting-edge technologies and tools Recognition and rewards for outstanding performance through BeBrilliant Work from Office environment with in-person collaboration, with most office-based roles onsite Five days a week. , You Belong Here HARMAN is committed to making every employee feel welcomed, valued, and empowered. No matter what role you play, we encourage you to share your ideas, voice your distinct perspective, and bring your whole self with you – all within a support-minded culture that celebrates what makes each of us unique. We also recognize that learning is a lifelong pursuit and want you to flourish. We proudly offer added opportunities for training, development, and continuing education, further empowering you to live the career you want. About HARMAN: Where Innovation Unleashes Next-Level Technology Ever since the 1920s, we’ve been amplifying the sense of sound. Today, that legacy endures, with integrated technology platforms that make the world smarter, safer, and more connected. Across automotive, lifestyle, and digital transformation solutions, we create innovative technologies that turn ordinary moments into extraordinary experiences. Our renowned automotive and lifestyle solutions can be found everywhere, from the music we play in our cars and homes to venues that feature today’s most sought-after performers, while our digital transformation solutions serve humanity by addressing the world’s ever-evolving needs and demands. Marketing our award-winning portfolio under 16 iconic brands, such as JBL, Mark Levinson, and Revel, we set ourselves apart by exceeding the highest engineering and design standards for our customers, our partners and each other. If you’re ready to innovate and do work that makes a lasting impact, join our talent community today! Important Notice: Recruitment Scams Please be aware that HARMAN recruiters will always communicate with you from an '@harman.com', ‘@careers.harman.com’ or ‘harmanglobal.avature.net’ email address. We will never ask for payments, banking, credit card, personal financial information or access to your LinkedIn/email account during the screening, interview, or recruitment process. If you are asked for such information or receive communication from an email address not ending in one of the above email domains about a job with HARMAN, please cease communication immediately and report the incident to us through: harmancareers@harman.com. HARMAN is proud to be an Equal Opportunity employer. HARMAN strives to hire the best qualified candidates and is committed to building a workforce representative of the diverse marketplaces and communities of our global colleagues and customers. All qualified applicants will receive consideration for employment without regard to race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. HARMAN attracts, hires, and develops employees based on merit, qualifications and job-related performance.(www.harman.com) Show more Show less Seniority level Not Applicable Employment type Full-time Industries Computers and Electronics Manufacturing Referrals increase your chances of interviewing at HARMAN India by 2x See who you know",
-      "score": 31,
+      "title": "Senior Software Engineer 1 (Full Stack - C#, .NET, React- Redux, Azure)",
+      "company": "Model N",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-1-full-stack-c%23-net-react-redux-azure-at-model-n-4507066443",
+      "postedAt": "2026-12-29",
+      "jobId": "4507066443",
+      "description": "",
+      "score": 40,
       "matchedSkills": [
         "React",
-        "Express",
-        "REST",
-        "Docker",
-        "Kubernetes",
-        "Jenkins",
-        "CI/CD",
-        "SQL"
+        "Redux"
       ],
       "excluded": false
     },
     {
-      "title": "Full Stack Developer",
-      "company": "Thales",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-at-thales-4506870787",
-      "postedAt": "2026-12-28",
-      "jobId": "4506870787",
-      "description": "Full Stack Developer Thales Bengaluru, Karnataka, India 11 hours ago Over 200 applicants See who Thales has hired for this role Apply Join or sign in to find your next job Join to apply for the Full Stack Developer role at Thales Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Location: Bangalore, India Thales is a global technology leader trusted by governments, institutions, and enterprises to tackle their most demanding challenges. From quantum applications and artificial intelligence to cybersecurity and 6G innovation, our solutions empower critical decisions rooted in human intelligence. Operating at the forefront of aerospace and space, cybersecurity and digital identity, we’re driven by a mission to build a future we can all trust. Present in India since 1953, Thales is headquartered in Noida and has other operational offices and sites spread across Delhi, Gurugram, Bengaluru and Mumbai, among others. Over 2200 employees are working with Thales and its joint ventures in India. Since the beginning, Thales has been playing an essential role in India’s growth story by sharing its technologies and expertise in Defence, Aerospace and Cyber &amp; Digital sectors. Thales has two engineering competence centres in India - one in Noida focused on Cyber &amp; Digital business, while the one in Bengaluru focuses on hardware, software and systems engineering capabilities for both the civil and defence sectors, serving global needs. The Group has also established an MRO (Maintenance, Repair &amp; Overhaul) facility in Gurugram to provide comprehensive avionics maintenance and repair services to Indian airlines and support the growth of the local aviation industry. Job Description: Senior Full Stack Engineer Role Overview: We are seeking an experienced Senior Full stack Software Engineer, responsible for designing, developing and evolving scalable, secure and high-performance software solutions. The role is primarily focused on C#/.NET backend development, combined with strong full-stack capabilities and an interest in modern cloud-native, reactive and event-driven architectures. The position requires a high degree of technical autonomy, with the ability to contribute to technical design decisions, assess technical alternatives and ensure that solutions are robust, scalable, maintainable and fit for purpose. Job Responsibilities: Design, develop and maintain full-stack applications, with a strong focus on backend development. Develop scalable and maintainable services using C# and .NET / .NET Core. Develop and integrate modern web front-end components using JavaScript / TypeScript and modern frameworks. Design and implement REST APIs and microservices. Contribute to reactive and event-driven architectures and asynchronous processing. Implement Publish/Subscribe mechanisms, particularly using NATS. Develop solutions designed for horizontal scalability in cloud environments. Deploy and operate containerized applications using Docker and Kubernetes. Contribute to technical design and architecture discussions and challenge technical solutions when appropriate. Ensure appropriate data access and persistence strategies, with a strong understanding of ORM principles. Participate in code reviews and promote software engineering best practices. Work closely with QA, DevOps, Product and other engineering teams. Troubleshoot and resolve complex technical issues. Contribute to the continuous improvement of development practices, tools and processes. Qualification &amp; Work Experience 5+years of experience in fullstack development Experinec in Design, develop and maintain full-stack applications, with a strong focus on backend development. strong skill in developing scalable and maintainable services using C# and .NET / .NET Core. Strong understanding of software design principles, design patterns and engineering best practices. Strong analytical and problem-solving capabilities. Ability to translate complex requirements into clear, robust and scalable technical solutions. Preferred Skills Hands-on experience with NATS or similar messaging technologies such as Kafka or RabbitMQ. Experience with Java / Quarkus / Spring and associated technologies. Strong understanding of reactive and event-driven programming. Experience with Kubernetes and cloud-native architectures. Experience with modern frontend ecosystems including React.js, TypeScript, Webpack/Vite and state management solutions. Knowledge of WebSockets and real-time data processing. Knowledge of modern authentication and authorization mechanisms, including JWT. Experience with UI frameworks such as Material UI, Bootstrap, ShadCN or Headless UI. Strong Git experience. At Thales, we’re committed to fostering a workplace where respect, trust, collaboration, and passion drive everything we do. Here, you’ll feel empowered to bring your best self, thrive in a supportive culture, and love the work you do. Join us, and be part of a team reimagining technology to create solutions that truly make a difference – for a safer, greener, and more inclusive world. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Aviation and Aerospace Component Manufacturing and Defense and Space Manufacturing Referrals increase your chances of interviewing at Thales by 2x See who you know",
-      "score": 28,
+      "title": "Senior Software Engineer 1 (Full Stack - C#, .NET, React- Redux, Azure)",
+      "company": "EngRadar",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-1-full-stack-c%23-net-react-redux-azure-at-engradar-4507331934",
+      "postedAt": "2026-12-30",
+      "jobId": "4507331934",
+      "description": "",
+      "score": 40,
       "matchedSkills": [
         "React",
-        "JavaScript",
-        "TypeScript",
-        "Webpack",
-        "REST",
-        "Docker",
-        "Kubernetes"
+        "Redux"
       ],
       "excluded": false
     },
     {
-      "title": "Full Stack Web Developer – React / Node.js",
-      "company": "EXL",
-      "location": "Gurugram, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-web-developer-%E2%80%93-react-node-js-at-exl-4446577561",
-      "postedAt": "2026-12-28",
-      "jobId": "4446577561",
+      "title": "Full stack Developer(React, Node.js & SharePoint Integration)",
+      "company": "ValueLabs",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-react-node-js-sharepoint-integration-at-valuelabs-4506223045",
+      "postedAt": "2026-12-29",
+      "jobId": "4506223045",
       "description": "",
       "score": 26,
       "matchedSkills": [
@@ -130,75 +79,76 @@
       "excluded": false
     },
     {
-      "title": ".Net core+ React",
-      "company": "Infosys",
-      "location": "Bengaluru East, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/net-core%2B-react-at-infosys-4505810723",
-      "postedAt": "2026-12-28",
-      "jobId": "4505810723",
+      "title": "Staff Software Engineer - Frontend (React.js, Node.js)",
+      "company": "PayPal",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-frontend-react-js-node-js-at-paypal-4500232146",
+      "postedAt": "2026-12-30",
+      "jobId": "4500232146",
       "description": "",
-      "score": 20,
+      "score": 26,
       "matchedSkills": [
-        "React"
+        "React",
+        "Node"
       ],
       "excluded": false
     },
     {
-      "title": "Mobile App Developer (React Native)",
-      "company": "Codeleap Techno Solutions",
-      "location": "Greater Hyderabad Area",
-      "url": "https://in.linkedin.com/jobs/view/mobile-app-developer-react-native-at-codeleap-techno-solutions-4506844112",
-      "postedAt": "2026-12-28",
-      "jobId": "4506844112",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior React Native Developer",
-      "company": "CGI",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-react-native-developer-at-cgi-4506826333",
-      "postedAt": "2026-12-28",
-      "jobId": "4506826333",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Technical Lead (React.js)",
-      "company": "r3 Consultant",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/technical-lead-react-js-at-r3-consultant-4507024022",
-      "postedAt": "2026-12-29",
-      "jobId": "4507024022",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Software Engineer II",
-      "company": "Daxko",
+      "title": "React Native Lead",
+      "company": "YesMadam",
       "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-daxko-4494010707",
-      "postedAt": "2026-12-28",
-      "jobId": "4494010707",
-      "description": "Software Engineer II Daxko Noida, Uttar Pradesh, India 18 hours ago Over 200 applicants See who Daxko has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer II role at Daxko Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Direct message the job poster from Daxko Chetan Pathak Chetan Pathak About the role You’ll own technical delivery for a full service or product area, partnering with product managers, architects, and fellow engineers to build software that performs well and delights the people who rely on it. You’ll set your team’s technical direction and help the engineers around you grow. This role fits someone who loves solving system-level problems, coaching others, and shipping high-quality work. You’ll report to the Manager, Engineering/Development. What you’ll do Set technical direction for your team by choosing design patterns and frameworks, guiding its development course, and leading adoption of tools and practices that speed up delivery. Own the technical roadmap for your product or service, clear delivery blockers, and weigh feasibility and ROI as you shape priorities with product partners. Build clean, reusable, maintainable applications that run fast, respond well, and work across platforms. Lead system architecture and design reviews, and give clear, actionable feedback in code reviews. Write automated unit, integration, and acceptance tests that support our continuous integration pipelines, and push quality earlier in the development process. Find the root cause of data and system issues, then design permanent fixes. Mentor engineers across the full software development process, guide them as they build prototypes and validate ideas with data, and help shape user stories alongside your team. What you’ll bring 6+ years of software engineering experience, and a bachelor’s degree in a related field (computer science, computer engineering, applied mathematics, or applied sciences) or equivalent experience Strong Java and object-oriented development skills, plus experience building and integrating with web services and RESTful APIs Solid SQL or relational database skills and an understanding of modern cloud architecture and tools Experience with automated testing (unit, integration, and performance), Git, and Agile development Advanced proficiency with agentic AI tools in your daily workflow Clear communication, so you can explain complex technical ideas to technical and non-technical partners, and the ability to thrive in a fast-paced environment Nice to have You don’t need all of these to apply. If you have some, we’d love to hear about them. Experience with Spring, Spring Security, and Spring Integration, plus Hibernate and JPA Experience with microservices architecture and JavaScript frameworks such as Angular or React Experience with MS SQL Server and caching tools such as Redis Experience with performance profiling, JVM tuning, and concurrency optimization Daxko is dedicated to pursuing and hiring a diverse workforce. We are committed to diversity in the broadest sense, including thought and perspective, age, ability, nationality, ethnicity, orientation, and gender. The skills, perspectives, ideas, and experiences of all of our team members contribute to the vitality and success of our purpose and values. We truly care for our team members, and this is reflected through our offices, and benefits, and great perks. These perks are only for our full-time team members. Some Of Our Favorites Include 🏢 🏡 Hybrid work model 📆 Leave entitlements 🤕 Recently introduced hospitalization/caregiving leaves 🍼 Paid parental leaves (Maternity, Paternity, &amp; Adoption) ⚕️Group Health Insurance 🚵🏽 Accidental Insurance 💲Tax-saving reimbursements 🤑 Provident Fund (PF) 👖 Casual work environments 🎉 Company Events and Celebrations 🏆 Performance achievement awards 💸 Referral bonus 🚀 Learning &amp; Development opportunities Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at Daxko by 2x See who you know",
+      "url": "https://in.linkedin.com/jobs/view/react-native-lead-at-yesmadam-4506522128",
+      "postedAt": "2026-12-30",
+      "jobId": "4506522128",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Frontend Engineer – React.js",
+      "company": "Peepul Agri",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-frontend-engineer-%E2%80%93-react-js-at-peepul-agri-4505081769",
+      "postedAt": "2026-12-29",
+      "jobId": "4505081769",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Full Stack Engineer (React + C#/.NET) - Industrial IoT Platform",
+      "company": "Expleo Group",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-react-%2B-c%23-net-industrial-iot-platform-at-expleo-group-4497404264",
+      "postedAt": "2026-12-29",
+      "jobId": "4497404264",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior Software Engineer - Managed Services",
+      "company": "TeamViewer",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-managed-services-at-teamviewer-4499848806",
+      "postedAt": "2026-12-29",
+      "jobId": "4499848806",
+      "description": "Senior Software Engineer - Managed Services TeamViewer Noida, Uttar Pradesh, India 22 hours ago 138 applicants See who TeamViewer has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Software Engineer - Managed Services role at TeamViewer Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job TeamViewer provides a leading Digital Workplace platform that connects people with technology—enabling, improving and automating digital processes to make work work better. Our software solutions harness the power of AI and shape the future of digitalization. We believe that our diverse teams and strong company culture are key to the success of our products and technologies, that hundreds of millions of users around the world and around 645,000 customers across all industries rely on. With more than 1,900 employees worldwide, we celebrate the unique perspectives and talents that each individual brings to the table and foster a dynamic work environment where new ideas thrive. Are you ready to join our team and make an impact? Responsibilities touches many other features, so building it well takes more than strong coding skills. It takes someone who can break down complex problems, understand how the whole system fits together, and bring several teams toward a shared goal. As a Senior Software Engineer, you’ll work across the full stack (TypeScript, React and C++/C#) to shape how customers deploy, monitor and control their devices at scale. You’ll use AI-assisted development tools in your daily work and help build AI-powered capabilities into managed devices, such as smarter insights, recommendations, and automation for device management. You’ll report to the Team Lead Software Development and work closely with product owners, other engineering teams, QA and UX. Design and build end-to-end functionality for our managed devices solution, from backend services in C++/C# to user interfaces in React and TypeScript Analyze complex, cross-cutting problems, such as device state, policies, permissions and scale, and turn them into clear, well-reasoned technical solutions Work with other feature teams to align on interfaces, dependencies and timelines, since managed devices connects to many parts of the product Drive technical discussions and design decisions that make our systems more reliable, maintainable, scalable and efficient Make sure our software runs reliably across a very large and diverse install base (more than 2.5 billion installations) Advise product owners on feasibility, trade-offs, risks and effort estimates, and help shape requirements before they’re finalized Mentor other engineers and raise the bar through code reviews and knowledge sharing Build AI-powered features into managed devices, such as anomaly detection, intelligent alerts and automated remediation, working with data and AI specialists where needed Use AI-assisted development tools (for example coding assistants and AI agents) to speed up design, coding, testing and debugging, while keeping quality and security high Requirements 8+ years of professional software development experience, including significant work on complex, distributed or large-scale systems Strong experience with C++/C#, plus a solid grasp of software engineering principles and architecture Deep knowledge of TypeScript/JavaScript and React Hands-on experience using AI-assisted development tools in professional work, and a good sense of where they help and where they don’t Interest in, or experience with, integrating AI or LLM-based capabilities into products (for example through APIs, retrieval or agent workflows) A strongly analytical mindset: you dig into root causes, reason from data, and weigh trade-offs before committing to a solution A proven track record of working across teams and stakeholders to deliver features that span several systems or domains Clear communication skills, including explaining technical topics to non-technical stakeholders Fluency in English A degree in computer science, software engineering or a related field, or equivalent practical experience. TeamViewer is an equal opportunities employer and is committed to building an inclusive culture where everyone feels welcome and supported. We C-A-R-E and understand that our diverse, values-driven culture makes us stronger. As we continue to grow as a company, we also focus on enabling our employees to grow both personally and professionally. We are proud to have an open and embracing workplace environment that will empower you to be your best no matter your gender, civil or family status, sexual orientation, religion, age, disability, education level, or race. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at TeamViewer by 2x See who you know",
       "score": 19,
       "matchedSkills": [
         "React",
         "JavaScript",
-        "REST",
-        "SQL"
+        "TypeScript",
+        "REST"
       ],
       "excluded": false
     }
