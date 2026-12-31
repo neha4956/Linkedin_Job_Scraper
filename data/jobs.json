@@ -1,90 +1,50 @@
 {
-  "generatedAt": "2026-12-30T11:13:37.955Z",
-  "totalScraped": 391,
-  "totalMatched": 10,
+  "generatedAt": "2026-12-31T11:33:37.381Z",
+  "totalScraped": 255,
+  "totalMatched": 8,
   "jobs": [
     {
-      "title": "Frontend Developer (React / Next.js | AI-Enabled & Team Lead)",
-      "company": "LoansJagat",
+      "title": "Senior IT Developer",
+      "company": "DSV - Global Transport and Logistics",
       "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/frontend-developer-react-next-js-ai-enabled-team-lead-at-loansjagat-4506219298",
-      "postedAt": "2026-12-29",
-      "jobId": "4506219298",
-      "description": "",
-      "score": 40,
-      "matchedSkills": [
-        "React",
-        "Next.js"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Software Engineer 1 (Full Stack - C#, .NET, React- Redux, Azure)",
-      "company": "Model N",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-1-full-stack-c%23-net-react-redux-azure-at-model-n-4507066443",
-      "postedAt": "2026-12-29",
-      "jobId": "4507066443",
-      "description": "",
-      "score": 40,
-      "matchedSkills": [
-        "React",
-        "Redux"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Software Engineer 1 (Full Stack - C#, .NET, React- Redux, Azure)",
-      "company": "EngRadar",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-1-full-stack-c%23-net-react-redux-azure-at-engradar-4507331934",
+      "url": "https://in.linkedin.com/jobs/view/senior-it-developer-at-dsv-global-transport-and-logistics-4447699782",
       "postedAt": "2026-12-30",
-      "jobId": "4507331934",
-      "description": "",
-      "score": 40,
+      "jobId": "4447699782",
+      "description": "Senior IT Developer DSV - Global Transport and Logistics Noida, Uttar Pradesh, India 20 hours ago Over 200 applicants See who DSV - Global Transport and Logistics has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior IT Developer role at DSV - Global Transport and Logistics Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Senior IT Developer at DSV - Global Transport and Logistics Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Job Req Number: 123353 Time Type: Full Time Senior Full Stack Developer – Warehouse Management Solutions Are you ready to help modernize strategic warehouse management applications as DSV and DB Schenker come together as the world's largest logistics company? And would you like to be part of a competence center focused on the future of warehouse management technology? Then join us and become part of a team driving the development, modernization and transformation of future Warehouse Management applications that support DSV's global logistics operations. Develop &amp; modernize enterprise-grade IT applications DSV moves goods, data and entire supply chains for customers in more than 90 countries, and after merging with DB Schenker we are the world's largest transport and logistics company. A vital part of this is Contract Logistics, where we run warehousing, distribution and fulfilment across more than 1,600 warehouses and 16 million square metres. You join Contract Logistics IT, where you will be part of a WMS Competence Center. Here, you will contribute directly to the development, support and modernization of strategic warehouse management applications used across our global operations. Working closely with architects, product teams and business stakeholders, you will help evolve existing applications while building new capabilities using modern technologies and development practices. You will play an important role in transforming legacy applications into a modern, scalable, cloud-ready platform supporting DSV's future warehouse operations. The role is global, and will be based in Noida in India. What You Will Do Develop and maintain enterprise applications using React, Spring Boot, Android and PostgreSQL. Deliver software solution with industry best practices and high code quality and in line with security by design principles. Contribute to the modernization of warehouse management applications from legacy Vaadin/Jakarta EE technologies toward a modern React and Spring Boot architecture. Design and implement REST APIs and microservices supporting web, mobile and integration platforms. Build high-quality, secure and scalable software following modern engineering practices. Participate in cloud-native development and deployment using Azure, AWS and container technologies. Work with CI/CD pipelines and DevSecOps practices to automate software delivery. Troubleshoot, optimize and enhance existing applications to improve performance, stability and user experience. Collaborate with architects, product owners and business stakeholders to deliver solutions aligned with DSV standards. Participate in code reviews, knowledge sharing and continuous improvement activities within the development team. Participate in application support, troubleshooting and root-cause analysis to ensure stable and reliable warehouse management operations. Support the technical transformation journey towards future Warehouse Management applications and platforms. In addition, we imagine that you: have 5+ years of IT experience developing enterprise-grade web and/or mobile applications. Knowledge of supply chain, logistics and warehousing is a plus. Strong hands-on development experience with modern full-stack technologies. Hands-on technology skills in React, Spring Boot, PostgreSQL and Java. Experience developing REST APIs and microservices-based applications. Knowledge of technologies such as Vaadin and Jakarta EE is a plus. Experience working with AWS and/or Azure cloud platforms. Hands-on DevOps technology skills on Git/Bitbucket, Jenkins, SonarQube and JFrog Artifactory. Experience with container technologies such as Kubernetes or OpenShift is an advantage. Knowledge of OWASP secure coding practice. You have experience working with distributed remote teams. You are a problem solver, passionate about technology and motivated by delivering high-quality software. Want to know more and apply? We look forward to receiving your application via the link below as soon as possible. We will process the applications on an ongoing basis. DSV – Global transport and logistics Working at DSV means playing in a different league. As a global leader in transport and logistics, we have been on an extraordinary journey of growth. Let's grow together as we continue to innovate, digitalise and build on our achievements. With close to 160,000 colleagues in over 90 countries, we work every day to offer solid services and meet our customers' needs and help them achieve their goals. We know that the best way to achieve this is by bringing in new talent, fresh perspectives and ambitious individuals like you. At DSV, performance is in our DNA. We don't just work – we aim to shape the future of logistics. This ambition fuels a dynamic environment built on collaboration with world-class team players, accountability and action. We value inclusivity, embrace different cultures and respect the dignity and rights of every individual. If you want to make an impact, be trusted by customers and grow your career in a forward-thinking company – this is the place to be. DSV – Global transport and logistics Working at DSV means playing in a different league. As a global leader in transport and logistics, we have been on an extraordinary journey of growth. Let’s grow together as we continue to innovate, digitalise and build on our achievements. With close to 150,000 colleagues in over 90 countries, we work every day to offer solid services and meet our customers’ needs and help them achieve their goals. We know that the best way to achieve this is by bringing in new talent, fresh perspectives and ambitious individuals like you. At DSV, performance is in our DNA. We don’t just work – we aim to shape the future of logistics. This ambition fuels a dynamic environment built on collaboration with world-class team players, accountability and action. We value inclusivity, embrace different cultures and respect the dignity and rights of every individual. If you want to make an impact, be trusted by customers and grow your career in a forward-thinking company – this is the place to be. Start here. Go anywhere Visit dsv.com and follow us on LinkedIn and Facebook. Show more Show less Seniority level Not Applicable Employment type Contract Industries Transportation, Logistics, Supply Chain and Storage Referrals increase your chances of interviewing at DSV - Global Transport and Logistics by 2x See who you know",
+      "score": 28,
       "matchedSkills": [
         "React",
-        "Redux"
+        "REST",
+        "Kubernetes",
+        "Jenkins",
+        "CI/CD",
+        "SQL",
+        "SonarQube"
       ],
       "excluded": false
     },
     {
-      "title": "Full stack Developer(React, Node.js & SharePoint Integration)",
-      "company": "ValueLabs",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-react-node-js-sharepoint-integration-at-valuelabs-4506223045",
-      "postedAt": "2026-12-29",
-      "jobId": "4506223045",
-      "description": "",
-      "score": 26,
-      "matchedSkills": [
-        "React",
-        "Node"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Full Stack Developer (React / Node.js /AWS)",
-      "company": "RapidBrains",
-      "location": "Pune District, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-developer-react-node-js-aws-at-rapidbrains-4505868591",
-      "postedAt": "2026-12-29",
-      "jobId": "4505868591",
-      "description": "",
-      "score": 26,
-      "matchedSkills": [
-        "React",
-        "Node"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Staff Software Engineer - Frontend (React.js, Node.js)",
-      "company": "PayPal",
+      "title": "Frontend Engineer - React and TypeScript",
+      "company": "HYrEzy Tech Solutions",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-frontend-react-js-node-js-at-paypal-4500232146",
+      "url": "https://in.linkedin.com/jobs/view/frontend-engineer-react-and-typescript-at-hyrezy-tech-solutions-4506527733",
       "postedAt": "2026-12-30",
-      "jobId": "4500232146",
+      "jobId": "4506527733",
+      "description": "",
+      "score": 26,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Full Stack Engineer - Node.js and React",
+      "company": "HYrEzy Tech Solutions",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-node-js-and-react-at-hyrezy-tech-solutions-4506583908",
+      "postedAt": "2026-12-31",
+      "jobId": "4506583908",
       "description": "",
       "score": 26,
       "matchedSkills": [
@@ -94,61 +54,82 @@
       "excluded": false
     },
     {
-      "title": "React Native Lead",
-      "company": "YesMadam",
-      "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/react-native-lead-at-yesmadam-4506522128",
+      "title": "Software Engineer",
+      "company": "Momentive Software",
+      "location": "Pune City, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-momentive-software-4500072105",
       "postedAt": "2026-12-30",
-      "jobId": "4506522128",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Frontend Engineer – React.js",
-      "company": "Peepul Agri",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-frontend-engineer-%E2%80%93-react-js-at-peepul-agri-4505081769",
-      "postedAt": "2026-12-29",
-      "jobId": "4505081769",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Full Stack Engineer (React + C#/.NET) - Industrial IoT Platform",
-      "company": "Expleo Group",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-react-%2B-c%23-net-industrial-iot-platform-at-expleo-group-4497404264",
-      "postedAt": "2026-12-29",
-      "jobId": "4497404264",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Software Engineer - Managed Services",
-      "company": "TeamViewer",
-      "location": "Noida, Uttar Pradesh, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-managed-services-at-teamviewer-4499848806",
-      "postedAt": "2026-12-29",
-      "jobId": "4499848806",
-      "description": "Senior Software Engineer - Managed Services TeamViewer Noida, Uttar Pradesh, India 22 hours ago 138 applicants See who TeamViewer has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior Software Engineer - Managed Services role at TeamViewer Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job TeamViewer provides a leading Digital Workplace platform that connects people with technology—enabling, improving and automating digital processes to make work work better. Our software solutions harness the power of AI and shape the future of digitalization. We believe that our diverse teams and strong company culture are key to the success of our products and technologies, that hundreds of millions of users around the world and around 645,000 customers across all industries rely on. With more than 1,900 employees worldwide, we celebrate the unique perspectives and talents that each individual brings to the table and foster a dynamic work environment where new ideas thrive. Are you ready to join our team and make an impact? Responsibilities touches many other features, so building it well takes more than strong coding skills. It takes someone who can break down complex problems, understand how the whole system fits together, and bring several teams toward a shared goal. As a Senior Software Engineer, you’ll work across the full stack (TypeScript, React and C++/C#) to shape how customers deploy, monitor and control their devices at scale. You’ll use AI-assisted development tools in your daily work and help build AI-powered capabilities into managed devices, such as smarter insights, recommendations, and automation for device management. You’ll report to the Team Lead Software Development and work closely with product owners, other engineering teams, QA and UX. Design and build end-to-end functionality for our managed devices solution, from backend services in C++/C# to user interfaces in React and TypeScript Analyze complex, cross-cutting problems, such as device state, policies, permissions and scale, and turn them into clear, well-reasoned technical solutions Work with other feature teams to align on interfaces, dependencies and timelines, since managed devices connects to many parts of the product Drive technical discussions and design decisions that make our systems more reliable, maintainable, scalable and efficient Make sure our software runs reliably across a very large and diverse install base (more than 2.5 billion installations) Advise product owners on feasibility, trade-offs, risks and effort estimates, and help shape requirements before they’re finalized Mentor other engineers and raise the bar through code reviews and knowledge sharing Build AI-powered features into managed devices, such as anomaly detection, intelligent alerts and automated remediation, working with data and AI specialists where needed Use AI-assisted development tools (for example coding assistants and AI agents) to speed up design, coding, testing and debugging, while keeping quality and security high Requirements 8+ years of professional software development experience, including significant work on complex, distributed or large-scale systems Strong experience with C++/C#, plus a solid grasp of software engineering principles and architecture Deep knowledge of TypeScript/JavaScript and React Hands-on experience using AI-assisted development tools in professional work, and a good sense of where they help and where they don’t Interest in, or experience with, integrating AI or LLM-based capabilities into products (for example through APIs, retrieval or agent workflows) A strongly analytical mindset: you dig into root causes, reason from data, and weigh trade-offs before committing to a solution A proven track record of working across teams and stakeholders to deliver features that span several systems or domains Clear communication skills, including explaining technical topics to non-technical stakeholders Fluency in English A degree in computer science, software engineering or a related field, or equivalent practical experience. TeamViewer is an equal opportunities employer and is committed to building an inclusive culture where everyone feels welcome and supported. We C-A-R-E and understand that our diverse, values-driven culture makes us stronger. As we continue to grow as a company, we also focus on enabling our employees to grow both personally and professionally. We are proud to have an open and embracing workplace environment that will empower you to be your best no matter your gender, civil or family status, sexual orientation, religion, age, disability, education level, or race. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at TeamViewer by 2x See who you know",
-      "score": 19,
+      "jobId": "4500072105",
+      "description": "Software Engineer Momentive Software Pune City, Maharashtra, India 17 hours ago Over 200 applicants See who Momentive Software has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Engineer role at Momentive Software Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Software Engineer at Momentive Software Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . About Us Momentive Software amplifies the impact of over 20,000 purpose-driven organizations in over 30 countries, with over $11 billion raised and 55 million members served to date. Mission-driven nonprofits and associations rely on Momentive’s cloud-based software and services to address their most pressing challenges – from engaging their communities to simplifying operations and growing revenue. Designed to help organizations connect more, manage more, and ultimately expect more, Momentive's solutions are built with reliability at the core and strategically focus on fundraising, learning, events, careers, volunteering, accounting, and association management. Momentive partners with organizations that believe \"good enough\" is never enough – so they can bring on better outcomes for everyone they serve. Learn more at momentivesoftware.com. Why Work Here? At Momentive Software, we’re a team of passionate problem-solvers, innovators, and volunteers who believe in using technology to make a real difference. We dream big, support each other, and take pride in creating solutions that help our customers drive meaningful change. If you’re looking for a place where your work matters and your ideas are valued, you’ll find it here. Medical, Dental &amp; Vision Benefits 401(k) Savings Plan with Company Match Flexible Planned Paid Time Off Generous Sick Leave Inclusive &amp; Welcoming Environment Purpose-Driven Culture Work-Life Balance Commitment to Community Involvement Employer-Paid Parental Leave Employer-Paid Short-Term Disability Remote Work Flexibility Momentive Software actively embraces diversity and equal opportunity in a meaningful way. We are committed to building a team that represents a variety of backgrounds, perspectives, and skills. The more inclusive we are, the better our work will be, which is why we do not discriminate based on race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, genetic information, gender, sexual orientation, gender identity or expression, veteran status, or any other status protected under federal, state, or local law. All persons hired will be required to verify identity, minimum age of 18, eligibility to work in the United States (without sponsorship), and to complete the required employment eligibility verification form upon hire. Software Engineer – Enterprise Software About Us: Momentive Software, formerly known as Community Brands, provides a connected network of solutions that enable mission-driven organizations to thrive. Our software powers non-profits, associations, and Events to engage the people they serve through programs and events, raise funds to enable their mission, and manage their finance and operations. Our family of brands is bound by a common purpose to serve the organizations that make our communities a better place to live. With over 1,600 employees in the US, Canada, UK, Australia, India, and the Philippines, we know that our success is driven entirely by the people on our team. Through professional opportunity, we strive to give each person a clear path to success and personal growth. We embrace diversity and believe that our differences in experience and perspective are the key to our sustained success. A Day In The Life: We are looking for talented Enterprise Software Developers to work within the Client Services on multiple product lines, ensuring that we deliver quality software that meets the business requirements of our organization and its customers. This position will be in our Pune Office. In This Role You’ll: Comprehend the client’s requirements quickly and give feasible technical solutions in a timely manner. Handle clients professionally during all interfaces. Work with a geographically dispersed organization and customers. Innovative thinker who is positive, proactive, and readily embraces change. Team player and quick learner with desire to learn new technology. We'd love to chat if you have... 3–5 years of experience or in-depth knowledge of Object-Oriented Coding Languages: Microsoft .NET technologies using C# is preferred, or similarly structured coding languages, such as Java, Python, PHP etc. accepted. 3–5 years of experience with HTML5, CSS, and JavaScript/jQuery. 3–5 years of hands-on experience with Web API and Web Services. Strong understanding of SSDLC, Object-Oriented Programming (OOP), and Object-Oriented Analysis and Design (OOAD). Solid understanding of RDBMS, preferably Microsoft SQL Server 2008 or later. (Good to have) Experience with modern JavaScript frameworks like React. (Good to have) Familiarity with version control tools such as Git, SVN, or TFS. Strong analytical, problem-solving, and communication skills. Ability to work independently and as part of a collaborative team. Eagerness to learn and work with cutting-edge technologies. Bachelor’s or Master’s degree in Computer Science, Engineering, or related discipline. Good People, Doing Good Things: Employees at Momentive Software are techies and volunteers who strive to make the Company a great place to work. We dream big and are motivated to help our customers use the technology we create to improve the world around us. And we look forward to you being part of our story! Planned Paid Time Off Purpose Driven Culture Work-life balance Passionate about Community Involvement Company Paid Parental Leave Remote Flexibility Show more Show less Seniority level Not Applicable Employment type Full-time Industries Software Development Referrals increase your chances of interviewing at Momentive Software by 2x See who you know",
+      "score": 22,
       "matchedSkills": [
         "React",
         "JavaScript",
-        "TypeScript",
-        "REST"
+        "HTML",
+        "Express",
+        "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Lead React Developer - IND",
+      "company": "DAZN",
+      "location": "Greater Hyderabad Area",
+      "url": "https://in.linkedin.com/jobs/view/lead-react-developer-ind-at-dazn-4500291658",
+      "postedAt": "2026-12-30",
+      "jobId": "4500291658",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Technical Architect - .Net + React.Js/Angular + Azure",
+      "company": "WinWire",
+      "location": "Greater Bengaluru Area",
+      "url": "https://in.linkedin.com/jobs/view/technical-architect-net-%2B-react-js-angular-%2B-azure-at-winwire-4507559044",
+      "postedAt": "2026-12-31",
+      "jobId": "4507559044",
+      "description": "",
+      "score": 20,
+      "matchedSkills": [
+        "React"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Senior software Engineer: Tieto Indtech (m/f/d)",
+      "company": "Tieto",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-tieto-indtech-m-f-d-at-tieto-4430477462",
+      "postedAt": "2026-12-30",
+      "jobId": "4430477462",
+      "description": "Senior software Engineer: Tieto Indtech (m/f/d) Tieto Pune Division, Maharashtra, India 21 hours ago Over 200 applicants See who Tieto has hired for this role Apply Join or sign in to find your next job Join to apply for the Senior software Engineer: Tieto Indtech (m/f/d) role at Tieto Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Senior software Engineer: Tieto Indtech (m/f/d) at Tieto Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Job Description Building and maintaining ECM product as part of Agile development team &amp; working in collaboration with global team Key Responsibilities Coding, writing unit test, and troubleshooting Requirements Good understanding of development methodology and follow the required guidelines Willingness to learn new things quickly &amp; must have R&amp;D Mindset Ability to troubleshoot issues without supervision and deliver easy-to-follow solutions Should have good understanding in algorithms, data structures, etc. Should have good understanding in SOLID and Design principles. Designing and developing functionalities as per the stories &amp; test driven development framework Suggesting new ideas/improvements as and when feasible Communicating any risks, bottlenecks in the delivery to stakeholders Qualifications MUST to Have: Total IT experience 4 to 7 years C#/.NET Core, ASP.NET Core , REST API (WebAPI), Microsoft Azure, and MS SQL, AJAX. Test Driven Development Should have working experience on source control like DevOps Good to have ReactJS (need to know the concepts of having a client-side frontend library at least, deep knowledge not required) Kubernetes (at least knowing the concepts) Containers Different aspects of microservices (securing them, how a modern microservice architecture looks, challenges, benefits, …) WE offer: As Public-360 Developer We offer you a team player’s position at the forefront of digital services in Enterprise Solution business line. Challenging position in the growing business with good personal development opportunities. Possibility to work in a dynamic multicultural organization with cooperative, motivated and passionate colleagues Additional Information At Tieto, we believe in the power of diversity, equity, and inclusion. We encourage applicants of all backgrounds, genders (m/f/d), and walks of life to join our team, as we believe that this fosters an inspiring workplace and fuels innovation. Our commitment to openness, trust, and diversity is at the heart of our mission to create digital futures that benefit businesses, societies, and humanity. Diversity, equity and inclusion (tietoevry.com) Show more Show less Seniority level Not Applicable Employment type Full-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at Tieto by 2x See who you know",
+      "score": 19,
+      "matchedSkills": [
+        "React",
+        "REST",
+        "Kubernetes",
+        "SQL"
+      ],
+      "excluded": false
+    },
+    {
+      "title": "Application Developer-Cloud FullStack",
+      "company": "IBM",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/application-developer-cloud-fullstack-at-ibm-4497985765",
+      "postedAt": "2026-12-30",
+      "jobId": "4497985765",
+      "description": "Application Developer-Cloud FullStack IBM Bengaluru, Karnataka, India 18 hours ago 37 applicants See who IBM has hired for this role Apply Join or sign in to find your next job Join to apply for the Application Developer-Cloud FullStack role at IBM Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save Application Developer-Cloud FullStack at IBM Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. Your Role And Responsibilities As an Application Developer: Cloud FullStack, you will develop and deploy cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components. You will utilize expertise in multiple layers of application development to deliver efficient and secure cloud-based solutions. Your Primary Responsibilities Will Include Design and Develop Applications: Develop and deploy cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components, and persisting data in NoSQL or RDBMS databases. Apply DevOps Methodologies: Utilize DevOps methodologies and tools to ensure efficient development, testing, and deployment of cloud-based applications. Collaborate on Cloud Environments: Work with senior level practitioners to design, build, and maintain cloud environments, focusing on uptime, access, control, and network security using automation and configuration management tools. Integrate Multiple Technologies: Integrate multiple technologies, including Angular, React, CSS3, HTML5, Java, JEE, Spring, Hibernate, Groovy, REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases, to deliver comprehensive cloud-based solutions. Preferred Education Master's Degree Required Technical And Professional Expertise Cloud Application Development: Exposure to developing and deploying cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components, and persisting data in NoSQL or RDBMS databases. Multi-Layered Application Development: Experience working with multiple layers of application development, including front-end technologies such as Angular, React, CSS3, and HTML5, and back-end technologies such as Java, JEE, Spring, Hibernate, and Groovy. DevOps Methodologies: Exposure to utilizing DevOps methodologies and tools to ensure efficient development, testing, and deployment of cloud-based applications. Cloud Environment Maintenance: Experience working with cloud environments, focusing on uptime, access, control, and network security using automation and configuration management tools. Technology Integration: Exposure to integrating multiple technologies, including REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases, to deliver comprehensive cloud-based solutions. Preferred Technical And Professional Experience Cloud Security Knowledge: Exposure to implementing cloud security measures, including network security and access control, to ensure the integrity of cloud-based applications. Advanced DevOps Tools: Experience working with advanced DevOps tools and methodologies to optimize the development, testing, and deployment of cloud-based applications. Multi-Cloud Environments: Exposure to designing, building, and maintaining multi-cloud environments, focusing on uptime, scalability, and automation. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at IBM by 2x See who you know",
+      "score": 19,
+      "matchedSkills": [
+        "React",
+        "HTML",
+        "REST",
+        "SQL"
       ],
       "excluded": false
     }
