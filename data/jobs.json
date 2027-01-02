@@ -1,107 +1,55 @@
 {
-  "generatedAt": "2027-01-01T11:46:58.729Z",
-  "totalScraped": 322,
-  "totalMatched": 7,
+  "generatedAt": "2027-01-02T10:51:58.954Z",
+  "totalScraped": 240,
+  "totalMatched": 3,
   "jobs": [
     {
-      "title": "Technology Architect – React Native & GraphQL",
-      "company": "Infosys",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/technology-architect-%E2%80%93-react-native-graphql-at-infosys-4506742927",
-      "postedAt": "2026-12-31",
-      "jobId": "4506742927",
+      "title": "Senior Full Stack Software Engineer – Node.js, TypeScript & React/Angular | 8+ Years | Bengaluru",
+      "company": "YMinds.AI",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-software-engineer-%E2%80%93-node-js-typescript-react-angular-8%2B-years-bengaluru-at-yminds-ai-4507967897",
+      "postedAt": "2027-01-02",
+      "jobId": "4507967897",
       "description": "",
-      "score": 26,
+      "score": 32,
       "matchedSkills": [
         "React",
-        "GraphQL"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Technology Architect – React.js & Node.js",
-      "company": "Infosys",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/technology-architect-%E2%80%93-react-js-node-js-at-infosys-4506754586",
-      "postedAt": "2026-12-31",
-      "jobId": "4506754586",
-      "description": "",
-      "score": 26,
-      "matchedSkills": [
-        "React",
+        "TypeScript",
         "Node"
       ],
       "excluded": false
     },
     {
-      "title": "Senior Software Engineer (C# + Vue.Js/React.Js)",
-      "company": "EngRadar",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-c%23-%2B-vue-js-react-js-at-engradar-4507859756",
+      "title": "VP-Fullstack Developer- Risk tech",
+      "company": "Jefferies",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/vp-fullstack-developer-risk-tech-at-jefferies-4484720377",
       "postedAt": "2027-01-01",
-      "jobId": "4507859756",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Frontend Engineer (React.js, Hybrid Mobile)",
-      "company": "Fluke Corporation",
-      "location": "Bengaluru East, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-frontend-engineer-react-js-hybrid-mobile-at-fluke-corporation-4500889732",
-      "postedAt": "2027-01-01",
-      "jobId": "4500889732",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Senior Scientist - Materials Science Software, Hyderabad (Homogeneous Catalysis & Molecular Reactivity)",
-      "company": "Schrödinger",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-scientist-materials-science-software-hyderabad-homogeneous-catalysis-molecular-reactivity-at-schr%C3%B6dinger-4476150811",
-      "postedAt": "2026-12-31",
-      "jobId": "4476150811",
-      "description": "",
-      "score": 20,
-      "matchedSkills": [
-        "React"
-      ],
-      "excluded": false
-    },
-    {
-      "title": "Software Dev Engineer-II, Infra Supply Chain Automation",
-      "company": "Amazon Web Services (AWS)",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/software-dev-engineer-ii-infra-supply-chain-automation-at-amazon-web-services-aws-4465043242",
-      "postedAt": "2026-12-31",
-      "jobId": "4465043242",
-      "description": "Software Dev Engineer-II, Infra Supply Chain Automation Amazon Web Services (AWS) Bengaluru, Karnataka, India 22 hours ago Over 200 applicants See who Amazon Web Services (AWS) has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Dev Engineer-II, Infra Supply Chain Automation role at Amazon Web Services (AWS) Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Description AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help. You’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion. These are all greenfield projects offering a rare opportunity to build systems from the ground up. You will be part of a new organization within AWS building large scale distributed applications. We will be designing and developing these systems from scratch utilizing technologies and frameworks like reactive micro services, serverless computing and distributed NoSQL data stores. If you have a solid understanding of fundamental algorithms and system design and are able to produce bulletproof code, we are looking for you. To succeed in this role, you must be passionate about delivering high-quality designs and components. You must be creative in solving hard problems and unafraid to think out-of-the-box. Key job responsibilities Solve complex architecture and business problems to come up with extensible solutions. Write high quality code that are modular, functional and testable. Formally mentor junior engineers on design, coding and troubleshooting. Communicate, collaborate and work effectively in a global environment. About The Team About the team Diverse Experiences Amazon values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying. Why AWS Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses. Work/Life Balance We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve. Inclusive Team Culture AWS values curiosity and connection. Our employee-led and company-sponsored affinity groups promote inclusion and empower our people to take pride in what makes us unique. Our inclusion events foster stronger, more collaborative teams. Our continual innovation is fueled by the bold ideas, fresh perspectives, and passionate voices our teams bring to everything we do. Mentorship and Career Growth We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional. Basic Qualifications 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience Experience programming with at least one software programming language Preferred Qualifications Bachelor's degree in computer science or equivalent Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. Company - ADCI - Karnataka Job ID: A10533782 Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Amazon Web Services (AWS) by 2x See who you know",
-      "score": 13,
+      "jobId": "4484720377",
+      "description": "VP-Fullstack Developer- Risk tech Jefferies Pune Division, Maharashtra, India 21 hours ago Over 200 applicants See who Jefferies has hired for this role Apply Join or sign in to find your next job Join to apply for the VP-Fullstack Developer- Risk tech role at Jefferies Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Join or sign in to save this job Join to save VP-Fullstack Developer- Risk tech at Jefferies Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Description JOB DESCRIPTION Jefferies Financial Group Inc. (‘‘Jefferies,’’ ‘‘we,’’ ‘‘us’’ or ‘‘our’’) is a U.S.-headquartered global full service, integrated investment banking and securities firm. Our largest subsidiary, Jefferies LLC, a U.S. broker-dealer, was founded in the U.S. in 1962 and our first international operating subsidiary, Jefferies International Limited, a U.K. broker-dealer, was established in the U.K. in 1986. Our strategy focuses on continuing to build out our investment banking effort, enhancing our capital markets businesses and further developing our asset management platform. We offer deep sector expertise across a full range of products and services in investment banking, equities, fixed income, asset and wealth management in the Americas, Europe and the Middle East and Asia. Position / Group Description The Risk Technology group builds and supports a global risk platform enabling the Risk Management group to oversee all areas of risk across the Firm. The risk platform provides capabilities for measuring, quantifying, analyzing, reporting, and controlling exposures across market and credit. The position is for a Senior Developer who will be part of Risk Technology team. The developer will play a key role in major transformation projects involving the end-to-end build of a modern, highly scalable, risk platform. The role will involve the design, implementation, testing, and maintenance of risk analytics, data modelling, reporting, and management systems. This will be executed by implementing system components; coordinating requirements, schedules, and activities; contributing to team meetings; troubleshooting issues and resolving production problems. Primary Responsibilities Develop responsive, modern user interfaces using React or similar frameworks, leveraging AI-assisted tools to accelerate prototyping, component generation, testing, and delivery. Design and implement cloud-native, loosely coupled, event-driven microservices supporting real-time and batch risk processing. Partner with Risk Management and cross-functional stakeholders to gather requirements, define solutions, and resolve issues. Contribute to architecture reviews, design discussions, code reviews, incident retrospectives, and broader engineering best practices. Essential Experience/ Skills Strong full stack development experience across modern UI, back-end services, APIs, data integration, and cloud-native architectures. Expertise in building interactive dashboards, data visualizations, reporting tools, and workflow-based user interfaces. Proficiency with React, Angular, TypeScript, JavaScript, HTML5, CSS, or similar front-end technologies. Experience using AI-assisted development tools to accelerate UI development, prototyping, testing, documentation, and overall developer productivity. Strong Java, Python, or similar programming experience building production-grade enterprise applications. Experience developing cloud-based, serverless microservices, preferably on AWS. Strong SQL and data modeling skills using relational and columnar databases such as Oracle, Snowflake, AWS Redshift, or similar platforms. Experience with SDLC tooling and practices, including Git, Jira, automated testing, CI/CD, code reviews, and release management. Experience with logging, monitoring, alerting, and production support for distributed applications. Experience in market risk, credit risk, liquidity risk, regulatory reporting, or financial services technology preferred. Bachelor’s degree, preferably in Computer Science, Engineering, Mathematics, Data Science, or a similar technical discipline. Personal Attributes Strong analytical and problem-solving skills, with the ability to troubleshoot and resolve complex data and technology issues. Excellent verbal and written communication skills, with the ability to clearly articulate technical concepts to both technical and non-technical stakeholders. Proactive in identifying risks, escalating issues appropriately, and following through to resolution. Strong time management and prioritization skills, with the ability to manage multiple tasks in a fast-paced environment. At Jefferies, we believe that diversity fosters creativity, innovation and thought leadership through the infusion of new ideas and perspectives. We have made a commitment to building a culture that provides opportunities for all employees regardless of our differences and supports a workforce that is reflective of the communities where we work and live. As a result, we are able to pool our collective insights and intelligence to provide fresh and innovative thinking for our clients. Jefferies is an equal employment opportunity employer. We practice equal opportunity for all, and all qualified applicants will receive consideration for employment without regard to race, creed, color, national origin, ancestry, religion, gender, pregnancy, age, physical or mental disability, marital status, sexual orientation, gender identity or expression, veteran or military status, genetic information, reproductive health decisions, or any other factor protected by law. We are committed to hiring the most qualified applicants and complying with all federal, state, and local equal employment opportunity laws . As part of this commitment, Jefferies will extend reasonable accommodations to individuals with qualified disabilities, as appropriate, under applicable law. About Us Jefferies is a leading global, full-service investment banking and capital markets firm that provides advisory, sales and trading, research, and wealth and asset management services. With more than 40 offices around the world, we offer insights and expertise to investors, companies, and governments. At Jefferies, we believe that diversity fosters creativity, innovation and thought leadership through the infusion of new ideas and perspectives. We have made a commitment to building a culture that provides opportunities for all employees regardless of our differences and supports a workforce that is reflective of the communities where we work and live. As a result, we are able to pool our collective insights and intelligence to provide fresh and innovative thinking for our clients. Jefferies is an equal employment opportunity employer, and takes affirmative action to ensure that all qualified applicants will receive consideration for employment without regard to race, creed, color, national origin, ancestry, religion, gender, pregnancy, age, physical or mental disability, marital status, sexual orientation, gender identity or expression, veteran or military status, genetic information, reproductive health decisions, or any other factor protected by applicable law. We are committed to hiring the most qualified applicants and complying with all federal, state, and local equal employment opportunity laws. As part of this commitment, Jefferies will extend reasonable accommodations to individuals with disabilities, as required by applicable law. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Investment Banking Referrals increase your chances of interviewing at Jefferies by 2x See who you know",
+      "score": 28,
       "matchedSkills": [
         "React",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "Express",
+        "CI/CD",
         "SQL"
       ],
       "excluded": false
     },
     {
-      "title": "Software Development Engineer II",
-      "company": "Amazon Web Services (AWS)",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-amazon-web-services-aws-4471888874",
-      "postedAt": "2026-12-31",
-      "jobId": "4471888874",
-      "description": "Software Development Engineer II Amazon Web Services (AWS) Bengaluru, Karnataka, India 23 hours ago Over 200 applicants See who Amazon Web Services (AWS) has hired for this role Apply Join or sign in to find your next job Join to apply for the Software Development Engineer II role at Amazon Web Services (AWS) Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Description AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help. You’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion. AIS is seeking a highly motivated and passionate Software Development Engineer who is responsible for designing, developing, testing, and deploying Supply Chain Software and Application. In this role you will collaborate with business leaders, work backwards from customers, identify problems, propose innovative solutions, relentlessly raise standards, and have a positive impact on AWS Infrastructure Supply Chain &amp; Procurement. In this, you will work closely with a team of Data Engineers and Data Scientists to architect the application programming interface (API) and user Interface (UI) in context with the business outcomes. You will be responsible for the full software development life cycle to build scalable application and deploy in AWS Cloud with high security bar. These are all greenfield projects offering a rare opportunity to build systems from the ground up. You will be part of a Supply Chain Automation team within AWS building large scale distributed applications, designing and developing systems from scratch utilizing technologies and frameworks like reactive micro services, serverless computing and distributed NoSQL data stores. Key job responsibilities Solve complex architecture and business problems to come up with extensible solutions. Work with business leaders, Data Engineers, and Data Scientists to ideate business-friendly software solutions. Design client-side and server-side architecture for Supply Chain applications. Write high quality code that is modular, functional and testable. Develop functional databases, applications, and servers to support Supply Chain platforms. Write effective APIs and develop technical specifications and documentation. Test software to ensure responsiveness and efficiency; troubleshoot, debug and upgrade applications. Formally mentor junior engineers on design, coding and troubleshooting. Communicate, collaborate and work effectively in a global environment. Basic Qualifications 5+ years of non-internship professional software development experience 3+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience Experience programming with at least one software programming language Preferred Qualifications 5+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience Bachelor's degree in computer science or equivalent Experience building complex software systems that have been successfully delivered to customers Experience communicating with users, other technical teams, and management to collect requirements, describe software product features, and technical designs 1+ years of supply chain management within a procurement organization experience Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. Company - ADSIPL - Karnataka Job ID: A10560180 Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Amazon Web Services (AWS) by 2x See who you know",
-      "score": 13,
+      "title": "Lead Developer - React",
+      "company": "TransUnion",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-developer-react-at-transunion-4475451264",
+      "postedAt": "2027-01-01",
+      "jobId": "4475451264",
+      "description": "",
+      "score": 20,
       "matchedSkills": [
-        "React",
-        "SQL"
+        "React"
       ],
       "excluded": false
     }
